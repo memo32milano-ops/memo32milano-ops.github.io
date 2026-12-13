@@ -186,6 +186,9 @@ section{padding:52px 0 8px}
 .range{font-weight:800;font-size:.92rem}
 .range small{display:block;font-weight:600;color:var(--ink2);font-size:.75rem}
 .remove-btn{border:none;background:none;color:var(--ink2);font-weight:700;font-size:.87rem;padding:9px 6px;text-decoration:underline}
+.amz-btn{display:inline-flex;align-items:center;gap:6px;background:#ff9900;color:#131921;font-weight:800;font-size:.88rem;padding:10px 14px;border-radius:999px;text-decoration:none;min-height:44px}
+.amz-btn:hover{background:#f08800}
+.amz-note{font-size:.72rem;color:var(--ink2)}
 .removed-box{margin-top:30px;background:var(--surface2);border-radius:var(--radius);padding:20px}
 .removed-box h3{font-size:1.2rem;margin-bottom:10px}
 .removed-row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
@@ -332,7 +335,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:24px}
 /* print preview + real print */
 body.print-preview .hero,body.print-preview #configuratore,body.print-preview .editorial,body.print-preview #faq,body.print-preview #privacy,
 body.print-preview footer,body.print-preview .sticky-bar,
-body.print-preview .toolbar,body.print-preview .remove-btn{display:none!important}
+body.print-preview .toolbar,body.print-preview .remove-btn,body.print-preview .amz-btn,body.print-preview .amz-note{display:none!important}
 body.print-preview .print-banner{display:flex;gap:12px;align-items:center;background:var(--ochre-t);border-radius:14px;padding:14px 18px;margin:22px 0;font-weight:700}
 @media print{
   .hero,#configuratore,.editorial,#faq,#privacy,footer,.sticky-bar,.toolbar,.remove-btn,.toast,.item-more{display:none!important}
@@ -599,7 +602,7 @@ body.print-preview .print-banner{display:flex;gap:12px;align-items:center;backgr
     </div>
 
     <div class="disclosure" role="note">
-      <b>Trasparenza sugli acquisti.</b> Questa checklist è gratuita e al momento <b>non contiene link di affiliazione attivi</b>: nessun pulsante ti porta a un negozio e nessuno guadagna dai tuoi acquisti tramite questa pagina. Le quote in euro sono solo budget di pianificazione. Se in futuro verranno aggiunti link affiliati, saranno segnalati qui e vicino a ciascun link, con questa informazione: in qualità di Affiliato Amazon, il titolare del sito riceve un guadagno dagli acquisti idonei, <b>senza costi aggiuntivi per te</b>.
+      <b>Trasparenza sugli acquisti.</b> Questa checklist è gratuita e contiene <b>link di affiliazione Amazon</b> (pulsanti “Vedi su Amazon.it”): in qualità di Affiliato Amazon, il titolare del sito riceve un guadagno dagli acquisti idonei, <b>senza costi aggiuntivi per te</b>. Le quote in euro sono solo budget di pianificazione, non prezzi Amazon: il prezzo vero è quello mostrato su Amazon.it al momento dell'acquisto.
     </div>
 
     <div id="groups"></div>
@@ -726,7 +729,7 @@ body.print-preview .print-banner{display:flex;gap:12px;align-items:center;backgr
         <li><b>Come cancellare:</b> usa “Ricomincia da zero” nella checklist, oppure cancella i dati del sito dalle impostazioni del browser.</li>
         <li><b>Nessuna analitica e nessun cookie di profilazione</b> da parte di questa pagina.</li>
         <li><b>Caratteri esterni:</b> la pagina carica i font da Google Fonts; per farlo, il browser contatta i server di Google, che possono ricevere il tuo indirizzo IP secondo le loro informative.</li>
-        <li><b>Link di affiliazione:</b> al momento non ce ne sono di attivi. Se verranno aggiunti, saranno segnalati in modo visibile vicino ai link e in questa pagina.</li>
+        <li><b>Link di affiliazione:</b> i pulsanti “Vedi su Amazon.it” sono link affiliati Amazon (Programma Affiliazione Amazon.it): se acquisti tramite quei link, il titolare del sito riceve una commissione senza costi aggiuntivi per te.</li>
       </ul>
     </div>
   </div>
@@ -736,7 +739,7 @@ body.print-preview .print-banner{display:flex;gap:12px;align-items:center;backgr
   <div class="wrap">
     <p><b>Kit Prima Casa Italia</b> — cosa comprare per la prima casa, una stanza in affitto o una casa vacanze in Italia: checklist trasloco con quantità, priorità in tre fasi e budget di pianificazione. Nessuna registrazione: le risposte restano salvate solo sul tuo dispositivo.</p>
     <p style="margin-top:8px"><a href="#configuratore">Configuratore</a> · <a href="#guida">Guida pratica</a> · <a href="#faq">Domande frequenti</a> · <a href="#privacy">Privacy</a></p>
-    <p style="margin-top:8px">Trasparenza: al momento questa pagina non contiene link di affiliazione attivi e nessuno guadagna dai tuoi acquisti tramite questa pagina. Le quote in euro sono budget di pianificazione indicativi, non prezzi di un negozio.</p>
+    <p style="margin-top:8px">Trasparenza: questa pagina contiene link di affiliazione Amazon; in qualità di Affiliato Amazon, il titolare del sito riceve un guadagno dagli acquisti idonei, senza costi aggiuntivi per te. Le quote in euro sono budget di pianificazione indicativi, non prezzi Amazon.</p>
   </div>
 </footer>
 </main>
@@ -1219,6 +1222,22 @@ var POSTPONE_BY_PRIO = {
   dopo:"Rimandalo senza sensi di colpa finché non hai vissuto la casa: compralo solo se dopo qualche settimana ti manca davvero."
 };
 
+var AMAZON_TAG = "arabofferte-21";
+var AMZ_QUERY = {
+  "kit-notte":"kit igiene personale viaggio spazzolino dentifricio",
+  "kit-caffe-ospiti":"capsule caffe colazione ospiti",
+  "set-personale":"contenitori alimenti etichette cucina",
+  "toiletries":"set cortesia bagno ospiti mini shampoo",
+  "detergenti":"kit detergenti casa multiuso",
+  "bucato-starter":"detersivo bucato mollette rete delicati",
+  "kit-pulizia-ospiti":"kit pulizia casa detergenti panni microfibra",
+  "guida-casa":null
+};
+function amzUrl(it){
+  var q = Object.prototype.hasOwnProperty.call(AMZ_QUERY,it.id) ? AMZ_QUERY[it.id] : it.name.replace(/\([^)]*\)/g,"").trim();
+  if(!q) return null;
+  return "https://www.amazon.it/s?k="+encodeURIComponent(q)+"&tag="+AMAZON_TAG;
+}
 function render(focusSelector){
   var act=activeItems();
   /* meta */
@@ -1363,6 +1382,7 @@ function render(focusSelector){
           '<p><b>Quando rimandarlo:</b> '+esc(POSTPONE_BY_PRIO[e.prio])+'</p></details>'+
           '<div class="item-foot"><span class="range">'+range(e.low,e.high)+
             '<small>quota di budget indicativa*</small></span>'+
+          (amzUrl(it) ? '<a class="amz-btn" href="'+amzUrl(it)+'" target="_blank" rel="sponsored nofollow noopener" aria-label="Vedi '+esc(it.name)+' su Amazon.it (link affiliato)">Vedi su Amazon.it</a><span class="amz-note">link affiliato</span>' : '')+
           '<button type="button" class="remove-btn" data-remove="'+it.id+'">Rimuovi</button>'+
           '</div></div></article>';
     });
