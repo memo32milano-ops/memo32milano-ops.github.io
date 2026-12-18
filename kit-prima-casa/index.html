@@ -189,6 +189,23 @@ section{padding:52px 0 8px}
 .amz-btn{display:inline-flex;align-items:center;gap:6px;background:#ff9900;color:#131921;font-weight:800;font-size:.88rem;padding:10px 14px;border-radius:999px;text-decoration:none;min-height:44px}
 .amz-btn:hover{background:#f08800}
 .amz-note{font-size:.72rem;color:var(--ink2)}
+.share-bar{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin-top:16px}
+.share-bar span{font-weight:800;font-size:.9rem;color:var(--ink2)}
+.share-btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:999px;font-weight:800;font-size:.9rem;text-decoration:none;border:1.5px solid var(--line);background:var(--surface,#fff);color:var(--ink);cursor:pointer;font-family:inherit}
+.share-btn:hover{border-color:var(--terra)}
+.top-grid{display:grid;gap:12px;margin-top:18px}
+@media(min-width:640px){.top-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.top-grid{grid-template-columns:repeat(4,1fr)}}
+.top-item{background:var(--surface,#fff);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.top-item b{font-size:1.02rem}
+.top-item p{margin:0;color:var(--ink2);font-size:.92rem;flex:1}
+.top-item .amz-btn{align-self:flex-start}
+.guide-grid{display:grid;gap:12px;margin-top:18px}
+@media(min-width:640px){.guide-grid{grid-template-columns:repeat(2,1fr)}}
+.guide-card{display:block;background:var(--surface,#fff);border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--ink);font-weight:800}
+.guide-card small{display:block;font-weight:600;color:var(--ink2);margin-top:4px}
+.guide-card:hover{border-color:var(--terra)}
+
 .removed-box{margin-top:30px;background:var(--surface2);border-radius:var(--radius);padding:20px}
 .removed-box h3{font-size:1.2rem;margin-bottom:10px}
 .removed-row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
@@ -335,7 +352,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:24px}
 /* print preview + real print */
 body.print-preview .hero,body.print-preview #configuratore,body.print-preview .editorial,body.print-preview #faq,body.print-preview #privacy,
 body.print-preview footer,body.print-preview .sticky-bar,
-body.print-preview .toolbar,body.print-preview .remove-btn,body.print-preview .amz-btn,body.print-preview .amz-note{display:none!important}
+body.print-preview .toolbar,body.print-preview .remove-btn,body.print-preview .amz-btn,body.print-preview .amz-note,body.print-preview .share-bar,body.print-preview #piu-cercati,body.print-preview #guide{display:none!important}
 body.print-preview .print-banner{display:flex;gap:12px;align-items:center;background:var(--ochre-t);border-radius:14px;padding:14px 18px;margin:22px 0;font-weight:700}
 @media print{
   .hero,#configuratore,.editorial,#faq,#privacy,footer,.sticky-bar,.toolbar,.remove-btn,.toast,.item-more{display:none!important}
@@ -371,6 +388,12 @@ body.print-preview .print-banner{display:flex;gap:12px;align-items:center;backgr
         <span>Risposte salvate solo sul tuo dispositivo</span>
       </div>
       <p class="hero-note">Gli importi che vedrai sono <b>quote di budget di pianificazione</b>, utili per decidere quanto riservare a ogni categoria. Non sono prezzi in tempo reale: il prezzo vero è sempre quello mostrato dal negozio al momento dell'acquisto.</p>
+      <div class="share-bar" aria-label="Condividi questa checklist">
+        <span>Conosci qualcuno che trasloca?</span>
+        <a class="share-btn" href="https://wa.me/?text=Ho%20trovato%20una%20checklist%20gratuita%20in%20italiano%20per%20la%20prima%20casa%3A%20cosa%20comprare%20subito%2C%20cosa%20rimandare%2C%20quantit%C3%A0%20e%20budget%20a%20fasi.%20https%3A//memo32milano-ops.github.io/kit-prima-casa/%3Futm_source%3Dshare%26utm_medium%3Dsocial%26utm_campaign%3Dkit-share" target="_blank" rel="noopener">Condividi su WhatsApp</a>
+        <a class="share-btn" href="https://t.me/share/url?url=https%3A//memo32milano-ops.github.io/kit-prima-casa/%3Futm_source%3Dshare%26utm_medium%3Dsocial%26utm_campaign%3Dkit-share&amp;text=Checklist%20gratuita%20in%20italiano%20per%20la%20prima%20casa%3A%20cosa%20comprare%20subito%20e%20cosa%20rimandare." target="_blank" rel="noopener">Condividi su Telegram</a>
+        <button type="button" class="share-btn" id="btnCopyLink">Copia il link</button>
+      </div>
     </div>
     <figure class="hero-art" style="margin:0" aria-hidden="true">
       <svg viewBox="0 0 560 470" role="img">
@@ -410,6 +433,29 @@ body.print-preview .print-banner{display:flex;gap:12px;align-items:center;backgr
     </figure>
   </div>
 </header>
+
+
+<!-- ================= PIU CERCATI ================= -->
+<section id="piu-cercati" aria-labelledby="top-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Per iniziare subito</p>
+      <h2 id="top-title">I più cercati <em>da chi entra in casa nuova</em></h2>
+      <p>Gli articoli che quasi tutti comprano nella prima settimana. <b>Trasparenza:</b> i pulsanti sono link di affiliazione Amazon — in qualità di Affiliato Amazon, il titolare del sito riceve un guadagno dagli acquisti idonei, senza costi aggiuntivi per te. Prezzi e disponibilità sono quelli mostrati su Amazon.it.</p>
+    </div>
+    <div class="top-grid">
+<div class="top-item"><b>Materasso</b><p>La misura decide il sonno per anni: 80×190 singolo, 160×190/200 matrimoniale. Controlla l'altezza per le lenzuola.</p><a class="amz-btn" href="https://www.amazon.it/s?k=materasso+160x200&tag=arabofferte-21" target="_blank" rel="sponsored nofollow noopener" aria-label="Vedi Materasso su Amazon.it (link affiliato)">Vedi su Amazon.it</a><span class="amz-note">link affiliato</span></div>
+<div class="top-item"><b>Set lenzuola completo</b><p>Due set a letto sono il minimo comodo: uno in uso, uno in lavaggio.</p><a class="amz-btn" href="https://www.amazon.it/s?k=set+lenzuola+completo+cotone&tag=arabofferte-21" target="_blank" rel="sponsored nofollow noopener" aria-label="Vedi Set lenzuola completo su Amazon.it (link affiliato)">Vedi su Amazon.it</a><span class="amz-note">link affiliato</span></div>
+<div class="top-item"><b>Padella antiaderente</b><p>Se il piano è a induzione serve il fondo magnetico: verificalo prima di ordinare.</p><a class="amz-btn" href="https://www.amazon.it/s?k=padella+antiaderente+induzione&tag=arabofferte-21" target="_blank" rel="sponsored nofollow noopener" aria-label="Vedi Padella antiaderente su Amazon.it (link affiliato)">Vedi su Amazon.it</a><span class="amz-note">link affiliato</span></div>
+<div class="top-item"><b>Bollitore elettrico</b><p>Tè, caffè solubile e prima colazione senza aspettare i fornelli.</p><a class="amz-btn" href="https://www.amazon.it/s?k=bollitore+elettrico&tag=arabofferte-21" target="_blank" rel="sponsored nofollow noopener" aria-label="Vedi Bollitore elettrico su Amazon.it (link affiliato)">Vedi su Amazon.it</a><span class="amz-note">link affiliato</span></div>
+<div class="top-item"><b>Aspirapolvere</b><p>La polvere del trasloco arriva prima dei mobili: compatto se lo spazio è poco.</p><a class="amz-btn" href="https://www.amazon.it/s?k=aspirapolvere+senza+fili&tag=arabofferte-21" target="_blank" rel="sponsored nofollow noopener" aria-label="Vedi Aspirapolvere su Amazon.it (link affiliato)">Vedi su Amazon.it</a><span class="amz-note">link affiliato</span></div>
+<div class="top-item"><b>Kit attrezzi base</b><p>Cacciaviti, metro, livella e tasselli giusti prima che arrivino i mobili.</p><a class="amz-btn" href="https://www.amazon.it/s?k=kit+attrezzi+casa+cacciaviti+metro&tag=arabofferte-21" target="_blank" rel="sponsored nofollow noopener" aria-label="Vedi Kit attrezzi base su Amazon.it (link affiliato)">Vedi su Amazon.it</a><span class="amz-note">link affiliato</span></div>
+<div class="top-item"><b>Lampadine LED di ricambio</b><p>E27 attacco grande, E14 piccolo, GU10 faretti. Fotografa le vecchie prima.</p><a class="amz-btn" href="https://www.amazon.it/s?k=lampadine+led+e27+e14&tag=arabofferte-21" target="_blank" rel="sponsored nofollow noopener" aria-label="Vedi Lampadine LED di ricambio su Amazon.it (link affiliato)">Vedi su Amazon.it</a><span class="amz-note">link affiliato</span></div>
+<div class="top-item"><b>Tende oscuranti</b><p>Misura larghezza e altezza della finestra: la prima mattina senza tende si ricorda.</p><a class="amz-btn" href="https://www.amazon.it/s?k=tende+oscuranti+camera&tag=arabofferte-21" target="_blank" rel="sponsored nofollow noopener" aria-label="Vedi Tende oscuranti su Amazon.it (link affiliato)">Vedi su Amazon.it</a><span class="amz-note">link affiliato</span></div>
+    </div>
+    <p style="color:var(--ink2);font-size:.95rem;margin-top:14px">Non sai cosa ti serve davvero? <a href="#configuratore">Genera prima la tua checklist su misura</a>: quantità e priorità cambiano con persone, budget e tipo di casa.</p>
+  </div>
+</section>
 
 <!-- ================= CONFIGURATORE ================= -->
 <section id="configuratore" aria-labelledby="config-title">
@@ -696,6 +742,28 @@ body.print-preview .print-banner{display:flex;gap:12px;align-items:center;backgr
 </section>
 </div>
 
+
+
+<!-- ================= GUIDE ================= -->
+<section id="guide" aria-labelledby="guide-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Guide gratuite</p>
+      <h2 id="guide-title">Approfondisci <em>prima di comprare</em></h2>
+      <p>Otto guide in italiano, una per ogni situazione: prima casa, monolocale, affitto breve, cucina, bagno, budget e misure. Ognuna porta alla checklist su misura.</p>
+    </div>
+    <div class="guide-grid">
+<a class="guide-card" href="https://memo32milano-ops.github.io/kit-prima-casa/checklist-prima-casa/">Checklist prima casa: cosa comprare subito e cosa rimandare<small>La lista completa in ordine di priorità, con quantità e budget a fasi.</small></a>
+<a class="guide-card" href="https://memo32milano-ops.github.io/kit-prima-casa/prima-notte-casa-nuova/">Prima notte nella casa nuova: il kit essenziale<small>Le otto cose che servono prima di dormire nella casa nuova.</small></a>
+<a class="guide-card" href="https://memo32milano-ops.github.io/kit-prima-casa/monolocale-affitto-lista/">Monolocale in affitto: lista salvaspazio per una persona<small>Quantità piccole, salvaspazio e soluzioni senza fori per proteggere la cauzione.</small></a>
+<a class="guide-card" href="https://memo32milano-ops.github.io/kit-prima-casa/cucina-da-zero/">Cucina da zero: gli utensili che servono davvero<small>Gli utensili essenziali della prima settimana, senza set inutili.</small></a>
+<a class="guide-card" href="https://memo32milano-ops.github.io/kit-prima-casa/bagno-pulizia-prima-casa/">Bagno e pulizia: cosa comprare prima di traslocare<small>Asciugamani, doccia, detergenti e bucato: cosa comprare prima del trasloco.</small></a>
+<a class="guide-card" href="https://memo32milano-ops.github.io/kit-prima-casa/budget-prima-casa-3-fasi/">Budget prima casa in 3 fasi: subito, prima settimana, dopo<small>Come dividere la spesa: subito, prima settimana e dopo, senza restare a secco.</small></a>
+<a class="guide-card" href="https://memo32milano-ops.github.io/kit-prima-casa/misure-prima-di-comprare/">Misure da prendere prima di comprare mobili e tessili<small>Materasso, piano cottura, attacchi e porte: le misure che evitano i resi.</small></a>
+<a class="guide-card" href="https://memo32milano-ops.github.io/kit-prima-casa/affitto-breve-dotazioni/">Affitto breve: dotazioni per ospiti, lockbox e sicurezza<small>Biancheria a rotazione, self check-in e verifiche di sicurezza per gli ospiti.</small></a>
+    </div>
+  </div>
+</section>
 
 <section id="faq" class="faq" aria-labelledby="faq-title">
   <div class="wrap">
@@ -1592,6 +1660,19 @@ if(generated){
   document.getElementById("stickyBar").classList.add("show");
   render();
 }
+</script>
+
+<script>
+(function(){
+  var b=document.getElementById("btnCopyLink");
+  if(!b) return;
+  b.addEventListener("click",function(){
+    var url="https://memo32milano-ops.github.io/kit-prima-casa/?utm_source=share&utm_medium=social&utm_campaign=kit-share";
+    function done(){ b.textContent="Link copiato"; setTimeout(function(){b.textContent="Copia il link";},2200); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done).catch(function(){ window.prompt("Copia il link:",url); }); }
+    else { window.prompt("Copia il link:",url); }
+  });
+})();
 </script>
 </body>
 </html>
