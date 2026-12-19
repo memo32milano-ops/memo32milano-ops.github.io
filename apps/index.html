@@ -201,7 +201,7 @@ function card(a){
  var play=a.play?'<a class="btn play" href="'+PLAY+a.play+'" target="_blank" rel="noopener">▶ Google Play</a>':'<span class="btn play soon">Google Play — قريبًا</span>';
  var apple=a.apple?'<a class="btn apple" href="'+APPLE+a.apple+'" target="_blank" rel="noopener"> App Store</a>':'<span class="btn apple soon">App Store — قريبًا</span>';
  var head=a.icon?'<img class="appicon" src="'+a.icon+'" alt="أيقونة '+a.name+'" loading="lazy">':'<div class="flag">'+a.flag+'</div>';
- return '<article class="card" data-name="'+a.name.toLowerCase()+' '+a.desc+'">'+head+<h3>'+a.name+'</h3><p>'+a.desc+'</p><div class="btns">'+play+apple+'</div></article>';
+ return '<article class="card" data-name="'+a.name.toLowerCase()+' '+a.desc+'">'+head+'<h3>'+a.name+'</h3><p>'+a.desc+'</p><div class="btns">'+play+apple+'</div></article>';
 }
 document.getElementById('langGrid').innerHTML=languages.map(card).join('');
 document.getElementById('licGrid').innerHTML=licences.map(card).join('');
