@@ -40,7 +40,7 @@
   var results=document.getElementById('search-results');
   var index=null;
   function norm(s){return (s||'').toLowerCase().replace(/[ً-ٰٟ]/g,'').replace(/[إأآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');}
-  fetch('/dalilarab-preview/assets/search-index.json').then(function(r){return r.json();}).then(function(j){index=j;}).catch(function(){});
+  fetch('/assets/search-index.json').then(function(r){return r.json();}).then(function(j){index=j;}).catch(function(){});
   input.addEventListener('input',function(){
     var q=norm(input.value.trim()),shown=0;
     cards.forEach(function(c){

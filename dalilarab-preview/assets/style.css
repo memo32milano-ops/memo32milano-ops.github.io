@@ -113,3 +113,54 @@ footer.site a{padding:8px 0;min-height:40px}
 .src-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 @media(max-width:820px){.bar{gap:8px}.logo{font-size:18px}.logo small{display:none}#lang-switch{padding:7px 6px}}
 @media(max-width:480px){body{font-size:17px}.hero h1{font-size:30px}}
+
+/* --- redesign v3 --- */
+@font-face{font-family:Cairo;src:url(https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hOA-W1Q.ttf) format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:Cairo;src:url(https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hAc5W1Q.ttf) format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:Cairo;src:url(https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hEk5W1Q.ttf) format('truetype');font-weight:900;font-display:swap}
+body{font-family:Cairo,system-ui,Tahoma,sans-serif}
+a:hover{color:#7d6410}
+.ad-slot{display:none}
+.fgrid{grid-template-columns:2fr 1fr 1fr 1fr 1fr}
+.card{border-color:#c9d6ee;padding:0;overflow:hidden}
+.card .cover{height:110px;background:linear-gradient(135deg,var(--navy),#2a4d94);position:relative;display:flex;align-items:flex-end;padding:14px}
+.card .cover.c2{background:linear-gradient(135deg,#7d6410,var(--gold))}
+.card .cover.c3{background:linear-gradient(135deg,#0d3b2e,#177a5b)}
+.card .cover.c4{background:linear-gradient(135deg,#4a1d5e,#7b3fa0)}
+.card .cover.c5{background:linear-gradient(135deg,#7a2a1d,#b5502f)}
+.card .cover.c6{background:linear-gradient(135deg,#123f5e,#1d7aa8)}
+.card .cover svg{width:44px;height:44px;stroke:var(--gold2);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.card .in{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.card.featured{grid-column:span 2}
+@media(max-width:700px){.card.featured{grid-column:span 1}}
+.hero{padding:44px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr}}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.countries{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.countries a{background:rgba(255,255,255,.08);border:1px solid #3d5b99;color:#fff;border-radius:999px;padding:9px 16px;font-weight:700;min-height:44px;display:inline-flex;align-items:center;gap:7px}
+.countries a:hover{border-color:var(--gold2);color:var(--gold2)}
+.flag{width:22px;height:15px;border-radius:3px;display:inline-block;box-shadow:0 0 0 1px rgba(255,255,255,.35)}
+.trust{margin-top:22px;color:#cdd9f2;font-size:14.5px;border-top:1px solid #2c4a85;padding-top:14px}
+.phone{background:#0d2650;border:1px solid #35508c;border-radius:30px;padding:18px;box-shadow:var(--sh)}
+.phone h3{margin:0 0 12px;color:#fff;font-size:17px}
+.phone .apps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.phone .apps img{width:100%;border-radius:14px}
+.phone p{color:#cdd9f2;font-size:13.5px;margin:12px 0 0}
+.latest{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-top:26px}
+.latest b{color:var(--navy)}
+.btn.ghost{background:transparent}
+.follow .btn.ghost{border-color:var(--navy);color:var(--navy)!important}
+.band .btn.ghost{border-color:var(--gold2);color:var(--gold2)!important}
+.job{border:1px solid #c9d6ee;border-radius:18px;background:#fff;padding:22px;margin-bottom:16px;box-shadow:0 4px 16px rgba(10,31,68,.05)}
+.job h3{margin:0 0 6px;color:var(--navy);font-size:20px}
+.job .meta{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.job .meta span{background:#eef3fd;color:var(--navy2);border-radius:999px;padding:4px 13px;font-size:13.5px;font-weight:700}
+.job .sal{background:#f3ead0!important;color:#7d6410!important}
+.job ul{margin:8px 0 14px;padding-inline-start:22px;color:#2c3a58}
+.job .src{color:var(--mut);font-size:13.5px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.filters button{font:inherit;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 18px;cursor:pointer;min-height:44px}
+.filters button.on{background:var(--navy);color:#fff}
+section{padding:40px 0 4px}
+.band{margin:40px 0 4px}
