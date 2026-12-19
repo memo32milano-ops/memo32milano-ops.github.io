@@ -170,3 +170,21 @@ section{padding:40px 0 4px}
 .apply-box .apply-btn{display:inline-block;margin:8px 0;font-size:17px}
 .job h3 a{color:var(--navy);text-decoration:none}
 .job h3 a:hover{text-decoration:underline}
+
+/* Country flag identities */
+body{--c1:var(--navy);--c2:var(--gold);--c3:var(--navy2)}
+body.country-it{--c1:#008C45;--c2:#F4F5F0;--c3:#CD212A}
+body.country-de{--c1:#1a1a1a;--c2:#DD0000;--c3:#FFCC00}
+body.country-fr{--c1:#0055A4;--c2:#FFFFFF;--c3:#EF4135}
+body.country-nl{--c1:#AE1C28;--c2:#FFFFFF;--c3:#21468B;--c4:#FF7900}
+body.country-es{--c1:#AA151B;--c2:#F1BF00;--c3:#AA151B}
+body.country-remote{--c1:#003399;--c2:#FFCC00;--c3:#003399}
+.flag-strip{height:10px;background:linear-gradient(90deg,var(--c1) 0 33.3%,var(--c2) 33.3% 66.6%,var(--c3) 66.6% 100%);margin:-46px 0 34px}
+body.country-nl .flag-strip{background:linear-gradient(90deg,var(--c1) 0 25%,var(--c2) 25% 50%,var(--c3) 50% 75%,var(--c4) 75% 100%)}
+body.country-es .flag-strip{background:linear-gradient(90deg,var(--c1) 0 25%,var(--c2) 25% 75%,var(--c1) 75% 100%)}
+body.country-remote .flag-strip{background:linear-gradient(90deg,var(--c1) 0 70%,var(--c2) 70% 100%)}
+body[class*="country-"] .page-hero{box-shadow:inset 0 -6px 0 var(--c1)}
+body[class*="country-"] .job{border-top:6px solid var(--c1);border-inline-start:6px solid var(--c3)}
+body[class*="country-"] .job h3 a{color:var(--navy)}
+body[class*="country-"] .apply-box{border-color:var(--c1);box-shadow:0 10px 30px rgba(10,31,68,.12),inset 0 6px 0 var(--c3)}
+body[class*="country-"] article.body h2{border-inline-start:5px solid var(--c1);padding-inline-start:12px}
