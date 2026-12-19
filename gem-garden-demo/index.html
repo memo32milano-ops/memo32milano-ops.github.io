@@ -33,29 +33,41 @@ const cv=document.getElementById('c'),x=cv.getContext('2d'),N=8,S=100;
 const gems=[
  {c1:'#ff8fa3',c2:'#e11d48',c3:'#881337',shape:'heart'},
  {c1:'#93c5fd',c2:'#2563eb',c3:'#172554',shape:'drop'},
- {c1:'#86efac',c2:'#16a34a',c3:'#052e16',shape:'hex'},
- {c1:'#fde68a',c2:'#f59e0b',c3:'#78350f',shape:'diamond'},
+ {c1:'#bbf7d0',c2:'#22c55e',c3:'#14532d',shape:'cushion'},
+ {c1:'#fef08a',c2:'#facc15',c3:'#a16207',shape:'star'},
  {c1:'#d8b4fe',c2:'#9333ea',c3:'#3b0764',shape:'round'},
- {c1:'#fdba74',c2:'#ea580c',c3:'#7c2d12',shape:'cushion'}];
+ {c1:'#fed7aa',c2:'#f97316',c3:'#9a3412',shape:'diamond'}];
 let board=[],score=0,moves=25,busy=false,sel=null,parts=[],floats=[],sound=true,anim=null,shake=0;
 const rnd=()=>Math.floor(Math.random()*6);
 function newBoard(){board=Array.from({length:N},()=>Array.from({length:N},rnd));while(find().size){for(const k of find()){let[a,b]=k.split(',').map(Number);board[a][b]=rnd()}}if(!hasMove())newBoard()}
 function find(){let s=new Set();for(let r=0;r<N;r++)for(let c=0;c<N;c++){let v=board[r][c];if(v<0)continue;if(c<6&&board[r][c+1]==v&&board[r][c+2]==v)[0,1,2].forEach(i=>s.add(r+','+(c+i)));if(r<6&&board[r+1][c]==v&&board[r+2][c]==v)[0,1,2].forEach(i=>s.add((r+i)+','+c))}return s}
 function hasMove(){for(let r=0;r<N;r++)for(let c=0;c<N;c++)for(let[d,e]of[[1,0],[0,1]]){let r2=r+d,c2=c+e;if(r2>=N||c2>=N)continue;[board[r][c],board[r2][c2]]=[board[r2][c2],board[r][c]];let ok=find().size;[board[r][c],board[r2][c2]]=[board[r2][c2],board[r][c]];if(ok)return true}return false}
 function pathShape(g,cx,cy,r){x.beginPath();let s=g.shape;
- if(s=='round')x.arc(cx,cy,r,0,7);
- else if(s=='diamond'){x.moveTo(cx,cy-r*1.15);x.lineTo(cx+r,cy);x.lineTo(cx,cy+r*1.15);x.lineTo(cx-r,cy);x.closePath()}
- else if(s=='hex'){for(let i=0;i<6;i++){let a=Math.PI/3*i-Math.PI/2,px=cx+Math.cos(a)*r,py=cy+Math.sin(a)*r;i?x.lineTo(px,py):x.moveTo(px,py)}x.closePath()}
- else if(s=='cushion'){x.roundRect(cx-r,cy-r*.82,r*2,r*1.64,r*.45)}
- else if(s=='drop'){x.moveTo(cx,cy-r*1.2);x.bezierCurveTo(cx+r*1.05,cy-r*.1,cx+r*.75,cy+r,cx,cy+r);x.bezierCurveTo(cx-r*.75,cy+r,cx-r*1.05,cy-r*.1,cx,cy-r*1.2)}
- else{x.moveTo(cx,cy+r);x.bezierCurveTo(cx-r*1.35,cy+r*.15,cx-r*.75,cy-r*1.05,cx,cy-r*.35);x.bezierCurveTo(cx+r*.75,cy-r*1.05,cx+r*1.35,cy+r*.15,cx,cy+r)}}
+ if(s=='round')x.arc(cx,cy,r*.96,0,7);
+ else if(s=='diamond'){x.moveTo(cx,cy-r*1.08);x.quadraticCurveTo(cx+r*.18,cy-r*.72,cx+r*.96,cy);x.quadraticCurveTo(cx+r*.18,cy+r*.72,cx,cy+r*1.08);x.quadraticCurveTo(cx-r*.18,cy+r*.72,cx-r*.96,cy);x.quadraticCurveTo(cx-r*.18,cy-r*.72,cx,cy-r*1.08)}
+ else if(s=='star'){for(let i=0;i<10;i++){let a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.52:r*1.02,px=cx+Math.cos(a)*rr,py=cy+Math.sin(a)*rr;i?x.lineTo(px,py):x.moveTo(px,py)}x.closePath()}
+ else if(s=='cushion'){x.roundRect(cx-r*.94,cy-r*.94,r*1.88,r*1.88,r*.42)}
+ else if(s=='drop'){x.moveTo(cx,cy-r*1.12);x.bezierCurveTo(cx+r*.28,cy-r*.55,cx+r*.98,cy-r*.05,cx+r*.92,cy+r*.38);x.bezierCurveTo(cx+r*.86,cy+r*.86,cx+r*.45,cy+r*1.02,cx,cy+r*1.02);x.bezierCurveTo(cx-r*.45,cy+r*1.02,cx-r*.86,cy+r*.86,cx-r*.92,cy+r*.38);x.bezierCurveTo(cx-r*.98,cy-r*.05,cx-r*.28,cy-r*.55,cx,cy-r*1.12)}
+ else{x.moveTo(cx,cy+r*1.02);x.bezierCurveTo(cx-r*1.08,cy+r*.42,cx-r*1.02,cy-r*.28,cx-r*.58,cy-r*.72);x.bezierCurveTo(cx-r*.25,cy-r*1.02,cx,cy-r*.72,cx,cy-r*.38);x.bezierCurveTo(cx,cy-r*.72,cx+r*.25,cy-r*1.02,cx+r*.58,cy-r*.72);x.bezierCurveTo(cx+r*1.02,cy-r*.28,cx+r*1.08,cy+r*.42,cx,cy+r*1.02)}}
 function drawGem(v,cx,cy,scale=1,alpha=1){if(v<0)return;let g=gems[v];x.save();x.globalAlpha=alpha;
- x.fillStyle='#0007';x.beginPath();x.ellipse(cx,cy+34*scale,34*scale,10*scale,0,0,7);x.fill();
- let gr=x.createRadialGradient(cx-16*scale,cy-22*scale,5,cx,cy,58*scale);gr.addColorStop(0,'#ffffff');gr.addColorStop(.22,g.c1);gr.addColorStop(.62,g.c2);gr.addColorStop(1,g.c3);
- pathShape(g,cx,cy,40*scale);x.fillStyle=gr;x.fill();x.lineWidth=4;x.strokeStyle='#ffffffcc';x.stroke();
- pathShape(g,cx,cy,29*scale);x.strokeStyle='#ffffff55';x.lineWidth=3;x.stroke();
- x.beginPath();x.ellipse(cx-16*scale,cy-22*scale,15*scale,8*scale,-.6,0,7);x.fillStyle='#ffffffdd';x.fill();
- x.beginPath();x.arc(cx+18*scale,cy+18*scale,5*scale,0,7);x.fillStyle='#ffffff88';x.fill();x.restore()}
+ // ground shadow
+ x.fillStyle='rgba(0,0,0,.38)';x.beginPath();x.ellipse(cx+3*scale,cy+42*scale,38*scale,11*scale,0,0,7);x.fill();
+ // dark candy outline / extruded base
+ pathShape(g,cx,cy+5*scale,45*scale);x.fillStyle=g.c3;x.fill();
+ // main glossy body
+ let gr=x.createLinearGradient(cx,cy-48*scale,cx,cy+48*scale);gr.addColorStop(0,g.c1);gr.addColorStop(.38,g.c2);gr.addColorStop(1,g.c3);
+ pathShape(g,cx,cy,45*scale);x.fillStyle=gr;x.fill();x.lineJoin='round';x.lineWidth=5*scale;x.strokeStyle='rgba(255,255,255,.92)';x.stroke();
+ // inner bevel
+ pathShape(g,cx,cy-2*scale,36*scale);let ig=x.createRadialGradient(cx-15*scale,cy-24*scale,4,cx,cy,52*scale);ig.addColorStop(0,'rgba(255,255,255,.95)');ig.addColorStop(.32,g.c1);ig.addColorStop(1,'rgba(0,0,0,.16)');x.fillStyle=ig;x.globalAlpha=alpha*.55;x.fill();x.globalAlpha=alpha;
+ // candy pattern clipped inside
+ x.save();pathShape(g,cx,cy,43*scale);x.clip();x.strokeStyle='rgba(255,255,255,.34)';x.lineWidth=7*scale;
+ for(let i=-2;i<3;i++){x.beginPath();x.moveTo(cx-52*scale,cy+(i*22+18)*scale);x.quadraticCurveTo(cx,cy+(i*22-4)*scale,cx+52*scale,cy+(i*22+18)*scale);x.stroke()}
+ x.fillStyle='rgba(0,0,0,.18)';x.beginPath();x.ellipse(cx,cy+48*scale,52*scale,24*scale,0,0,7);x.fill();x.restore();
+ // top gloss + sparkle
+ x.beginPath();x.ellipse(cx-17*scale,cy-25*scale,19*scale,10*scale,-.55,0,7);x.fillStyle='rgba(255,255,255,.92)';x.fill();
+ x.beginPath();x.ellipse(cx-24*scale,cy-31*scale,7*scale,4*scale,-.55,0,7);x.fillStyle='#fff';x.fill();
+ x.fillStyle='rgba(255,255,255,.95)';x.beginPath();let sx=cx+23*scale,sy=cy-18*scale;x.moveTo(sx,sy-9*scale);x.lineTo(sx+3*scale,sy-3*scale);x.lineTo(sx+9*scale,sy);x.lineTo(sx+3*scale,sy+3*scale);x.lineTo(sx,sy+9*scale);x.lineTo(sx-3*scale,sy+3*scale);x.lineTo(sx-9*scale,sy);x.lineTo(sx-3*scale,sy-3*scale);x.closePath();x.fill();
+ x.restore()}
 function draw(t=0){x.clearRect(0,0,800,800);
  for(let r=0;r<N;r++)for(let c=0;c<N;c++){x.fillStyle=(r+c)%2?'#ffffff14':'#ffffff24';x.beginPath();x.roundRect(c*S+6,r*S+6,88,88,18);x.fill()}
  let off=anim?anim.off(t):{};
