@@ -1,9 +1,10 @@
 // Dalil Arab — light interactions: nav, language suggestion (no forced redirect), share, site-wide search
 (function(){
+  var BASE=location.pathname.indexOf('/dalilarab-preview/')===0?'/dalilarab-preview':'';
   var b=document.querySelector('.burger'),n=document.querySelector('nav.main');
   if(b&&n){b.addEventListener('click',function(){n.classList.toggle('open');b.setAttribute('aria-expanded',n.classList.contains('open'));});}
   var ls=document.getElementById('lang-switch');
-  if(ls){ls.addEventListener('change',function(){var v=ls.value;try{localStorage.setItem('dalil-lang',v);}catch(e){}location.href=(v==='ar'?'/':'/'+v+'/');});}
+  if(ls){ls.addEventListener('change',function(){var v=ls.value;try{localStorage.setItem('dalil-lang',v);}catch(e){}location.href=BASE+(v==='ar'?'/':'/'+v+'/');});}
   // Language suggestion banner: visitor chooses, decision saved, never auto-redirect
   try{
     var saved=localStorage.getItem('dalil-lang');
@@ -15,7 +16,7 @@
       bar.innerHTML='<p>🌐 '+names[dev]+'?</p>';
       var yes=document.createElement('button');yes.className='yes';yes.textContent=names[dev];
       var no=document.createElement('button');no.textContent='العربية';
-      yes.onclick=function(){try{localStorage.setItem('dalil-lang',dev);}catch(e){}location.href='/'+dev+'/';};
+      yes.onclick=function(){try{localStorage.setItem('dalil-lang',dev);}catch(e){}location.href=BASE+'/'+dev+'/';};
       no.onclick=function(){try{localStorage.setItem('dalil-lang','ar');}catch(e){}bar.remove();};
       bar.appendChild(yes);bar.appendChild(no);document.body.appendChild(bar);
     }
@@ -40,7 +41,7 @@
   var results=document.getElementById('search-results');
   var index=null;
   function norm(s){return (s||'').toLowerCase().replace(/[ً-ٰٟ]/g,'').replace(/[إأآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');}
-  fetch('/assets/search-index.json').then(function(r){return r.json();}).then(function(j){index=j;}).catch(function(){});
+  fetch(BASE+'/assets/search-index.json').then(function(r){return r.json();}).then(function(j){index=j;}).catch(function(){});
   input.addEventListener('input',function(){
     var q=norm(input.value.trim()),shown=0;
     cards.forEach(function(c){
