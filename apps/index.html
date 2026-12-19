@@ -32,6 +32,8 @@ h2{font-size:21px;margin-bottom:4px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
 .card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:8px}
 .card .flag{font-size:40px;line-height:1}
+.appicon{width:72px;height:72px;border-radius:18px;object-fit:cover;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.social{width:56px;height:56px}
 .card h3{font-size:19px}
 .card p{color:var(--muted);font-size:14px;line-height:1.7;flex:1}
 .price{color:var(--accent);font-weight:800;font-size:16px}
@@ -46,7 +48,7 @@ body.android .btn.apple,body.ios .btn.play{order:2}
 .note{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:12px 14px;color:var(--muted);font-size:13px;line-height:1.8;margin-top:14px}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:26px 16px 40px;line-height:1.9}
 .hidden{display:none!important}
-@media(max-width:520px){h1{font-size:25px}.grid{grid-template-columns:1fr 1fr;gap:10px}.card{padding:14px}.card h3{font-size:16px}.card .flag{font-size:32px}.btns{flex-direction:column}.btn{padding:10px 6px;font-size:13px}}
+@media(max-width:520px){h1{font-size:25px}.grid{grid-template-columns:1fr 1fr;gap:10px}.card{padding:14px}.card h3{font-size:16px}.card .flag{font-size:32px}.appicon{width:60px;height:60px;border-radius:15px}.btns{flex-direction:column}.btn{padding:10px 6px;font-size:13px}}
 </style>
 </head>
 <body>
@@ -58,6 +60,8 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:26px 16px 40p
 <nav>
   <a href="#languages">🌍 تطبيقات اللغات</a>
   <a href="#licence">🚗 تطبيقات الرخصة</a>
+  <a href="#games">🎲 ألعابنا</a>
+  <a href="#other">🕌 تطبيقات أخرى</a>
   <a href="#tools">🧰 أدوات ومنتجات</a>
   <a href="#templates">🎮 متجر القوالب</a>
   <a href="#follow">📱 تابعنا</a>
@@ -75,6 +79,18 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:26px 16px 40p
   <h2>🚗 تطبيقات الرخصة</h2>
   <p class="sec-sub">استعد لامتحان رخصة القيادة النظري بلغتك.</p>
   <div class="grid" id="licGrid"></div>
+</section>
+
+<section id="games">
+  <h2>🎲 ألعابنا</h2>
+  <p class="sec-sub">ألعابنا المنشورة على المتاجر، العبها مجانًا.</p>
+  <div class="grid" id="gameGrid"></div>
+</section>
+
+<section id="other">
+  <h2>🕌 تطبيقات أخرى</h2>
+  <p class="sec-sub">تطبيقات دينية وعملية من VENTI Studios.</p>
+  <div class="grid" id="otherGrid"></div>
 </section>
 
 <section id="tools">
@@ -137,19 +153,19 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:26px 16px 40p
   <p class="sec-sub">فيديوهات يومية من داخل التطبيقات، وخدمات وأخبار للعرب في أوروبا.</p>
   <div class="grid">
     <article class="card" data-name="tiktok تيك توك">
-      <div class="flag">🎵</div><h3>TikTok</h3><p>@memo_milano — فيديوهات تعليم لغة قصيرة كل يوم.</p>
+      <svg class="social" viewBox="0 0 48 48" aria-label="TikTok"><rect width="48" height="48" rx="11" fill="#000"/><path fill="#25F4EE" d="M32.5 8c.6 4.3 3 7 7.5 7.6v5.2c-2.8 0-5.3-.9-7.5-2.5v12.4c0 6-4.2 9.8-9.7 9.8A9.4 9.4 0 1 1 32.5 31v-5.6a4.1 4.1 0 1 0 3 4V8h-3z" transform="translate(-1.4 1.2)"/><path fill="#FE2C55" d="M32.5 8c.6 4.3 3 7 7.5 7.6v5.2c-2.8 0-5.3-.9-7.5-2.5v12.4c0 6-4.2 9.8-9.7 9.8A9.4 9.4 0 1 1 32.5 31v-5.6a4.1 4.1 0 1 0 3 4V8h-3z" transform="translate(1.4 -1)"/><path fill="#fff" d="M32.5 8c.6 4.3 3 7 7.5 7.6v5.2c-2.8 0-5.3-.9-7.5-2.5v12.4c0 6-4.2 9.8-9.7 9.8A9.4 9.4 0 1 1 32.5 31v-5.6a4.1 4.1 0 1 0 3 4V8h-3z"/></svg><h3>TikTok</h3><p>@memo_milano — فيديوهات تعليم لغة قصيرة كل يوم.</p>
       <div class="btns"><a class="btn primary wide" href="https://www.tiktok.com/@memo_milano" target="_blank" rel="noopener">تابعنا</a></div>
     </article>
     <article class="card" data-name="instagram انستجرام">
-      <div class="flag">📸</div><h3>Instagram</h3><p>@parliitaliano.app — كلمات ومواقف إيطالية يومية.</p>
+      <svg class="social" viewBox="0 0 48 48" aria-label="Instagram"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".65" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#igg)"/><rect x="11" y="11" width="26" height="26" rx="8" fill="none" stroke="#fff" stroke-width="3"/><circle cx="24" cy="24" r="6.5" fill="none" stroke="#fff" stroke-width="3"/><circle cx="33.5" cy="14.5" r="2.2" fill="#fff"/></svg><h3>Instagram</h3><p>@parliitaliano.app — كلمات ومواقف إيطالية يومية.</p>
       <div class="btns"><a class="btn primary wide" href="https://www.instagram.com/parliitaliano.app" target="_blank" rel="noopener">تابعنا</a></div>
     </article>
     <article class="card" data-name="youtube يوتيوب">
-      <div class="flag">▶️</div><h3>YouTube</h3><p>@parliitalianoapp — شورتس ودروس من داخل التطبيق.</p>
+      <svg class="social" viewBox="0 0 48 48" aria-label="YouTube"><rect x="3" y="10" width="42" height="28" rx="8" fill="#FF0000"/><path d="M20 17.5v13l11-6.5z" fill="#fff"/></svg><h3>YouTube</h3><p>@parliitalianoapp — شورتس ودروس من داخل التطبيق.</p>
       <div class="btns"><a class="btn primary wide" href="https://www.youtube.com/@parliitalianoapp" target="_blank" rel="noopener">اشترك</a></div>
     </article>
     <article class="card" data-name="facebook دليل العرب أوروبا فيسبوك">
-      <div class="flag">🇪🇺</div><h3>دليل العرب في أوروبا</h3><p>صفحة فيسبوك: أخبار وخدمات عملية للعرب المقيمين في أوروبا.</p>
+      <svg class="social" viewBox="0 0 48 48" aria-label="Facebook"><circle cx="24" cy="24" r="22" fill="#1877F2"/><path fill="#fff" d="M30.5 44V27h5.7l.9-6.6h-6.6v-4.2c0-1.9.5-3.2 3.3-3.2h3.5V7.1c-.6-.1-2.7-.3-5.1-.3-5 0-8.5 3.1-8.5 8.7v4.9H18V27h5.7v17z"/></svg><h3>دليل العرب في أوروبا</h3><p>صفحة فيسبوك: أخبار وخدمات عملية للعرب المقيمين في أوروبا.</p>
       <div class="btns"><a class="btn primary wide" href="https://www.facebook.com/profile.php?id=61597691073169" target="_blank" rel="noopener">تابع الصفحة</a></div>
     </article>
   </div>
@@ -161,26 +177,36 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:26px 16px 40p
 var PLAY='https://play.google.com/store/apps/details?id=';
 var APPLE='https://apps.apple.com/app/id';
 var languages=[
- {flag:'🇮🇹',name:'Parli Italiano',desc:'تعلّم الإيطالية من الصفر حتى الاحتراف، بلغتك أنت.',play:'com.parliitaliano.Pro',apple:'6831816531'},
- {flag:'🇫🇷',name:'Parle Français',desc:'تعلّم الفرنسية للحياة والعمل في فرنسا.',play:'com.ventistudios.parlefrancais',apple:null},
- {flag:'🇩🇪',name:'Sprich Deutsch',desc:'تعلّم الألمانية للحياة والعمل في ألمانيا.',play:'com.ventistudios.sprichdeutsch',apple:null},
- {flag:'🇪🇸',name:'Habla Español',desc:'تعلّم الإسبانية خطوة بخطوة وبمواقف حقيقية.',play:'com.ventistudios.hablaespanol',apple:null},
- {flag:'🇬🇧',name:'Speak English',desc:'تعلّم الإنجليزية للسفر والعمل والحياة اليومية.',play:'com.ventistudios.speakenglish',apple:null},
- {flag:'🇰🇷',name:'Hangugeo',desc:'تعلّم الكورية من الحروف حتى المحادثة.',play:'com.ventistudios.hangugeo',apple:null},
- {flag:'🇨🇳',name:'Shuo Zhongwen',desc:'تعلّم الصينية الماندرين بأسلوب بسيط وعملي.',play:'com.ventistudios.shuozhongwen',apple:null},
- {flag:'🇯🇵',name:'Nihongo',desc:'تعلّم اليابانية من الصفر حتى المحادثة اليومية.',play:'com.ventistudios.nihongo',apple:null}
+ {flag:'🇮🇹',name:'Parli Italiano',icon:'icons/parli-italiano.svg',desc:'تعلّم الإيطالية من الصفر حتى الاحتراف، بلغتك أنت.',play:'com.parliitaliano.Pro',apple:'6831816531'},
+ {flag:'🇫🇷',name:'Parle Français',icon:'icons/parle-francais.svg',desc:'تعلّم الفرنسية للحياة والعمل في فرنسا.',play:'com.ventistudios.parlefrancais',apple:null},
+ {flag:'🇩🇪',name:'Sprich Deutsch',icon:'icons/sprich-deutsch.svg',desc:'تعلّم الألمانية للحياة والعمل في ألمانيا.',play:'com.ventistudios.sprichdeutsch',apple:null},
+ {flag:'🇪🇸',name:'Habla Español',icon:'icons/habla-espanol.svg',desc:'تعلّم الإسبانية خطوة بخطوة وبمواقف حقيقية.',play:'com.ventistudios.hablaespanol',apple:null},
+ {flag:'🇬🇧',name:'Speak English',icon:'icons/speak-english.svg',desc:'تعلّم الإنجليزية للسفر والعمل والحياة اليومية.',play:'com.ventistudios.speakenglish',apple:null},
+ {flag:'🇰🇷',name:'Hangugeo',icon:'icons/hangugeo.svg',desc:'تعلّم الكورية من الحروف حتى المحادثة.',play:'com.ventistudios.hangugeo',apple:null},
+ {flag:'🇨🇳',name:'Shuo Zhongwen',icon:'icons/shuo-zhongwen.svg',desc:'تعلّم الصينية الماندرين بأسلوب بسيط وعملي.',play:'com.ventistudios.shuozhongwen',apple:null},
+ {flag:'🇯🇵',name:'Nihongo',icon:'icons/nihongo.svg',desc:'تعلّم اليابانية من الصفر حتى المحادثة اليومية.',play:'com.ventistudios.nihongo',apple:null}
 ];
 var licences=[
- {flag:'🇮🇹',name:'Patente Italiana',desc:'استعد لامتحان رخصة القيادة الإيطالية B بلغتك، حوالي 50 لغة.',play:'com.memo.patentemondo',apple:'6831966088'},
+ {flag:'🇮🇹',name:'Patente Italiana',icon:'icons/patente-italiana.svg',desc:'استعد لامتحان رخصة القيادة الإيطالية B بلغتك، حوالي 50 لغة.',play:'com.memo.patentemondo',apple:'6831966088'},
  {flag:'🇫🇷',name:'Permis France: Code 2026',desc:'استعد لامتحان رخصة القيادة الفرنسية النظري.',play:null,apple:null}
+];
+var games=[
+ {name:'توكتوك ع الدائري',icon:'icons/tuktuk.svg',desc:'سوق التوكتوك على الدائري، وصّل الركاب واكسب في زحمة القاهرة.',play:'com.tweety.ontheringroad',apple:null},
+ {name:'Bus Escape: Color Jam',icon:'icons/bus-escape.svg',desc:'رتّب الحافلات الملونة وطلّع كل راكب في حافلة لونه.',play:'com.ventistudios.busescape',apple:null}
+];
+var others=[
+ {name:'دولة التلاوة: قرآن وأذان',icon:'icons/dawlat-tilawa.svg',desc:'مواقيت الصلاة والأذان والقرآن والأذكار والقبلة، رفيقك الإيماني في كل مكان.',play:'com.islamicitaly.prayer',apple:'6831822746'}
 ];
 function card(a){
  var play=a.play?'<a class="btn play" href="'+PLAY+a.play+'" target="_blank" rel="noopener">▶ Google Play</a>':'<span class="btn play soon">Google Play — قريبًا</span>';
  var apple=a.apple?'<a class="btn apple" href="'+APPLE+a.apple+'" target="_blank" rel="noopener"> App Store</a>':'<span class="btn apple soon">App Store — قريبًا</span>';
- return '<article class="card" data-name="'+a.name.toLowerCase()+' '+a.desc+'"><div class="flag">'+a.flag+'</div><h3>'+a.name+'</h3><p>'+a.desc+'</p><div class="btns">'+play+apple+'</div></article>';
+ var head=a.icon?'<img class="appicon" src="'+a.icon+'" alt="أيقونة '+a.name+'" loading="lazy">':'<div class="flag">'+a.flag+'</div>';
+ return '<article class="card" data-name="'+a.name.toLowerCase()+' '+a.desc+'">'+head+<h3>'+a.name+'</h3><p>'+a.desc+'</p><div class="btns">'+play+apple+'</div></article>';
 }
 document.getElementById('langGrid').innerHTML=languages.map(card).join('');
 document.getElementById('licGrid').innerHTML=licences.map(card).join('');
+document.getElementById('gameGrid').innerHTML=games.map(card).join('');
+document.getElementById('otherGrid').innerHTML=others.map(card).join('');
 var ua=navigator.userAgent||'';
 if(/android/i.test(ua))document.body.classList.add('android');
 else if(/iphone|ipad|ipod/i.test(ua))document.body.classList.add('ios');
