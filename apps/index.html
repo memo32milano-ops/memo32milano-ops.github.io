@@ -13,18 +13,37 @@
 :root{--bg:#0b1020;--card:#151c33;--card2:#1b2442;--text:#f4f6ff;--muted:#aab4d4;--accent:#f5c542;--accent2:#2dd4bf;--line:#28335c;--radius:18px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:radial-gradient(900px 500px at 80% -100px,#1d2a5e 0,var(--bg) 60%);color:var(--text);min-height:100vh}
-header{text-align:center;padding:34px 18px 8px}
-.logo{font-size:15px;letter-spacing:4px;color:var(--accent);font-weight:800}
-h1{font-size:30px;margin:8px 0 6px;line-height:1.35}
-.sub{color:var(--muted);font-size:15px;line-height:1.7;max-width:560px;margin:0 auto}
-nav{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 12px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#070b18;color:var(--text);min-height:100vh;overflow-x:hidden}
+.hero{position:relative;text-align:center;padding:44px 18px 26px;overflow:hidden;background:radial-gradient(700px 420px at 50% -120px,rgba(245,197,66,.28),transparent 65%),radial-gradient(600px 380px at 85% 10%,rgba(45,212,191,.18),transparent 60%),radial-gradient(600px 380px at 10% 20%,rgba(59,90,246,.35),transparent 60%),linear-gradient(180deg,#0d1531 0%,#0b1020 78%,#070b18 100%)}
+.hero::after{content:"";position:absolute;inset:auto -20% -70px -20%;height:140px;background:radial-gradient(50% 100% at 50% 0,rgba(245,197,66,.14),transparent 70%);pointer-events:none}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(245,197,66,.1);border:1px solid rgba(245,197,66,.45);color:#ffd968;padding:7px 16px;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:3px;box-shadow:0 0 24px rgba(245,197,66,.18)}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}
+h1{font-size:clamp(32px,8.5vw,52px);margin:18px auto 10px;line-height:1.25;font-weight:900;max-width:640px}
+h1 .gold{background:linear-gradient(92deg,#ffe9a3,#f5c542 45%,#e8a81c);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.sub{color:#c3cbE8;color:#c3cbe8;font-size:16px;line-height:1.85;max-width:560px;margin:0 auto}
+.stats{display:flex;justify-content:center;gap:10px;margin:22px auto 4px;max-width:560px}
+.stat{flex:1;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:12px 6px;backdrop-filter:blur(6px)}
+.stat b{display:block;font-size:22px;color:#ffd968;line-height:1.2}
+.stat span{font-size:12px;color:var(--muted);font-weight:600}
+.marquee{margin:24px -18px 2px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;gap:14px;width:max-content;animation:slide 26s linear infinite;padding:6px 0}
+.marquee img{width:58px;height:58px;border-radius:16px;box-shadow:0 10px 24px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.14)}
+@keyframes slide{to{transform:translateX(50%)}}
+@media(prefers-reduced-motion:reduce){.track{animation:none}}
+.spot{position:relative;max-width:640px;margin:20px auto 0;text-align:right;background:linear-gradient(150deg,rgba(245,197,66,.16),rgba(21,28,51,.92) 45%);border:1px solid rgba(245,197,66,.5);border-radius:22px;padding:18px;box-shadow:0 18px 44px rgba(0,0,0,.45),0 0 34px rgba(245,197,66,.12)}
+.spot .tag{position:absolute;top:-12px;right:18px;background:linear-gradient(92deg,#ffd968,#f5c542);color:#141414;font-size:12px;font-weight:900;padding:4px 14px;border-radius:999px}
+.spot-row{display:flex;gap:14px;align-items:center}
+.spot img{width:76px;height:76px;border-radius:19px;box-shadow:0 10px 26px rgba(0,0,0,.5)}
+.spot h3{font-size:21px;margin-bottom:3px}
+.spot p{color:var(--muted);font-size:14px;line-height:1.7}
+.spot .btns{margin-top:14px}
+nav{position:sticky;top:0;z-index:10;background:rgba(7,11,24,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:11px 12px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
-nav a{flex:0 0 auto;color:var(--text);text-decoration:none;background:var(--card2);border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600}
-nav a:active{background:var(--accent);color:#111}
-.search{max-width:640px;margin:16px auto 0;padding:0 16px}
-.search input{width:100%;padding:13px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px;outline:none}
-.search input:focus{border-color:var(--accent)}
+nav a{flex:0 0 auto;color:var(--text);text-decoration:none;background:rgba(255,255,255,.05);border:1px solid var(--line);padding:9px 16px;border-radius:999px;font-size:14px;font-weight:700;transition:.2s}
+nav a:hover,nav a:active{background:var(--accent);color:#111;border-color:var(--accent)}
+.search{max-width:640px;margin:18px auto 0;padding:0 16px}
+.search input{width:100%;padding:14px 18px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px;outline:none;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(245,197,66,.18)}
 main{max-width:980px;margin:0 auto;padding:8px 14px 30px}
 section{margin-top:30px;scroll-margin-top:70px}
 h2{font-size:21px;margin-bottom:4px}
@@ -48,14 +67,31 @@ body.android .btn.apple,body.ios .btn.play{order:2}
 .note{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:12px 14px;color:var(--muted);font-size:13px;line-height:1.8;margin-top:14px}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:26px 16px 40px;line-height:1.9}
 .hidden{display:none!important}
-@media(max-width:520px){h1{font-size:25px}.grid{grid-template-columns:1fr 1fr;gap:10px}.card{padding:14px}.card h3{font-size:16px}.card .flag{font-size:32px}.appicon{width:60px;height:60px;border-radius:15px}.btns{flex-direction:column}.btn{padding:10px 6px;font-size:13px}}
+@media(max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card{padding:14px}.card h3{font-size:16px}.card .flag{font-size:32px}.appicon{width:60px;height:60px;border-radius:15px}.btns{flex-direction:column}.btn{padding:10px 6px;font-size:13px}}
 </style>
 </head>
 <body>
-<header>
-  <div class="logo">VENTI STUDIOS</div>
-  <h1>كل روابطنا في مكان واحد</h1>
-  <p class="sub">تطبيقات تعليم لغات ورخص قيادة للمهاجرين في أوروبا، أدوات ومنتجات رقمية، وقوالب ألعاب. اختر القسم اللي يناسبك.</p>
+<header class="hero">
+  <div class="badge"><i></i>VENTI STUDIOS</div>
+  <h1>لغتك الجديدة تبدأ من هنا،<br><span class="gold">وكل روابطنا في مكان واحد</span></h1>
+  <p class="sub">تطبيقات تعليم لغات ورخص قيادة للمهاجرين في أوروبا، بلغتك أنت، مع أدوات ومنتجات رقمية وقوالب ألعاب.</p>
+  <div class="stats">
+    <div class="stat"><b>8</b><span>تطبيقات لغات</span></div>
+    <div class="stat"><b>15</b><span>تطبيقًا ومنتجًا</span></div>
+    <div class="stat"><b>2</b><span>رخصة قيادة أوروبية</span></div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="track"><img src="icons/parli-italiano.svg" alt="" loading="lazy"><img src="icons/parle-francais.svg" alt="" loading="lazy"><img src="icons/sprich-deutsch.svg" alt="" loading="lazy"><img src="icons/habla-espanol.svg" alt="" loading="lazy"><img src="icons/speak-english.svg" alt="" loading="lazy"><img src="icons/hangugeo.svg" alt="" loading="lazy"><img src="icons/shuo-zhongwen.svg" alt="" loading="lazy"><img src="icons/nihongo.svg" alt="" loading="lazy"><img src="icons/patente-italiana.svg" alt="" loading="lazy"><img src="icons/dawlat-tilawa.svg" alt="" loading="lazy"><img src="icons/bus-escape.svg" alt="" loading="lazy"><img src="icons/tuktuk.svg" alt="" loading="lazy"><img src="icons/parli-italiano.svg" alt="" loading="lazy"><img src="icons/parle-francais.svg" alt="" loading="lazy"><img src="icons/sprich-deutsch.svg" alt="" loading="lazy"><img src="icons/habla-espanol.svg" alt="" loading="lazy"><img src="icons/speak-english.svg" alt="" loading="lazy"><img src="icons/hangugeo.svg" alt="" loading="lazy"><img src="icons/shuo-zhongwen.svg" alt="" loading="lazy"><img src="icons/nihongo.svg" alt="" loading="lazy"><img src="icons/patente-italiana.svg" alt="" loading="lazy"><img src="icons/dawlat-tilawa.svg" alt="" loading="lazy"><img src="icons/bus-escape.svg" alt="" loading="lazy"><img src="icons/tuktuk.svg" alt="" loading="lazy"></div></div>
+  <div class="spot">
+    <span class="tag">⭐ الأكثر طلبًا</span>
+    <div class="spot-row">
+      <img src="icons/parli-italiano.svg" alt="أيقونة Parli Italiano">
+      <div><h3>Parli Italiano 🇮🇹</h3><p>تعلّم الإيطالية من الصفر حتى الاحتراف: دروس، مهن، حياة في إيطاليا، وامتحانات A2 وB1.</p></div>
+    </div>
+    <div class="btns">
+      <a class="btn play primary" href="https://play.google.com/store/apps/details?id=com.parliitaliano.Pro" target="_blank" rel="noopener">▶ Google Play</a>
+      <a class="btn apple" href="https://apps.apple.com/app/id6831816531" target="_blank" rel="noopener"> App Store</a>
+    </div>
+  </div>
 </header>
 <nav>
   <a href="#languages">🌍 تطبيقات اللغات</a>
