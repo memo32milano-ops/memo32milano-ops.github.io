@@ -9,7 +9,7 @@
  "theme_color": "#0a1f44",
  "icons": [
   {
-   "src": "/assets/favicon.svg",
+   "src": "/dalilarab-preview/assets/favicon.svg",
    "sizes": "any",
    "type": "image/svg+xml"
   }

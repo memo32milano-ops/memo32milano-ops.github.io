@@ -115,9 +115,9 @@ footer.site a{padding:8px 0;min-height:40px}
 @media(max-width:480px){body{font-size:17px}.hero h1{font-size:30px}}
 
 /* --- redesign v3 --- */
-@font-face{font-family:Cairo;src:url(https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hOA-W1Q.ttf) format('truetype');font-weight:400;font-display:swap}
-@font-face{font-family:Cairo;src:url(https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hAc5W1Q.ttf) format('truetype');font-weight:700;font-display:swap}
-@font-face{font-family:Cairo;src:url(https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hEk5W1Q.ttf) format('truetype');font-weight:900;font-display:swap}
+@font-face{font-family:Cairo;src:url(/assets/fonts/cairo-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Cairo;src:url(/assets/fonts/cairo-700.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Cairo;src:url(/assets/fonts/cairo-900.woff2) format('woff2');font-weight:900;font-display:swap}
 body{font-family:Cairo,system-ui,Tahoma,sans-serif}
 a:hover{color:#7d6410}
 .ad-slot{display:none}
@@ -164,3 +164,9 @@ a:hover{color:#7d6410}
 .filters button.on{background:var(--navy);color:#fff}
 section{padding:40px 0 4px}
 .band{margin:40px 0 4px}
+
+.apply-box{border:2px solid var(--gold);border-radius:18px;background:linear-gradient(180deg,#fffdf4,#fff);padding:22px;margin:28px 0 8px;box-shadow:var(--sh)}
+.apply-box h2{margin-top:0;color:var(--navy)}
+.apply-box .apply-btn{display:inline-block;margin:8px 0;font-size:17px}
+.job h3 a{color:var(--navy);text-decoration:none}
+.job h3 a:hover{text-decoration:underline}

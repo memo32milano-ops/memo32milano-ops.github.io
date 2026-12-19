@@ -17,7 +17,10 @@
       ],
       "date": "2026-12-19",
       "apply_url": "https://europeanjobdays.eu/en/job/infermierie-laureatie-e-iscrittie-allalbo-graduated-and-registered-nurses",
-      "source": "EURES – European Job Days"
+      "source": "EURES – European Job Days",
+      "slug": "registered-nurse-corridonia-sarnano",
+      "cc": "it",
+      "url": "/jobs/it/registered-nurse-corridonia-sarnano/"
     },
     {
       "country": "Italy",
@@ -35,7 +38,10 @@
       ],
       "date": "2026-12-02",
       "apply_url": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16764",
-      "source": "Regione Lazio – Centri per l'Impiego"
+      "source": "Regione Lazio – Centri per l'Impiego",
+      "slug": "electrical-security-systems-installer-pomezia",
+      "cc": "it",
+      "url": "/jobs/it/electrical-security-systems-installer-pomezia/"
     },
     {
       "country": "Italy",
@@ -53,7 +59,10 @@
       ],
       "date": "2026-12-07",
       "apply_url": "https://regione.lazio.it/cittadini/lavoro/offerte-lavoro/16493",
-      "source": "Regione Lazio – Centri per l'Impiego"
+      "source": "Regione Lazio – Centri per l'Impiego",
+      "slug": "industrial-plumber-albano-laziale",
+      "cc": "it",
+      "url": "/jobs/it/industrial-plumber-albano-laziale/"
     },
     {
       "country": "Italy",
@@ -70,7 +79,10 @@
       ],
       "date": "2026-12-19",
       "apply_url": "https://europeanjobdays.eu/en/job/project-manager-35",
-      "source": "EURES – European Job Days"
+      "source": "EURES – European Job Days",
+      "slug": "industrial-construction-project-manager-monfalcone",
+      "cc": "it",
+      "url": "/jobs/it/industrial-construction-project-manager-monfalcone/"
     },
     {
       "country": "Italy",
@@ -87,7 +99,10 @@
       ],
       "date": "2026-12-09",
       "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTAwOTM2NyAxNw?jvDisplayLanguage=it",
-      "source": "EURES (europa.eu)"
+      "source": "EURES (europa.eu)",
+      "slug": "electronics-plumbing-salesperson-latina",
+      "cc": "it",
+      "url": "/jobs/it/electronics-plumbing-salesperson-latina/"
     },
     {
       "country": "Germany",
@@ -104,7 +119,10 @@
       ],
       "date": "2026-12-08",
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004126435-S",
-      "source": "Bundesagentur für Arbeit"
+      "source": "Bundesagentur für Arbeit",
+      "slug": "nursing-specialist-bernburg",
+      "cc": "de",
+      "url": "/jobs/de/nursing-specialist-bernburg/"
     },
     {
       "country": "Germany",
@@ -121,7 +139,10 @@
       ],
       "date": "2026-12-10",
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20632-664B775DA163D457F3F-S",
-      "source": "Bundesagentur für Arbeit"
+      "source": "Bundesagentur für Arbeit",
+      "slug": "nursing-specialist-hilpoltstein",
+      "cc": "de",
+      "url": "/jobs/de/nursing-specialist-hilpoltstein/"
     },
     {
       "country": "Germany",
@@ -137,7 +158,10 @@
       ],
       "date": "2026-12-17",
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004172161-S",
-      "source": "Bundesagentur für Arbeit"
+      "source": "Bundesagentur für Arbeit",
+      "slug": "care-worker-berlin",
+      "cc": "de",
+      "url": "/jobs/de/care-worker-berlin/"
     },
     {
       "country": "Germany",
@@ -153,7 +177,10 @@
       ],
       "date": "2026-12-14",
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-298715c6-78fe-43c6--S",
-      "source": "Bundesagentur für Arbeit"
+      "source": "Bundesagentur für Arbeit",
+      "slug": "healthcare-nursing-assistant-stralsund",
+      "cc": "de",
+      "url": "/jobs/de/healthcare-nursing-assistant-stralsund/"
     },
     {
       "country": "Germany",
@@ -170,7 +197,10 @@
       ],
       "date": "2026-12-14",
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209029568-S",
-      "source": "Bundesagentur für Arbeit"
+      "source": "Bundesagentur für Arbeit",
+      "slug": "benefits-specialist-assistant-berlin-neukolln",
+      "cc": "de",
+      "url": "/jobs/de/benefits-specialist-assistant-berlin-neukolln/"
     },
     {
       "country": "France",
@@ -187,7 +217,10 @@
       ],
       "date": "2026-12-19",
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9928357",
-      "source": "France Travail"
+      "source": "France Travail",
+      "slug": "non-destructive-testing-engineer-haillan",
+      "cc": "fr",
+      "url": "/jobs/fr/non-destructive-testing-engineer-haillan/"
     },
     {
       "country": "France",
@@ -204,7 +237,10 @@
       ],
       "date": "2026-12-19",
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9941337",
-      "source": "France Travail"
+      "source": "France Travail",
+      "slug": "social-educational-counsellor-saintes",
+      "cc": "fr",
+      "url": "/jobs/fr/social-educational-counsellor-saintes/"
     },
     {
       "country": "France",
@@ -220,7 +256,10 @@
       ],
       "date": "2026-12-18",
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9884871",
-      "source": "France Travail"
+      "source": "France Travail",
+      "slug": "prosthetics-orthotics-specialist-saint-sebastien",
+      "cc": "fr",
+      "url": "/jobs/fr/prosthetics-orthotics-specialist-saint-sebastien/"
     },
     {
       "country": "France",
@@ -236,7 +275,10 @@
       ],
       "date": "2026-12-14",
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9764720",
-      "source": "France Travail"
+      "source": "France Travail",
+      "slug": "palliative-home-care-nurse-villeurbanne",
+      "cc": "fr",
+      "url": "/jobs/fr/palliative-home-care-nurse-villeurbanne/"
     },
     {
       "country": "France",
@@ -253,7 +295,10 @@
       ],
       "date": "2026-12-19",
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9927220",
-      "source": "France Travail"
+      "source": "France Travail",
+      "slug": "occupational-health-nurse-vernon",
+      "cc": "fr",
+      "url": "/jobs/fr/occupational-health-nurse-vernon/"
     },
     {
       "country": "Netherlands",
@@ -270,7 +315,10 @@
       ],
       "date": "2026-12-19",
       "apply_url": "https://jobs.werkenvoornederland.nl/DJI/job/Doktersassistente/1357150957/",
-      "source": "Werken voor Nederland (حكومة هولندا)"
+      "source": "Werken voor Nederland (حكومة هولندا)",
+      "slug": "medical-assistant-alphen-aan-den-rijn",
+      "cc": "nl",
+      "url": "/jobs/nl/medical-assistant-alphen-aan-den-rijn/"
     },
     {
       "country": "Netherlands",
@@ -286,7 +334,10 @@
       ],
       "date": "2026-12-07",
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/RO-2026-5729",
-      "source": "Werken voor Nederland (حكومة هولندا)"
+      "source": "Werken voor Nederland (حكومة هولندا)",
+      "slug": "court-usher-amsterdam",
+      "cc": "nl",
+      "url": "/jobs/nl/court-usher-amsterdam/"
     },
     {
       "country": "Netherlands",
@@ -302,7 +353,10 @@
       ],
       "date": "2026-12-10",
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/OM-2026-3420",
-      "source": "Werken voor Nederland (حكومة هولندا)"
+      "source": "Werken voor Nederland (حكومة هولندا)",
+      "slug": "management-assistant-amsterdam",
+      "cc": "nl",
+      "url": "/jobs/nl/management-assistant-amsterdam/"
     },
     {
       "country": "Netherlands",
@@ -318,7 +372,10 @@
       ],
       "date": "2026-12-03",
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/DJI-2026-2143",
-      "source": "Werken voor Nederland (حكومة هولندا)"
+      "source": "Werken voor Nederland (حكومة هولندا)",
+      "slug": "procurement-consultant-veenhuizen",
+      "cc": "nl",
+      "url": "/jobs/nl/procurement-consultant-veenhuizen/"
     },
     {
       "country": "Netherlands",
@@ -335,7 +392,10 @@
       ],
       "date": "2026-12-15",
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/OCW-2026-2236",
-      "source": "Werken voor Nederland (حكومة هولندا)"
+      "source": "Werken voor Nederland (حكومة هولندا)",
+      "slug": "cultural-heritage-research-assistant-amersfoort",
+      "cc": "nl",
+      "url": "/jobs/nl/cultural-heritage-research-assistant-amersfoort/"
     },
     {
       "country": "Spain",
@@ -351,7 +411,10 @@
       ],
       "date": "2026-12-11",
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&CA=11&id=112026020553&ret=B",
-      "source": "SEPE – Sistema Nacional de Empleo"
+      "source": "SEPE – Sistema Nacional de Empleo",
+      "slug": "elderly-care-nurse-don-benito",
+      "cc": "es",
+      "url": "/jobs/es/elderly-care-nurse-don-benito/"
     },
     {
       "country": "Spain",
@@ -367,7 +430,10 @@
       ],
       "date": "2026-12-17",
       "apply_url": "https://sexpeemplea.juntaex.es/index.php?modulo=ofertas&pagina=datos.php&&codigo_oferta=112026024902&accion_buscar=1&limite&paginador=0&ssid=9CQW773VBR",
-      "source": "SEXPE / SEPE"
+      "source": "SEXPE / SEPE",
+      "slug": "nurses-badajoz",
+      "cc": "es",
+      "url": "/jobs/es/nurses-badajoz/"
     },
     {
       "country": "Spain",
@@ -383,7 +449,10 @@
       ],
       "date": "2026-12-10",
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008719&ret=A&origen=ultimasOfertas&idFlujo=jY0E1yqV5wwD5SPKG6lxUoA3344",
-      "source": "SEPE – Sistema Nacional de Empleo"
+      "source": "SEPE – Sistema Nacional de Empleo",
+      "slug": "heavy-truck-driver-ce-llanera",
+      "cc": "es",
+      "url": "/jobs/es/heavy-truck-driver-ce-llanera/"
     },
     {
       "country": "Spain",
@@ -400,7 +469,10 @@
       ],
       "date": "2026-12-11",
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=132026009967&ret=B&idFlujo=kAfuuZu8sP4WqMVbO4x7GQb1159",
-      "source": "SEPE – Sistema Nacional de Empleo"
+      "source": "SEPE – Sistema Nacional de Empleo",
+      "slug": "trailer-driver-meco",
+      "cc": "es",
+      "url": "/jobs/es/trailer-driver-meco/"
     },
     {
       "country": "Spain",
@@ -418,7 +490,10 @@
       ],
       "date": "2026-12-15",
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=162026013956&ret=A&origen=ultimasOfertas&idFlujo=RsIDkBHKbD_5NoAwSj51dVx9105",
-      "source": "SEPE – Sistema Nacional de Empleo"
+      "source": "SEPE – Sistema Nacional de Empleo",
+      "slug": "waste-collection-truck-driver-amurrio",
+      "cc": "es",
+      "url": "/jobs/es/waste-collection-truck-driver-amurrio/"
     },
     {
       "country": "Remote / Europe",
@@ -435,7 +510,10 @@
       ],
       "date": "2026-12-01",
       "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/Y2JjY2U4ZTMtN2YxOC00NWYxLWE2M2MtZTIzZjgxNWNiNTI5IDgx?jvDisplayLanguage=en&lang=en",
-      "source": "EURES (europa.eu)"
+      "source": "EURES (europa.eu)",
+      "slug": "finance-solutions-lead-remote",
+      "cc": "remote",
+      "url": "/jobs/remote/finance-solutions-lead-remote/"
     },
     {
       "country": "Remote / Europe",
@@ -453,7 +531,10 @@
       ],
       "date": "2026-11-30",
       "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQxNzAxNCAxMjE?jvDisplayLanguage=en&lang=en",
-      "source": "EURES (europa.eu)"
+      "source": "EURES (europa.eu)",
+      "slug": "communications-officer-uppsala",
+      "cc": "remote",
+      "url": "/jobs/remote/communications-officer-uppsala/"
     },
     {
       "country": "Remote / Europe",
@@ -471,7 +552,10 @@
       ],
       "date": "2026-12-19",
       "apply_url": "https://www.ecdc.europa.eu/en/about-us/work-us/vacancies/administrative-assistant-3",
-      "source": "ECDC (وكالة الاتحاد الأوروبي)"
+      "source": "ECDC (وكالة الاتحاد الأوروبي)",
+      "slug": "administrative-assistant-ecdc-stockholm",
+      "cc": "remote",
+      "url": "/jobs/remote/administrative-assistant-ecdc-stockholm/"
     },
     {
       "country": "Remote / Europe",
@@ -488,7 +572,10 @@
       ],
       "date": "2026-12-10",
       "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTAwMDEtMTAwNDA1NDgwOC1TIDE?lang=en",
-      "source": "EURES (europa.eu)"
+      "source": "EURES (europa.eu)",
+      "slug": "senior-jvm-kotlin-developer-jena",
+      "cc": "remote",
+      "url": "/jobs/remote/senior-jvm-kotlin-developer-jena/"
     }
   ]
 }
