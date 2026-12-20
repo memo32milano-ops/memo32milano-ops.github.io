@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "jobs": [
     {
       "country": "Italy",
@@ -618,7 +618,10 @@
       "title": "ممرض متخصص / أخصائي رعاية علاجية تربوية",
       "slug": "13916-44610625-123-s",
       "cc": "de",
-      "url": "/jobs/de/13916-44610625-123-s/"
+      "url": "/jobs/de/13916-44610625-123-s/",
+      "archived": true,
+      "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
+      "archived_date": "2026-12-20"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14271-1663875-1-S",
@@ -813,7 +816,10 @@
       "title": "طاهٍ في فريق متنقل لمطاعم شركات",
       "slug": "16957-00000399-s",
       "cc": "de",
-      "url": "/jobs/de/16957-00000399-s/"
+      "url": "/jobs/de/16957-00000399-s/",
+      "archived": true,
+      "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
+      "archived_date": "2026-12-20"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208761149-S",
@@ -878,7 +884,10 @@
       "title": "موظف إداري في مكتب جمعية اجتماعية",
       "slug": "16345-0068849295-s",
       "cc": "de",
-      "url": "/jobs/de/16345-0068849295-s/"
+      "url": "/jobs/de/16345-0068849295-s/",
+      "archived": true,
+      "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
+      "archived_date": "2026-12-20"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208925201-S",
@@ -921,7 +930,10 @@
       "title": "ممرض رعاية عامة حاصل على دبلوم الدولة",
       "slug": "9753087",
       "cc": "fr",
-      "url": "/jobs/fr/9753087/"
+      "url": "/jobs/fr/9753087/",
+      "archived": true,
+      "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
+      "archived_date": "2026-12-20"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9933398",
@@ -1195,7 +1207,10 @@
       "title": "مساعد إداري",
       "slug": "217jxrg",
       "cc": "fr",
-      "url": "/jobs/fr/217jxrg/"
+      "url": "/jobs/fr/217jxrg/",
+      "archived": true,
+      "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
+      "archived_date": "2026-12-20"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9873507",
@@ -1217,7 +1232,10 @@
       "title": "فني مكتب مساعدة ودعم معلوماتي",
       "slug": "9873507",
       "cc": "fr",
-      "url": "/jobs/fr/9873507/"
+      "url": "/jobs/fr/9873507/",
+      "archived": true,
+      "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
+      "archived_date": "2026-12-20"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/projectsecretaris-onderzoeksteam-circulaire-economie-PBL-2026-3402",
@@ -2344,6 +2362,783 @@
       "slug": "1859950178",
       "cc": "es",
       "url": "/jobs/es/1859950178/"
+    },
+    {
+      "apply_url": "https://regione.lazio.it/cittadini/lavoro/offerte-lavoro/16902",
+      "city": "Monterotondo",
+      "company": "غير مذكور في الإعلان",
+      "contract": "عقد تدرّب مهني (Apprendistato Professionalizzante)، دوام كامل",
+      "country": "Italy",
+      "country_ar": "إيطاليا",
+      "date": "2026-12-20",
+      "requirements": [
+        "دبلوم ثانوية عليا يتيح دخول الجامعة (إلزامي)",
+        "إنجليزية B1 مفضّلة، وإتقان Word وExcel إلزامي",
+        "العمر 18-29 سنة للتدرّب، أو بلا حد عمري لمستفيدي إعانة البطالة",
+        "آخر موعد: 30 ديسمبر 2026"
+      ],
+      "salary": "1600 يورو إجمالي، 14 دفعة سنويًا",
+      "source": "Regione Lazio – Centri per l'Impiego",
+      "title": "مشغّل إدخال بيانات بعقد تدرّب مهني في مونتيروتوندو",
+      "slug": "lazio-16902",
+      "cc": "it",
+      "url": "/jobs/it/lazio-16902/"
+    },
+    {
+      "apply_url": "https://regione.lazio.it/cittadini/lavoro/offerte-lavoro/16901",
+      "city": "Guidonia Montecelio",
+      "company": "غير مذكور في الإعلان",
+      "contract": "عقد محدد المدة 6 أشهر، دوام كامل",
+      "country": "Italy",
+      "country_ar": "إيطاليا",
+      "date": "2026-12-20",
+      "requirements": [
+        "شهادة إعدادية (Licenza Media) إلزامية",
+        "رخصة B وشهادة CQC لنقل البضائع إلزاميتان",
+        "سيارة شخصية مفضّلة",
+        "آخر موعد: 31 ديسمبر 2026"
+      ],
+      "salary": "13 يورو وفق CCNL Edilizia المستوى 3 (الفترة غير مذكورة في الإعلان)",
+      "source": "Regione Lazio – Centri per l'Impiego",
+      "title": "سائقا خلاطة/مضخة خرسانة (مركبات ثقيلة) في غويدونيا مونتيتشيليو",
+      "slug": "lazio-16901",
+      "cc": "it",
+      "url": "/jobs/it/lazio-16901/"
+    },
+    {
+      "apply_url": "https://regione.lazio.it/cittadini/lavoro/offerte-lavoro/16900",
+      "city": "Roma",
+      "company": "غير مذكور في الإعلان",
+      "contract": "عقد محدد المدة 4 أشهر، دوام جزئي 20 ساعة بنظام الورديات",
+      "country": "Italy",
+      "country_ar": "إيطاليا",
+      "date": "2026-12-20",
+      "requirements": [
+        "خبرة إلزامية في خدمات النظافة والصحة",
+        "رخصة قيادة B إلزامية",
+        "آخر موعد: 31 ديسمبر 2026"
+      ],
+      "salary": "13000 يورو إجمالي سنويًا (RAL)",
+      "source": "Regione Lazio – Centri per l'Impiego",
+      "title": "عامل نظافة مبانٍ بدوام جزئي في روما",
+      "slug": "lazio-16900",
+      "cc": "it",
+      "url": "/jobs/it/lazio-16900/"
+    },
+    {
+      "apply_url": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16887",
+      "city": "Artena",
+      "company": "te.mar. srl",
+      "contract": "عقد محدد المدة 6 أشهر (تجربة مع إمكانية التثبيت)، دوام كامل",
+      "country": "Italy",
+      "country_ar": "إيطاليا",
+      "date": "2026-12-20",
+      "requirements": [
+        "دبلوم ثانوية عليا إلزامي والدرجة الجامعية مفضّلة",
+        "خبرة Geometra لا تقل عن 5 سنوات (إلزامية)",
+        "إيطالية C2 إلزامية وإنجليزية B1 مفضّلة، مع AutoCAD وOffice",
+        "رخصة B وسيارة شخصية إلزاميتان",
+        "آخر موعد: 31 ديسمبر 2026"
+      ],
+      "salary": "32400 يورو إجمالي سنويًا (RAL)",
+      "source": "Regione Lazio – Centri per l'Impiego",
+      "title": "فني إنشاءات مدنية / مشرف موقع بناء في أرتينا",
+      "slug": "lazio-16887",
+      "cc": "it",
+      "url": "/jobs/it/lazio-16887/"
+    },
+    {
+      "apply_url": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16820",
+      "city": "Nettuno",
+      "company": "غير مذكور في الإعلان",
+      "contract": "عقد غير محدد المدة، دوام جزئي عمودي",
+      "country": "Italy",
+      "country_ar": "إيطاليا",
+      "date": "2026-12-20",
+      "requirements": [
+        "خبرة إلزامية في الرعاية المنزلية",
+        "إيطالية C2 إلزامية",
+        "شهادة إعدادية، ورخصة B مفضّلة",
+        "آخر موعد: 31 ديسمبر 2026"
+      ],
+      "salary": "غير مذكور في الإعلان (حسب CCNL العمل المنزلي، مستوى CS)",
+      "source": "Regione Lazio – Centri per l'Impiego",
+      "title": "مقدّم/ة رعاية منزلية (Badante) بعقد دائم في نيتونو",
+      "slug": "lazio-16820",
+      "cc": "it",
+      "url": "/jobs/it/lazio-16820/"
+    },
+    {
+      "apply_url": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16852",
+      "city": "Roma",
+      "company": "غير مذكور في الإعلان",
+      "contract": "عقد تدرّب مهني، دوام كامل من الاثنين إلى الجمعة",
+      "country": "Italy",
+      "country_ar": "إيطاليا",
+      "date": "2026-12-20",
+      "requirements": [
+        "دبلوم ثانوية عليا",
+        "خبرة إلزامية في السكرتارية ومسك الحسابات",
+        "إيطالية C2 إلزامية، وExcel إلزامي",
+        "آخر موعد: 31 ديسمبر 2026"
+      ],
+      "salary": "1129.88 يورو شهريًا",
+      "source": "Regione Lazio – Centri per l'Impiego",
+      "title": "موظف/ة سكرتارية لعيادة أسنان في روما",
+      "slug": "lazio-16852",
+      "cc": "it",
+      "url": "/jobs/it/lazio-16852/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=092026035061&ret=A&origen=ultimasOfertas&CA=09&idFlujo=gnZJSlenI3ON0K3QIoNncd28781",
+      "city": "Vilafranca del Penedès",
+      "company": "غير مذكور في الإعلان",
+      "contract": "مدة العقد 150 يومًا (تغطية إجازة أمومة)، الدوام غير مذكور في الإعلان",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-20",
+      "requirements": [
+        "خبرة 6 أشهر في المهنة",
+        "اللغة الكتالانية مطلوبة",
+        "التسجيل عبر بوابة Feina Activa، مرجع 92330788",
+        "آخر موعد: 17 مارس 2027"
+      ],
+      "salary": "ابتداءً من 1600 يورو إجمالي شهريًا",
+      "source": "Sistema Nacional de Empleo (SEPE)",
+      "title": "أخصائي/ة تربية اجتماعية لخدمة SIS في فيلافرانكا ديل بينيديس",
+      "slug": "092026035061",
+      "cc": "es",
+      "url": "/jobs/es/092026035061/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&CA=10&id=102026578643",
+      "city": "Teulada",
+      "company": "غير مذكور في الإعلان",
+      "contract": "دوام كامل 40 ساعة أسبوعيًا، نوع العقد غير مذكور في الإعلان",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-20",
+      "requirements": [
+        "مؤهل معتمد/معادل: شهادة الرعاية الاجتماعية الصحية أو مساعد تمريض TCAE أو ما يعادلها",
+        "سيارة شخصية مطلوبة",
+        "الالتحاق 24 ديسمبر 2026، ورديات صباحية/مسائية",
+        "آخر موعد: 02 مارس 2027"
+      ],
+      "salary": "نحو 1329 يورو إجمالي شهريًا في 14 دفعة",
+      "source": "Sistema Nacional de Empleo (SEPE)",
+      "title": "مساعد/ة رعاية منزلية لكبار السن في تيولادا-مورايرا",
+      "slug": "102026578643",
+      "cc": "es",
+      "url": "/jobs/es/102026578643/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&CA=10&id=102026578445",
+      "city": "Valencia",
+      "company": "غير مذكور في الإعلان",
+      "contract": "بديل إجازة أمومة، دوام جزئي 38 ساعة شهريًا، التحاق فوري",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-20",
+      "requirements": [
+        "مؤهل فني رعاية الأشخاص في حالة تبعية أو مساعد إقامة/تمريض أو ما يعادله",
+        "خبرة لا تقل عن 3 أشهر",
+        "آخر موعد: 25 فبراير 2027"
+      ],
+      "salary": "ابتدائي 1220 يورو إجمالي شهريًا في 12 دفعة إضافة إلى مكملات",
+      "source": "Sistema Nacional de Empleo (SEPE)",
+      "title": "مقدّم/ة رعاية في دار إقامة بدوام جزئي في فالنسيا",
+      "slug": "102026578445",
+      "cc": "es",
+      "url": "/jobs/es/102026578445/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&CA=10&id=102026578707",
+      "city": "Cocentaina",
+      "company": "غير مذكور في الإعلان",
+      "contract": "دوام جزئي (الاثنين/الأربعاء/الجمعة 10-14، الثلاثاء/الخميس 15-19)، نوع العقد غير مذكور في الإعلان",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-20",
+      "requirements": [
+        "درجة/دبلوم في العلاج الطبيعي",
+        "عضوية النقابة الرسمية لأخصائيي العلاج الطبيعي",
+        "استعداد للالتحاق الفوري وإرفاق سيرة ذاتية PDF",
+        "آخر موعد: 03 مارس 2027"
+      ],
+      "salary": "940 يورو مع الدفعات الإضافية موزعة (الفترة غير مذكورة صراحة في الإعلان)",
+      "source": "Sistema Nacional de Empleo (SEPE)",
+      "title": "أخصائي/ة علاج طبيعي بدوام جزئي في كوسنتاينا",
+      "slug": "102026578707",
+      "cc": "es",
+      "url": "/jobs/es/102026578707/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&CA=09&id=092026033817",
+      "city": "Olesa de Montserrat",
+      "company": "Residencia Sant Agustí",
+      "contract": "مدة العقد 90 يومًا، الدوام غير مذكور في الإعلان",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-20",
+      "requirements": [
+        "خبرة 12 شهرًا في المهنة",
+        "الإسبانية والكتالانية مطلوبتان",
+        "التسجيل عبر Feina Activa، مرجع 92329963",
+        "آخر موعد: 02 مارس 2027"
+      ],
+      "salary": "ابتداءً من 1422 يورو إجمالي شهريًا",
+      "source": "Sistema Nacional de Empleo (SEPE)",
+      "title": "مقدّم/ة رعاية مسنين في دار سانت أغوستي في أوليسا دي مونتسيرات",
+      "slug": "092026033817",
+      "cc": "es",
+      "url": "/jobs/es/092026033817/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&CA=10&id=102026578270",
+      "city": "La Pobla de Vallbona",
+      "company": "غير مذكور في الإعلان",
+      "contract": "عقد 40 ساعة، 6 أشهر ثم غير محدد المدة",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-20",
+      "requirements": [
+        "مؤهل مساعد تمريض أو رعاية اجتماعية صحية أو ما يعادله",
+        "خبرة 6 أشهر في المهنة",
+        "وسيلة نقل للوصول لمكان العمل والاستعداد للورديات وعطلات نهاية الأسبوع",
+        "آخر موعد: 22 فبراير 2027"
+      ],
+      "salary": "غير مذكور في الإعلان (حسب الاتفاقية)",
+      "source": "Sistema Nacional de Empleo (SEPE)",
+      "title": "مساعد/ة تمريض مسنين في لا بوبلا دي فالبونا",
+      "slug": "102026578270",
+      "cc": "es",
+      "url": "/jobs/es/102026578270/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=092026035073&ret=A&origen=ultimasOfertas&CA=09&idFlujo=gnZJSlenI3ON0K3QIoNncd28781",
+      "city": "Tortosa",
+      "company": "غير مذكور في الإعلان",
+      "contract": "مدة العقد 90 يومًا، الدوام غير مذكور في الإعلان",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-20",
+      "requirements": [
+        "خبرة 12 شهرًا في المهنة",
+        "نطاق العمل جنوب كتالونيا (Baix Ebre وMontsià وTerra Alta وRibera d'Ebre)",
+        "التسجيل عبر Feina Activa، مرجع 92330819",
+        "آخر موعد: 17 مارس 2027"
+      ],
+      "salary": "ابتداءً من 900 يورو إجمالي شهريًا",
+      "source": "Sistema Nacional de Empleo (SEPE)",
+      "title": "فني/ة صيانة في تورتوسا وجنوب كتالونيا",
+      "slug": "092026035073",
+      "cc": "es",
+      "url": "/jobs/es/092026035073/"
+    },
+    {
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20522-r8h54u0sw9-S",
+      "city": "Leverkusen",
+      "company": "Arbeiterwohlfahrt Seniorenzentrum Rheindorf gGmbH",
+      "contract": "دوام جزئي أو كامل، خدمة ليلية",
+      "country": "Germany",
+      "country_ar": "ألمانيا",
+      "date": "2026-12-20",
+      "requirements": [
+        "تدريب مكتمل كممرض/أخصائي تمريض أو رعاية مسنين أو تمريض عام",
+        "الاستعداد للعمل الليلي والتصرف بمسؤولية في الطوارئ",
+        "مستوى اللغة الألمانية غير مذكور في الإعلان",
+        "آخر موعد: 28 ديسمبر 2026"
+      ],
+      "salary": "3510.30 إلى 3701.21 يورو إجمالي شهريًا عند الدوام الكامل",
+      "source": "Bundesagentur für Arbeit",
+      "title": "أخصائي تمريض للخدمة الليلية في مركز لكبار السن",
+      "slug": "20522-r8h54u0sw9-s",
+      "cc": "de",
+      "url": "/jobs/de/20522-r8h54u0sw9-s/"
+    },
+    {
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004148609-S",
+      "city": "Itzehoe وLingen (Ems) وStendal وNeuruppin وHamm وKrefeld وGörlitz وWorms وKempten (Allgäu) وAalen",
+      "company": "RAN Fachpersonal GmbH",
+      "contract": "دوام كامل أو جزئي",
+      "country": "Germany",
+      "country_ar": "ألمانيا",
+      "date": "2026-12-20",
+      "requirements": [
+        "تدريب مكتمل ومُمتحن في رعاية المسنين أو التمريض",
+        "يُفضّل خبرة سنة إلى سنتين في رعاية المسنين المقيمين",
+        "إقامة لا تقل عن شهر قابلة للتمديد، والسكن والسفر على الشركة خارج منطقتك",
+        "مستوى اللغة الألمانية غير مذكور في الإعلان"
+      ],
+      "salary": "راتب أساسي ابتداءً من 4500 يورو إجمالي شهريًا عند الدوام الكامل",
+      "source": "Bundesagentur für Arbeit",
+      "title": "أخصائي تمريض في رعاية المسنين المقيمين",
+      "slug": "10001-1004148609-s",
+      "cc": "de",
+      "url": "/jobs/de/10001-1004148609-s/"
+    },
+    {
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19147-1796781648_8467c7cc-S",
+      "city": "Schwarzenbek",
+      "company": "Alloheim Senioren-Residenz St. Franziskus",
+      "contract": "دوام كامل، ورديات وليل وعطلات نهاية الأسبوع، البدء فورًا",
+      "country": "Germany",
+      "country_ar": "ألمانيا",
+      "date": "2026-12-20",
+      "requirements": [
+        "أخصائي تمريض (Pflegefachkraft)",
+        "حراسة ليلية دائمة في الدار",
+        "العمل بنظام الورديات والليل وعطلات نهاية الأسبوع",
+        "مستوى اللغة الألمانية غير مذكور في الإعلان"
+      ],
+      "salary": "24000 إلى 50400 يورو سنويًا",
+      "source": "Bundesagentur für Arbeit",
+      "title": "أخصائي تمريض لحراسة ليلية دائمة في دار مسنين",
+      "slug": "19147-1796781648-8467c7cc-s",
+      "cc": "de",
+      "url": "/jobs/de/19147-1796781648-8467c7cc-s/"
+    },
+    {
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209024706-S",
+      "city": "Recklinghausen",
+      "company": "Ökotech Ingenieurgesellschaft mbH",
+      "contract": "دوام كامل، الاثنين إلى الخميس 8-17 والجمعة 8-14",
+      "country": "Germany",
+      "country_ar": "ألمانيا",
+      "date": "2026-12-20",
+      "requirements": [
+        "تدريب مكتمل ككهربائي تركيبات أو إلكتروني طاقة وتقنية مبانٍ أو مؤهل مماثل",
+        "10 سنوات خبرة صناعية منها 5 في إصلاح الأعطال",
+        "رخصة قيادة فئة B",
+        "لياقة بدنية، ومكان العمل غير مهيأ لذوي الإعاقة الحركية",
+        "مستوى اللغة الألمانية غير مذكور في الإعلان"
+      ],
+      "salary": "25 يورو في الساعة عند توفر الخبرة المطلوبة",
+      "source": "Bundesagentur für Arbeit",
+      "title": "كهربائي صيانة في محطة طاقة",
+      "slug": "10000-1209024706-s",
+      "cc": "de",
+      "url": "/jobs/de/10000-1209024706-s/"
+    },
+    {
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004156447-S",
+      "city": "Fichtenberg وFornsbach",
+      "company": "Günter Kühnle Büromöbel",
+      "contract": "دوام كامل",
+      "country": "Germany",
+      "country_ar": "ألمانيا",
+      "date": "2026-12-20",
+      "requirements": [
+        "تدريب مكتمل كإلكتروني أو مؤهل مماثل",
+        "إتقان المخططات والرسومات الكهربائية",
+        "رخصة قيادة فئة B",
+        "مستوى اللغة الألمانية غير مذكور في الإعلان"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "Bundesagentur für Arbeit",
+      "title": "كهربائي تركيبات وصيانة",
+      "slug": "10001-1004156447-s",
+      "cc": "de",
+      "url": "/jobs/de/10001-1004156447-s/"
+    },
+    {
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004097126-S",
+      "city": "Nördlingen",
+      "company": "Hopf Packaging GmbH",
+      "contract": "دوام كامل، البدء فورًا",
+      "country": "Germany",
+      "country_ar": "ألمانيا",
+      "date": "2026-12-20",
+      "requirements": [
+        "خبرة في مجال المستودعات",
+        "رخصة رافعة شوكية (Staplerschein)",
+        "معرفة بالحاسوب",
+        "قدرة على التحمل البدني",
+        "مستوى اللغة الألمانية غير مذكور في الإعلان"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "Bundesagentur für Arbeit",
+      "title": "عامل مستودع مع قيادة رافعة شوكية",
+      "slug": "10001-1004097126-s",
+      "cc": "de",
+      "url": "/jobs/de/10001-1004097126-s/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9949908",
+      "city": "Louveciennes",
+      "company": "Korian",
+      "contract": "عقد دائم CDI، 35 ساعة أسبوعيًا",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-20",
+      "requirements": [
+        "شهادة الدولة لمساعد التمريض DEAS",
+        "خبرة سنة واحدة",
+        "دوام 7-19 أو 8-20 وعطلة نهاية أسبوع من كل أسبوعين",
+        "مستوى اللغة الفرنسية غير مذكور في الإعلان"
+      ],
+      "salary": "2200 إلى 2500 يورو شهريًا",
+      "source": "France Travail",
+      "title": "مساعد تمريض في دار رعاية مسنين",
+      "slug": "9949908",
+      "cc": "fr",
+      "url": "/jobs/fr/9949908/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9946292",
+      "city": "Mignaloux-Beauvoir",
+      "company": "VYV 3 Cœur d'Aquitaine",
+      "contract": "عقد دائم CDI بدوام كامل، 35 ساعة أسبوعيًا نهارًا",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-20",
+      "requirements": [
+        "شهادة الدولة لمساعد التمريض DEAS إلزامية",
+        "المبتدئون مقبولون",
+        "مستوى اللغة الفرنسية غير مذكور في الإعلان"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "France Travail",
+      "title": "مساعد تمريض في دار رعاية مسنين",
+      "slug": "9946292",
+      "cc": "fr",
+      "url": "/jobs/fr/9946292/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9947161",
+      "city": "Montigny-en-Gohelle",
+      "company": "EMEIS",
+      "contract": "عقد دائم CDI، 35 ساعة أسبوعيًا",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-20",
+      "requirements": [
+        "شهادة الدولة لمساعد التمريض",
+        "المبتدئون مقبولون ولو بخبرة تدريب فقط",
+        "مستوى اللغة الفرنسية غير مذكور في الإعلان"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "France Travail",
+      "title": "مساعد تمريض في دار رعاية مسنين",
+      "slug": "9947161",
+      "cc": "fr",
+      "url": "/jobs/fr/9947161/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9941825",
+      "city": "Saint-Maur-des-Fossés",
+      "company": "Groupement Bienvieillir en Île-de-France",
+      "contract": "عقد دائم CDI بدوام كامل، الاثنين إلى الجمعة 7-14",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-20",
+      "requirements": [
+        "شهادة الدولة لمساعد التمريض DEAS إلزامية",
+        "رخصة قيادة B إلزامية للتنقل اليومي",
+        "مناطق العمل Saint-Maur-des-Fossés وMaisons-Alfort وChampigny-sur-Marne",
+        "مستوى اللغة الفرنسية غير مذكور في الإعلان"
+      ],
+      "salary": "2414 يورو شهريًا",
+      "source": "France Travail",
+      "title": "مساعد تمريض منزلي",
+      "slug": "9941825",
+      "cc": "fr",
+      "url": "/jobs/fr/9941825/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9928194",
+      "city": "Longvic",
+      "company": "COMPASS GROUP",
+      "contract": "عقد دائم CDI، 35 ساعة أسبوعيًا، الاثنين إلى الجمعة",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-20",
+      "requirements": [
+        "شهادة طبخ CAP أو Bac Pro أو خبرة معتبرة",
+        "خبرة سنة واحدة",
+        "إتقان قواعد سلامة الغذاء HACCP",
+        "مستوى اللغة الفرنسية غير مذكور في الإعلان"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "France Travail",
+      "title": "طبّاخ في مطعم جماعي للشركات",
+      "slug": "9928194",
+      "cc": "fr",
+      "url": "/jobs/fr/9928194/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9941704",
+      "city": "Champigny-sur-Marne",
+      "company": "SISTEC",
+      "contract": "عقد دائم CDI بدوام كامل مع تنقلات متكررة",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-20",
+      "requirements": [
+        "شهادة في الكهرباء CAP أو BEP أو Bac Pro MELEC أو ما يعادلها",
+        "خبرة ناجحة 5 سنوات في وظيفة مماثلة",
+        "سيارة خدمة مجهزة وبطاقة وقود من الشركة",
+        "مستوى اللغة الفرنسية غير مذكور في الإعلان"
+      ],
+      "salary": "2000 إلى 2500 يورو شهريًا",
+      "source": "France Travail",
+      "title": "كهربائي متعدد المهام متنقل في إيل دو فرانس",
+      "slug": "9941704",
+      "cc": "fr",
+      "url": "/jobs/fr/9941704/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9876864",
+      "city": "Bourg-Achard",
+      "company": "MOMENTI",
+      "contract": "عقد دائم CDI، 37 ساعة أسبوعيًا",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-20",
+      "requirements": [
+        "تكوين Bac إلى Bac+2 في الهندسة الكهربائية أو الكهروتقنية",
+        "خبرة ناجحة في وظيفة مماثلة، والإعلان يطلب سنتين",
+        "مستوى اللغة الفرنسية غير مذكور في الإعلان"
+      ],
+      "salary": "30000 إلى 35000 يورو سنويًا في بيانات الإعلان، ونص الإعلان يذكر 26000 إلى 30000 يورو سنويًا",
+      "source": "France Travail",
+      "title": "كهربائي صناعي في مواقع صناعية",
+      "slug": "9876864",
+      "cc": "fr",
+      "url": "/jobs/fr/9876864/"
+    },
+    {
+      "apply_url": "https://www.werkenvoornederland.nl/vacatures/RO2669-2040-1172",
+      "city": "Rotterdam / Dordrecht",
+      "company": "Rechtbank Rotterdam",
+      "contract": "عقد محدد المدة سنة مع إمكانية التثبيت، 32-36 ساعة أسبوعيًا",
+      "country": "Netherlands",
+      "country_ar": "هولندا",
+      "date": "2026-12-20",
+      "requirements": [
+        "مستوى عمل وتفكير MBO مع خبرة ذات صلة لا تقل عن 4 سنوات في وظيفة خدمية موجهة للعملاء",
+        "إتقان جيد للغة الهولندية شفهيًا وكتابيًا",
+        "شهادة BHV وإسعافات أولية EHBO مفضلة ويمكن الحصول عليهما لدى الجهة",
+        "معرفة أساسية بـ Outlook وTeams وشهادة حسن سلوك VOG عند التعيين",
+        "آخر موعد: 31 ديسمبر 2026"
+      ],
+      "salary": "€2,677.24 - €3,246.16 إجمالي شهريًا على أساس 36 ساعة أسبوعيًا (سلم 4)",
+      "source": "Werken voor Nederland (werkenvoornederland.nl)",
+      "title": "موظف استقبال وخدمة جلسات محكمة (Bode) في روتردام ودوردريخت",
+      "slug": "ro2669-2040-1172",
+      "cc": "nl",
+      "url": "/jobs/nl/ro2669-2040-1172/"
+    },
+    {
+      "apply_url": "https://www.werkenvoornederland.nl/vacatures/plaatsvervangend-vestigingsdirecteur-DJI-2026-6729",
+      "city": "Leeuwarden",
+      "company": "Ministerie van Justitie en Veiligheid, Dienst Justitiële Inrichtingen",
+      "contract": "عقد محدد المدة سنة مع إمكانية التثبيت، 36 ساعة أسبوعيًا مع مناوبة إتاحة بالتناوب",
+      "country": "Netherlands",
+      "country_ar": "هولندا",
+      "date": "2026-12-20",
+      "requirements": [
+        "مستوى عمل وتفكير جامعي WO مثبت",
+        "مهارات قانونية ونفسية-اجتماعية وإدارية أعمال",
+        "خبرة في جهة حكومية وقيادة قيادات ميزة",
+        "خطاب تحفيز مطلوب وتقييم Assessment ضمن الإجراءات وشهادة VOG",
+        "آخر موعد: 22 ديسمبر 2026"
+      ],
+      "salary": "€5,353 - €7,956 إجمالي شهريًا على أساس 36 ساعة أسبوعيًا (سلم 13)",
+      "source": "Werken voor Nederland (werkenvoornederland.nl)",
+      "title": "نائب مدير مؤسسة احتجاز في ليواردن",
+      "slug": "plaatsvervangend-vestigingsdirecteur-dji-2026-6729",
+      "cc": "nl",
+      "url": "/jobs/nl/plaatsvervangend-vestigingsdirecteur-dji-2026-6729/"
+    },
+    {
+      "apply_url": "https://www.werkenvoornederland.nl/vacatures/senior-gerechtsjurist-bestuursrecht-vreemdelingenkamer-RO-2026-6581",
+      "city": "Groningen",
+      "company": "Rechtbank Noord-Nederland",
+      "contract": "عقد محدد المدة سنة مع إمكانية التثبيت، 36 ساعة أسبوعيًا",
+      "country": "Netherlands",
+      "country_ar": "هولندا",
+      "date": "2026-12-20",
+      "requirements": [
+        "شهادة قانون مكتملة على مستوى HBO أو جامعي، ويفضل خبرة في قانون الأجانب",
+        "للسينيور: قانون هولندي/دولي أو أوروبي على مستوى جامعي",
+        "إتقان جيد للغة الهولندية وكتابة بلا أخطاء",
+        "اختبار كتابة ضمن إجراءات التقديم",
+        "آخر موعد: 22 ديسمبر 2026"
+      ],
+      "salary": "€3,496 - €5,535 إجمالي شهريًا على أساس 36 ساعة أسبوعيًا (سلم 9/10)",
+      "source": "Werken voor Nederland (werkenvoornederland.nl)",
+      "title": "قانوني محكمة أول في القانون الإداري وقضايا الأجانب بخرونينغن",
+      "slug": "senior-gerechtsjurist-bestuursrecht-vreemdelingenkamer-ro-2026-6581",
+      "cc": "nl",
+      "url": "/jobs/nl/senior-gerechtsjurist-bestuursrecht-vreemdelingenkamer-ro-2026-6581/"
+    },
+    {
+      "apply_url": "https://www.werkenvoornederland.nl/vacatures/RIVM-2026-9454",
+      "city": "Bilthoven",
+      "company": "RIVM",
+      "contract": "عقد محدد المدة 12 شهرًا مع إمكانية التثبيت، 36 ساعة أسبوعيًا",
+      "country": "Netherlands",
+      "country_ar": "هولندا",
+      "date": "2026-12-20",
+      "requirements": [
+        "شهادة MBO مستوى 4 ذات صلة مكتملة",
+        "خبرة مثبتة بعمليات البيع والتوزيع وأنظمة ERP مثل SAP وMS Excel",
+        "دقة وعمل منظم ووعي بالجودة",
+        "شهادة حسن سلوك VOG عند بدء العمل",
+        "آخر موعد: 03 يناير 2027"
+      ],
+      "salary": "€3,097 - €3,984 إجمالي شهريًا على أساس 36 ساعة أسبوعيًا (سلم 7)",
+      "source": "Werken voor Nederland (werkenvoornederland.nl)",
+      "title": "موظف لوجستيات لبرامج الوقاية الصحية في بيلتهوفن",
+      "slug": "rivm-2026-9454",
+      "cc": "nl",
+      "url": "/jobs/nl/rivm-2026-9454/"
+    },
+    {
+      "apply_url": "https://www.werkenvoornederland.nl/vacatures/RIVM-2026-3196",
+      "city": "Bilthoven",
+      "company": "RIVM",
+      "contract": "عقد محدد المدة سنة مع إمكانية التثبيت، 32-36 ساعة أسبوعيًا، عمل هجين 50% مكتب و50% عن بُعد",
+      "country": "Netherlands",
+      "country_ar": "هولندا",
+      "date": "2026-12-20",
+      "requirements": [
+        "مستوى عمل وتفكير HBO أو WO وخبرة مثبتة بإدارة Microsoft 365 وExchange on-premise",
+        "خبرة قوية بالبرمجة والأتمتة عبر PowerShell أو Azure DevOps",
+        "معرفة بالمراسلة والتعاون والأمن والامتثال",
+        "شرح الخيارات التقنية بوضوح بالهولندية لمتخصصين وغير متخصصين",
+        "آخر موعد: 10 يناير 2027"
+      ],
+      "salary": "€4,132 - €6,275 إجمالي شهريًا على أساس 36 ساعة أسبوعيًا (سلم 11)",
+      "source": "Werken voor Nederland (werkenvoornederland.nl)",
+      "title": "مدير أول لبيئة Microsoft 365 وExchange في بيلتهوفن",
+      "slug": "rivm-2026-3196",
+      "cc": "nl",
+      "url": "/jobs/nl/rivm-2026-3196/"
+    },
+    {
+      "apply_url": "https://eu-careers.europa.eu/jobs/information-and-communication-assistant-2_en",
+      "city": "Bonn, Germany",
+      "company": "European Commission",
+      "contract": "موظف بعقد (Contract staff) في DG COMM، الدوام غير مذكور في الإعلان",
+      "country": "Remote / Europe",
+      "country_ar": "عن بُعد / أوروبا",
+      "date": "2026-12-20",
+      "requirements": [
+        "خبرة 3 سنوات على الأقل في تنفيذ/تنسيق سياسات الاتحاد الأوروبي أو الاتصال/العلاقات الإعلامية أو إدارة التواصل الاجتماعي",
+        "معرفة شاملة بالمفوضية الأوروبية وأساليب عملها",
+        "ألمانية بمستوى C1 مع صياغة وتحرير نصوص وإنجليزية بمستوى B2",
+        "مهارات قوية بأدوات الذكاء الاصطناعي وأدوات تكنولوجيا المعلومات المكتبية",
+        "آخر موعد: 15 يناير 2027"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "EU Careers (eu-careers.europa.eu)",
+      "title": "مساعد معلومات واتصال بالمفوضية الأوروبية في بون",
+      "slug": "information-and-communication-assistant-2-en",
+      "cc": "remote",
+      "url": "/jobs/remote/information-and-communication-assistant-2-en/"
+    },
+    {
+      "apply_url": "https://eu-careers.europa.eu/jobs/social-worker_en",
+      "city": "Brussels, Belgium",
+      "company": "European Commission",
+      "contract": "موظف بعقد (Contract staff) درجة FG III، الدوام غير مذكور في الإعلان",
+      "country": "Remote / Europe",
+      "country_ar": "عن بُعد / أوروبا",
+      "date": "2026-12-20",
+      "requirements": [
+        "مجال الموارد البشرية، وحدة HR.D.2",
+        "المتطلبات التفصيلية واللغة والشهادة في إعلان الشاغر المرفق بالصفحة وغير مذكورة في متن الصفحة",
+        "آخر موعد: 01 يناير 2027"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "EU Careers (eu-careers.europa.eu)",
+      "title": "أخصائي اجتماعي بالمفوضية الأوروبية في بروكسل",
+      "slug": "social-worker-en",
+      "cc": "remote",
+      "url": "/jobs/remote/social-worker-en/"
+    },
+    {
+      "apply_url": "https://eu-careers.europa.eu/jobs/administrative-agent-36_en",
+      "city": "Brussels, Belgium",
+      "company": "European Commission",
+      "contract": "موظف مؤقت (Temporary staff) درجة AST-SC 1 - AST-SC 2، الدوام غير مذكور في الإعلان",
+      "country": "Remote / Europe",
+      "country_ar": "عن بُعد / أوروبا",
+      "date": "2026-12-20",
+      "requirements": [
+        "مجال الدعم الإداري، وحدة G.4 في الأمانة العامة SG",
+        "المتطلبات التفصيلية واللغة والشهادة في إعلان الشاغر المرفق بالصفحة وغير مذكورة في متن الصفحة",
+        "آخر موعد: 04 يناير 2027"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "EU Careers (eu-careers.europa.eu)",
+      "title": "موظف إداري بالمفوضية الأوروبية في بروكسل",
+      "slug": "administrative-agent-36-en",
+      "cc": "remote",
+      "url": "/jobs/remote/administrative-agent-36-en/"
+    },
+    {
+      "apply_url": "https://eu-careers.europa.eu/jobs/communication-officer_en",
+      "city": "Barcelona, Spain",
+      "company": "Fusion for Energy (F4E)",
+      "contract": "موظف مؤقت (Temporary staff)، الدوام غير مذكور في الإعلان",
+      "country": "Remote / Europe",
+      "country_ar": "عن بُعد / أوروبا",
+      "date": "2026-12-20",
+      "requirements": [
+        "مجال الاتصال، وحدة الاتصال وأصحاب المصلحة",
+        "المتطلبات التفصيلية واللغة والشهادة في إعلان الشاغر المرفق بالصفحة وغير مذكورة في متن الصفحة",
+        "آخر موعد: 14 يناير 2027"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "EU Careers (eu-careers.europa.eu)",
+      "title": "مسؤول اتصال في Fusion for Energy ببرشلونة",
+      "slug": "communication-officer-en",
+      "cc": "remote",
+      "url": "/jobs/remote/communication-officer-en/"
+    },
+    {
+      "apply_url": "https://eu-careers.europa.eu/jobs/financial-assistant-0_en",
+      "city": "Barcelona, Spain",
+      "company": "Fusion for Energy (F4E)",
+      "contract": "موظف مؤقت (Temporary staff)، الدوام غير مذكور في الإعلان",
+      "country": "Remote / Europe",
+      "country_ar": "عن بُعد / أوروبا",
+      "date": "2026-12-20",
+      "requirements": [
+        "مجال الميزانية والمالية، وحدة المالية",
+        "المتطلبات التفصيلية واللغة والشهادة في إعلان الشاغر المرفق بالصفحة وغير مذكورة في متن الصفحة",
+        "آخر موعد: 12 يناير 2027"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "EU Careers (eu-careers.europa.eu)",
+      "title": "مساعد مالي في Fusion for Energy ببرشلونة",
+      "slug": "financial-assistant-0-en",
+      "cc": "remote",
+      "url": "/jobs/remote/financial-assistant-0-en/"
+    },
+    {
+      "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQzOTgxMiAxMjE?jvDisplayLanguage=en&lang=en",
+      "city": "عن بُعد",
+      "company": "Elegance AB",
+      "contract": "دائم، دوام كامل، عمل عن بُعد 100% من إحدى تسع دول مذكورة في الإعلان (DE, DK, ES, FI, FR, IT, NO, SE, UK)",
+      "country": "Remote / Europe",
+      "country_ar": "عن بُعد / أوروبا",
+      "date": "2026-12-20",
+      "requirements": [
+        "محامٍ أو مختص قانوني مسؤول عن تطوير الأعمال والجودة والشؤون القانونية عبر تسع دول",
+        "إحدى اللغات على الأقل: الدنماركية أو الفنلندية أو الفرنسية أو الإيطالية أو النرويجية أو الإسبانية أو السويدية أو الألمانية",
+        "سفر حتى شهر سنويًا على نفقة الشركة و30 يوم إجازة سنويًا",
+        "آخر موعد: 15 يناير 2027"
+      ],
+      "salary": "€8,000 شهريًا",
+      "source": "EURES (europa.eu)",
+      "title": "مدير دولي قانوني وتطوير أعمال عن بُعد بالكامل في أوروبا",
+      "slug": "njqzotgxmiaxmje-jvdisplaylanguage-en-lang-en",
+      "cc": "remote",
+      "url": "/jobs/remote/njqzotgxmiaxmje-jvdisplaylanguage-en-lang-en/"
     }
   ]
 }

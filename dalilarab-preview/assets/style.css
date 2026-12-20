@@ -115,9 +115,9 @@ footer.site a{padding:8px 0;min-height:40px}
 @media(max-width:480px){body{font-size:17px}.hero h1{font-size:30px}}
 
 /* --- redesign v3 --- */
-@font-face{font-family:Cairo;src:url(/assets/fonts/cairo-400.woff2) format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:Cairo;src:url(/assets/fonts/cairo-700.woff2) format('woff2');font-weight:700;font-display:swap}
-@font-face{font-family:Cairo;src:url(/assets/fonts/cairo-900.woff2) format('woff2');font-weight:900;font-display:swap}
+@font-face{font-family:Cairo;src:url(/dalilarab-preview/assets/fonts/cairo-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Cairo;src:url(/dalilarab-preview/assets/fonts/cairo-700.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Cairo;src:url(/dalilarab-preview/assets/fonts/cairo-900.woff2) format('woff2');font-weight:900;font-display:swap}
 body{font-family:Cairo,system-ui,Tahoma,sans-serif}
 a:hover{color:#7d6410}
 .ad-slot{display:none}
