@@ -9,6 +9,12 @@
  "theme_color": "#0a1f44",
  "icons": [
   {
+   "src": "/assets/og-cover.jpg",
+   "sizes": "1200x630",
+   "type": "image/jpeg",
+   "purpose": "any"
+  },
+  {
    "src": "/assets/favicon.svg",
    "sizes": "any",
    "type": "image/svg+xml"

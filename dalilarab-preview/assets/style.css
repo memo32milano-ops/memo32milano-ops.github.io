@@ -115,9 +115,9 @@ footer.site a{padding:8px 0;min-height:40px}
 @media(max-width:480px){body{font-size:17px}.hero h1{font-size:30px}}
 
 /* --- redesign v3 --- */
-@font-face{font-family:Cairo;src:url(/dalilarab-preview/assets/fonts/cairo-400.woff2) format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:Cairo;src:url(/dalilarab-preview/assets/fonts/cairo-700.woff2) format('woff2');font-weight:700;font-display:swap}
-@font-face{font-family:Cairo;src:url(/dalilarab-preview/assets/fonts/cairo-900.woff2) format('woff2');font-weight:900;font-display:swap}
+@font-face{font-family:Cairo;src:url(/assets/fonts/cairo-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Cairo;src:url(/assets/fonts/cairo-700.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Cairo;src:url(/assets/fonts/cairo-700.woff2) format('woff2');font-weight:900;font-display:swap}
 body{font-family:Cairo,system-ui,Tahoma,sans-serif}
 a:hover{color:#7d6410}
 .ad-slot{display:none}
@@ -188,3 +188,54 @@ body[class*="country-"] .job{border-top:6px solid var(--c1);border-inline-start:
 body[class*="country-"] .job h3 a{color:var(--navy)}
 body[class*="country-"] .apply-box{border-color:var(--c1);box-shadow:0 10px 30px rgba(10,31,68,.12),inset 0 6px 0 var(--c3)}
 body[class*="country-"] article.body h2{border-inline-start:5px solid var(--c1);padding-inline-start:12px}
+
+/* === 2026-12-20 professional launch fixes (final layer wins) === */
+html,body{overflow-x:clip}
+:focus-visible{outline:3px solid #8a6d00;outline-offset:2px}
+.crumbs{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:14px 0 0;font-size:15px}
+.crumbs a{padding:10px 6px;display:inline-flex;min-height:44px;align-items:center}
+.logo,.burger{min-height:44px}.burger{min-width:44px}
+footer.site a{min-height:44px;display:inline-flex;align-items:center}
+.faq summary{padding:10px 0;min-height:44px}
+.elig-note{background:#fff7dd;border:1px solid #e8c766;border-radius:12px;padding:12px 16px}
+.cover{height:84px!important;background:linear-gradient(135deg,#0a1f44,#1b3a75)!important;border-bottom:3px solid #c9a227}
+.phone .apps img,.app-card img{aspect-ratio:1;object-fit:cover}
+@media(min-width:821px){.burger{display:none!important}}
+@media(max-width:820px){
+ .fgrid{grid-template-columns:1fr 1fr!important}
+ header.site:not(:has(.burger)) nav.main{display:flex!important;flex-wrap:wrap;position:static;background:transparent}
+ .hero{padding:34px 0 30px}.hero h1{font-size:32px}
+ .apply-box{position:sticky;bottom:0;z-index:40;box-shadow:0 -8px 24px rgba(10,31,68,.18)}
+ nav.main a{min-height:44px;display:inline-flex;align-items:center}
+}
+@media(max-width:480px){.fgrid{grid-template-columns:1fr!important}.hero{padding:28px 0 24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+/* === review10 fixes v4 === */
+.bar{padding:12px 18px;max-width:1140px;margin:auto}
+#lang-switch{font-size:16px;min-height:44px}
+.lang-banner{inset-inline:12px;bottom:12px;padding:10px 14px;gap:8px;flex-wrap:nowrap;max-width:520px}
+.lang-banner p{min-width:0;font-size:15px}
+.lang-banner button{padding:8px 16px;white-space:nowrap}
+.lang-banner .x{background:none;border:0;color:#cdd9f2;font-size:20px;padding:8px;min-height:44px;cursor:pointer}
+article.body .cta h2,article.body .cta h3{color:#fff}
+article.body .cta p{color:#dbe5fa}
+article.body a:not(.btn){text-decoration:underline;text-underline-offset:3px;color:#0b3d91}
+article.body a:not(.btn):hover{color:#7d6410}
+.search:focus-within{outline:3px solid #8a6d00;outline-offset:2px}
+.follow .btn.ghost,.follow-btns .btn.ghost{border:1.5px solid var(--navy);color:var(--navy)!important;background:#fff}
+.skip{position:absolute;inset-inline-start:12px;top:-60px;z-index:99;background:var(--gold2);color:var(--navy);padding:10px 18px;border-radius:0 0 12px 12px;font-weight:800}
+.skip:focus{top:0}
+@media(min-width:1600px){.wrap{max-width:1240px}.bar{max-width:1240px}}
+@media(max-width:820px){.bar{padding:10px 14px;gap:8px}.logo{font-size:17px}.logo .mark{width:36px;height:36px}}
+.phone .apps img{object-fit:contain;background:#0d2650}
+
+/* === review10 v5: header/settings/quiet sources === */
+.bar{justify-content:space-between}
+nav.main{margin-inline-start:0}
+.settings{max-width:1140px;margin:28px auto 0;padding:18px;border-top:1px solid #24407a;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.settings h3{color:#fff;margin:0;font-size:16px}
+.settings label{display:flex;gap:10px;align-items:center;color:#cdd9f2;font-size:14.5px}
+.quiet-sources{color:#8fa3c8;font-size:12.5px;margin:0;flex:1;min-width:240px}
+.job .src{font-size:12.5px;color:#8494b5;margin-top:10px}
+@media(max-width:820px){.bar{justify-content:space-between}.settings{padding:16px 14px}}
