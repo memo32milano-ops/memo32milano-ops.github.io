@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "jobs": [
     {
       "country": "Italy",
@@ -20,7 +20,7 @@
       "source": "EURES – European Job Days",
       "slug": "registered-nurse-corridonia-sarnano",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/registered-nurse-corridonia-sarnano/"
+      "url": "/jobs/it/registered-nurse-corridonia-sarnano/"
     },
     {
       "country": "Italy",
@@ -41,7 +41,7 @@
       "source": "Regione Lazio – Centri per l'Impiego",
       "slug": "electrical-security-systems-installer-pomezia",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/electrical-security-systems-installer-pomezia/"
+      "url": "/jobs/it/electrical-security-systems-installer-pomezia/"
     },
     {
       "country": "Italy",
@@ -62,7 +62,7 @@
       "source": "Regione Lazio – Centri per l'Impiego",
       "slug": "industrial-plumber-albano-laziale",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/industrial-plumber-albano-laziale/"
+      "url": "/jobs/it/industrial-plumber-albano-laziale/"
     },
     {
       "country": "Italy",
@@ -82,7 +82,7 @@
       "source": "EURES – European Job Days",
       "slug": "industrial-construction-project-manager-monfalcone",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/industrial-construction-project-manager-monfalcone/"
+      "url": "/jobs/it/industrial-construction-project-manager-monfalcone/"
     },
     {
       "country": "Italy",
@@ -102,7 +102,7 @@
       "source": "EURES (europa.eu)",
       "slug": "electronics-plumbing-salesperson-latina",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/electronics-plumbing-salesperson-latina/"
+      "url": "/jobs/it/electronics-plumbing-salesperson-latina/"
     },
     {
       "country": "Germany",
@@ -122,7 +122,7 @@
       "source": "Bundesagentur für Arbeit",
       "slug": "nursing-specialist-bernburg",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/nursing-specialist-bernburg/"
+      "url": "/jobs/de/nursing-specialist-bernburg/"
     },
     {
       "country": "Germany",
@@ -142,7 +142,7 @@
       "source": "Bundesagentur für Arbeit",
       "slug": "nursing-specialist-hilpoltstein",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/nursing-specialist-hilpoltstein/"
+      "url": "/jobs/de/nursing-specialist-hilpoltstein/"
     },
     {
       "country": "Germany",
@@ -161,7 +161,7 @@
       "source": "Bundesagentur für Arbeit",
       "slug": "care-worker-berlin",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/care-worker-berlin/"
+      "url": "/jobs/de/care-worker-berlin/"
     },
     {
       "country": "Germany",
@@ -180,7 +180,7 @@
       "source": "Bundesagentur für Arbeit",
       "slug": "healthcare-nursing-assistant-stralsund",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/healthcare-nursing-assistant-stralsund/"
+      "url": "/jobs/de/healthcare-nursing-assistant-stralsund/"
     },
     {
       "country": "Germany",
@@ -200,7 +200,7 @@
       "source": "Bundesagentur für Arbeit",
       "slug": "benefits-specialist-assistant-berlin-neukolln",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/benefits-specialist-assistant-berlin-neukolln/"
+      "url": "/jobs/de/benefits-specialist-assistant-berlin-neukolln/"
     },
     {
       "country": "France",
@@ -220,7 +220,7 @@
       "source": "France Travail",
       "slug": "non-destructive-testing-engineer-haillan",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/non-destructive-testing-engineer-haillan/"
+      "url": "/jobs/fr/non-destructive-testing-engineer-haillan/"
     },
     {
       "country": "France",
@@ -240,7 +240,7 @@
       "source": "France Travail",
       "slug": "social-educational-counsellor-saintes",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/social-educational-counsellor-saintes/"
+      "url": "/jobs/fr/social-educational-counsellor-saintes/"
     },
     {
       "country": "France",
@@ -259,7 +259,7 @@
       "source": "France Travail",
       "slug": "prosthetics-orthotics-specialist-saint-sebastien",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/prosthetics-orthotics-specialist-saint-sebastien/"
+      "url": "/jobs/fr/prosthetics-orthotics-specialist-saint-sebastien/"
     },
     {
       "country": "France",
@@ -278,7 +278,7 @@
       "source": "France Travail",
       "slug": "palliative-home-care-nurse-villeurbanne",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/palliative-home-care-nurse-villeurbanne/"
+      "url": "/jobs/fr/palliative-home-care-nurse-villeurbanne/"
     },
     {
       "country": "France",
@@ -298,7 +298,7 @@
       "source": "France Travail",
       "slug": "occupational-health-nurse-vernon",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/occupational-health-nurse-vernon/"
+      "url": "/jobs/fr/occupational-health-nurse-vernon/"
     },
     {
       "country": "Netherlands",
@@ -318,7 +318,7 @@
       "source": "Werken voor Nederland (حكومة هولندا)",
       "slug": "medical-assistant-alphen-aan-den-rijn",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/medical-assistant-alphen-aan-den-rijn/"
+      "url": "/jobs/nl/medical-assistant-alphen-aan-den-rijn/"
     },
     {
       "country": "Netherlands",
@@ -337,7 +337,7 @@
       "source": "Werken voor Nederland (حكومة هولندا)",
       "slug": "court-usher-amsterdam",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/court-usher-amsterdam/",
+      "url": "/jobs/nl/court-usher-amsterdam/",
       "archived": true,
       "archived_reason": "انتهت مدة التقديم (2026-12-20)",
       "archived_date": "2026-12-21"
@@ -359,7 +359,7 @@
       "source": "Werken voor Nederland (حكومة هولندا)",
       "slug": "management-assistant-amsterdam",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/management-assistant-amsterdam/"
+      "url": "/jobs/nl/management-assistant-amsterdam/"
     },
     {
       "country": "Netherlands",
@@ -378,7 +378,7 @@
       "source": "Werken voor Nederland (حكومة هولندا)",
       "slug": "procurement-consultant-veenhuizen",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/procurement-consultant-veenhuizen/"
+      "url": "/jobs/nl/procurement-consultant-veenhuizen/"
     },
     {
       "country": "Netherlands",
@@ -398,7 +398,7 @@
       "source": "Werken voor Nederland (حكومة هولندا)",
       "slug": "cultural-heritage-research-assistant-amersfoort",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/cultural-heritage-research-assistant-amersfoort/"
+      "url": "/jobs/nl/cultural-heritage-research-assistant-amersfoort/"
     },
     {
       "country": "Spain",
@@ -417,7 +417,7 @@
       "source": "SEPE – Sistema Nacional de Empleo",
       "slug": "elderly-care-nurse-don-benito",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/elderly-care-nurse-don-benito/"
+      "url": "/jobs/es/elderly-care-nurse-don-benito/"
     },
     {
       "country": "Spain",
@@ -436,7 +436,7 @@
       "source": "SEXPE / SEPE",
       "slug": "nurses-badajoz",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/nurses-badajoz/"
+      "url": "/jobs/es/nurses-badajoz/"
     },
     {
       "country": "Spain",
@@ -455,7 +455,7 @@
       "source": "SEPE – Sistema Nacional de Empleo",
       "slug": "heavy-truck-driver-ce-llanera",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/heavy-truck-driver-ce-llanera/"
+      "url": "/jobs/es/heavy-truck-driver-ce-llanera/"
     },
     {
       "country": "Spain",
@@ -475,7 +475,7 @@
       "source": "SEPE – Sistema Nacional de Empleo",
       "slug": "trailer-driver-meco",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/trailer-driver-meco/"
+      "url": "/jobs/es/trailer-driver-meco/"
     },
     {
       "country": "Spain",
@@ -496,7 +496,7 @@
       "source": "SEPE – Sistema Nacional de Empleo",
       "slug": "waste-collection-truck-driver-amurrio",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/waste-collection-truck-driver-amurrio/"
+      "url": "/jobs/es/waste-collection-truck-driver-amurrio/"
     },
     {
       "country": "Remote / Europe",
@@ -516,7 +516,7 @@
       "source": "EURES (europa.eu)",
       "slug": "finance-solutions-lead-remote",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/finance-solutions-lead-remote/"
+      "url": "/jobs/remote/finance-solutions-lead-remote/"
     },
     {
       "country": "Remote / Europe",
@@ -537,7 +537,7 @@
       "source": "EURES (europa.eu)",
       "slug": "communications-officer-uppsala",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/communications-officer-uppsala/"
+      "url": "/jobs/remote/communications-officer-uppsala/"
     },
     {
       "country": "Remote / Europe",
@@ -558,7 +558,7 @@
       "source": "ECDC (وكالة الاتحاد الأوروبي)",
       "slug": "administrative-assistant-ecdc-stockholm",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/administrative-assistant-ecdc-stockholm/"
+      "url": "/jobs/remote/administrative-assistant-ecdc-stockholm/"
     },
     {
       "country": "Remote / Europe",
@@ -578,7 +578,7 @@
       "source": "EURES (europa.eu)",
       "slug": "senior-jvm-kotlin-developer-jena",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/senior-jvm-kotlin-developer-jena/"
+      "url": "/jobs/remote/senior-jvm-kotlin-developer-jena/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14893-0069359702-S",
@@ -600,7 +600,7 @@
       "title": "ممرض متخصص في دار رعاية",
       "slug": "14893-0069359702-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/14893-0069359702-s/"
+      "url": "/jobs/de/14893-0069359702-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13916-44610625-123-S",
@@ -621,7 +621,7 @@
       "title": "ممرض متخصص / أخصائي رعاية علاجية تربوية",
       "slug": "13916-44610625-123-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/13916-44610625-123-s/",
+      "url": "/jobs/de/13916-44610625-123-s/",
       "archived": true,
       "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
       "archived_date": "2026-12-20"
@@ -646,7 +646,7 @@
       "title": "مساعد تمريض في خدمة رعاية منزلية",
       "slug": "14271-1663875-1-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/14271-1663875-1-s/"
+      "url": "/jobs/de/14271-1663875-1-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13280-DZ52O5MRVHNXXIP1-S",
@@ -668,7 +668,7 @@
       "title": "سائق شاحنة C/CE للتوصيل المحلي",
       "slug": "13280-dz52o5mrvhnxxip1-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/13280-dz52o5mrvhnxxip1-s/"
+      "url": "/jobs/de/13280-dz52o5mrvhnxxip1-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21183-99245835-S",
@@ -690,7 +690,7 @@
       "title": "سائق شاحنة نقل محلي في لوجستيات الأغذية",
       "slug": "21183-99245835-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/21183-99245835-s/"
+      "url": "/jobs/de/21183-99245835-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15631-YSACM104DNG9G844-S",
@@ -711,7 +711,7 @@
       "title": "كهربائي تركيب وتشغيل آلات ومنشآت",
       "slug": "15631-ysacm104dng9g844-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/15631-ysacm104dng9g844-s/"
+      "url": "/jobs/de/15631-ysacm104dng9g844-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004095821-S",
@@ -732,7 +732,7 @@
       "title": "فني تركيبات كهربائية / إلكترونيات طاقة ومبانٍ",
       "slug": "10001-1004095821-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/10001-1004095821-s/"
+      "url": "/jobs/de/10001-1004095821-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004142467-S",
@@ -753,7 +753,7 @@
       "title": "عامل مخزن / متخصص لوجستيات مخازن",
       "slug": "10001-1004142467-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/10001-1004142467-s/"
+      "url": "/jobs/de/10001-1004142467-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13129-13955095-S",
@@ -775,7 +775,7 @@
       "title": "عامل مخزن برخصة رافعة شوكية",
       "slug": "13129-13955095-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/13129-13955095-s/"
+      "url": "/jobs/de/13129-13955095-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004153106-S",
@@ -797,7 +797,7 @@
       "title": "طاهٍ في مطعم شركة",
       "slug": "10001-1004153106-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/10001-1004153106-s/"
+      "url": "/jobs/de/10001-1004153106-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16957-00000399-S",
@@ -819,7 +819,7 @@
       "title": "طاهٍ في فريق متنقل لمطاعم شركات",
       "slug": "16957-00000399-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/16957-00000399-s/",
+      "url": "/jobs/de/16957-00000399-s/",
       "archived": true,
       "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
       "archived_date": "2026-12-20"
@@ -844,7 +844,7 @@
       "title": "بنّاء أعمال هيكلية",
       "slug": "10000-1208761149-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/10000-1208761149-s/"
+      "url": "/jobs/de/10000-1208761149-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004155374-S",
@@ -866,7 +866,7 @@
       "title": "فني معلوماتية تكامل أنظمة / مدير أنظمة تقنية معلومات",
       "slug": "10001-1004155374-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/10001-1004155374-s/"
+      "url": "/jobs/de/10001-1004155374-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16345-0068849295-S",
@@ -887,7 +887,7 @@
       "title": "موظف إداري في مكتب جمعية اجتماعية",
       "slug": "16345-0068849295-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/16345-0068849295-s/",
+      "url": "/jobs/de/16345-0068849295-s/",
       "archived": true,
       "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
       "archived_date": "2026-12-20"
@@ -911,7 +911,7 @@
       "title": "فني ميكاترونيك في الصيانة الصناعية",
       "slug": "10000-1208925201-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/10000-1208925201-s/"
+      "url": "/jobs/de/10000-1208925201-s/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9753087",
@@ -933,7 +933,7 @@
       "title": "ممرض رعاية عامة حاصل على دبلوم الدولة",
       "slug": "9753087",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9753087/",
+      "url": "/jobs/fr/9753087/",
       "archived": true,
       "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
       "archived_date": "2026-12-20"
@@ -957,7 +957,7 @@
       "title": "مساعد تمريض في دار مسنين",
       "slug": "9933398",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9933398/"
+      "url": "/jobs/fr/9933398/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9756497",
@@ -977,7 +977,7 @@
       "title": "مساعد تمريض ليلي",
       "slug": "9756497",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9756497/"
+      "url": "/jobs/fr/9756497/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9891550",
@@ -998,7 +998,7 @@
       "title": "سائق شاحنة ثقيلة لنقل هياكل خشبية",
       "slug": "9891550",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9891550/"
+      "url": "/jobs/fr/9891550/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9925710",
@@ -1019,7 +1019,7 @@
       "title": "سائق شاحنة خلاطة خرسانة",
       "slug": "9925710",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9925710/"
+      "url": "/jobs/fr/9925710/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/217VQKY",
@@ -1040,7 +1040,7 @@
       "title": "فني صيانة صناعية",
       "slug": "217vqky",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/217vqky/"
+      "url": "/jobs/fr/217vqky/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9918658",
@@ -1061,7 +1061,7 @@
       "title": "فني صيانة صناعية في موقع معادن",
       "slug": "9918658",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9918658/"
+      "url": "/jobs/fr/9918658/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/217TNFT",
@@ -1082,7 +1082,7 @@
       "title": "محضر طلبات في منصة لوجستية",
       "slug": "217tnft",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/217tnft/"
+      "url": "/jobs/fr/217tnft/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/217KDWH",
@@ -1103,7 +1103,7 @@
       "title": "محضر طلبات / سائق رافعة",
       "slug": "217kdwh",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/217kdwh/"
+      "url": "/jobs/fr/217kdwh/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/217VHZQ",
@@ -1124,7 +1124,7 @@
       "title": "طاهٍ في مطعم جماعي للشركات",
       "slug": "217vhzq",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/217vhzq/"
+      "url": "/jobs/fr/217vhzq/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9859117",
@@ -1145,7 +1145,7 @@
       "title": "طاهٍ في مطعم",
       "slug": "9859117",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9859117/"
+      "url": "/jobs/fr/9859117/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/217TXVC",
@@ -1166,7 +1166,7 @@
       "title": "بنّاء تقليدي",
       "slug": "217txvc",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/217txvc/"
+      "url": "/jobs/fr/217txvc/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9930206",
@@ -1188,7 +1188,7 @@
       "title": "بنّاء رئيس فريق",
       "slug": "9930206",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9930206/"
+      "url": "/jobs/fr/9930206/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/217JXRG",
@@ -1210,7 +1210,7 @@
       "title": "مساعد إداري",
       "slug": "217jxrg",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/217jxrg/",
+      "url": "/jobs/fr/217jxrg/",
       "archived": true,
       "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
       "archived_date": "2026-12-20"
@@ -1235,7 +1235,7 @@
       "title": "فني مكتب مساعدة ودعم معلوماتي",
       "slug": "9873507",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9873507/",
+      "url": "/jobs/fr/9873507/",
       "archived": true,
       "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
       "archived_date": "2026-12-20"
@@ -1259,7 +1259,7 @@
       "title": "سكرتير مشروع لفريق أبحاث الاقتصاد الدائري",
       "slug": "projectsecretaris-onderzoeksteam-circulaire-economie-pbl-2026-3402",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/projectsecretaris-onderzoeksteam-circulaire-economie-pbl-2026-3402/"
+      "url": "/jobs/nl/projectsecretaris-onderzoeksteam-circulaire-economie-pbl-2026-3402/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/senior-inspecteur-risicomanagement-toezicht-KGG-2026-1189",
@@ -1280,7 +1280,7 @@
       "title": "مفتش أول لإدارة المخاطر والرقابة",
       "slug": "senior-inspecteur-risicomanagement-toezicht-kgg-2026-1189",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/senior-inspecteur-risicomanagement-toezicht-kgg-2026-1189/"
+      "url": "/jobs/nl/senior-inspecteur-risicomanagement-toezicht-kgg-2026-1189/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/projectmanager-TOE-2026-4019",
@@ -1301,7 +1301,7 @@
       "title": "مدير مشروع للخدمات الرقمية",
       "slug": "projectmanager-toe-2026-4019",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/projectmanager-toe-2026-4019/"
+      "url": "/jobs/nl/projectmanager-toe-2026-4019/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/privacyjurist-en-adviseur-RVIG-2026-7668",
@@ -1322,7 +1322,7 @@
       "title": "محامي ومستشار خصوصية",
       "slug": "privacyjurist-en-adviseur-rvig-2026-7668",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/privacyjurist-en-adviseur-rvig-2026-7668/"
+      "url": "/jobs/nl/privacyjurist-en-adviseur-rvig-2026-7668/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/junior-system-engineer-mainframe-security-BD-2026-6819",
@@ -1343,7 +1343,7 @@
       "title": "مهندس أنظمة مبتدئ لأمن الحواسيب المركزية",
       "slug": "junior-system-engineer-mainframe-security-bd-2026-6819",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/junior-system-engineer-mainframe-security-bd-2026-6819/"
+      "url": "/jobs/nl/junior-system-engineer-mainframe-security-bd-2026-6819/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/lead-data-steward-NVWA-2026-7698",
@@ -1364,7 +1364,7 @@
       "title": "قائد إدارة البيانات",
       "slug": "lead-data-steward-nvwa-2026-7698",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/lead-data-steward-nvwa-2026-7698/"
+      "url": "/jobs/nl/lead-data-steward-nvwa-2026-7698/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/medior-senior-test-engineer-DICT-2026-8472",
@@ -1385,7 +1385,7 @@
       "title": "مهندس اختبار برمجيات متوسط/أول",
       "slug": "medior-senior-test-engineer-dict-2026-8472",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/medior-senior-test-engineer-dict-2026-8472/"
+      "url": "/jobs/nl/medior-senior-test-engineer-dict-2026-8472/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/operationeel-adviseur-nautisch-RWS-2026-9060",
@@ -1406,7 +1406,7 @@
       "title": "مستشار تشغيلي ملاحي",
       "slug": "operationeel-adviseur-nautisch-rws-2026-9060",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/operationeel-adviseur-nautisch-rws-2026-9060/"
+      "url": "/jobs/nl/operationeel-adviseur-nautisch-rws-2026-9060/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/online-redacteur-BD2614-2033-4601",
@@ -1427,7 +1427,7 @@
       "title": "محرر محتوى عبر الإنترنت",
       "slug": "online-redacteur-bd2614-2033-4601",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/online-redacteur-bd2614-2033-4601/"
+      "url": "/jobs/nl/online-redacteur-bd2614-2033-4601/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/senior-financieel-inspecteur-registeraccountant-IVO-2026-6116",
@@ -1448,7 +1448,7 @@
       "title": "مفتش مالي أول – محاسب قانوني مسجل",
       "slug": "senior-financieel-inspecteur-registeraccountant-ivo-2026-6116",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/senior-financieel-inspecteur-registeraccountant-ivo-2026-6116/"
+      "url": "/jobs/nl/senior-financieel-inspecteur-registeraccountant-ivo-2026-6116/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/sociaal-psychiatrisch-verpleegkundige-DJI-2026-4652",
@@ -1469,7 +1469,7 @@
       "title": "ممرض نفسي اجتماعي",
       "slug": "sociaal-psychiatrisch-verpleegkundige-dji-2026-4652",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/sociaal-psychiatrisch-verpleegkundige-dji-2026-4652/"
+      "url": "/jobs/nl/sociaal-psychiatrisch-verpleegkundige-dji-2026-4652/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/inkoop-adviseur-RVIG-2026-9487",
@@ -1490,7 +1490,7 @@
       "title": "مستشار مشتريات",
       "slug": "inkoop-adviseur-rvig-2026-9487",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/inkoop-adviseur-rvig-2026-9487/"
+      "url": "/jobs/nl/inkoop-adviseur-rvig-2026-9487/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/policy-officer-34_en",
@@ -1511,7 +1511,7 @@
       "title": "مسؤول سياسات الأدوية",
       "slug": "policy-officer-34-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/policy-officer-34-en/"
+      "url": "/jobs/remote/policy-officer-34-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/european-border-and-coast-guard-officer_en",
@@ -1532,7 +1532,7 @@
       "title": "ضابط حرس الحدود والسواحل الأوروبي – عضو فريق",
       "slug": "european-border-and-coast-guard-officer-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/european-border-and-coast-guard-officer-en/"
+      "url": "/jobs/remote/european-border-and-coast-guard-officer-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/statistical-officer-0_en",
@@ -1553,7 +1553,7 @@
       "title": "مسؤول إحصاء بيئي",
       "slug": "statistical-officer-0-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/statistical-officer-0-en/"
+      "url": "/jobs/remote/statistical-officer-0-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/security-officer_en",
@@ -1574,7 +1574,7 @@
       "title": "مسؤول أمن",
       "slug": "security-officer-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/security-officer-en/"
+      "url": "/jobs/remote/security-officer-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/legal-officer-18_en",
@@ -1595,7 +1595,7 @@
       "title": "مسؤول قانوني",
       "slug": "legal-officer-18-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/legal-officer-18-en/"
+      "url": "/jobs/remote/legal-officer-18-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/human-resources-officer_en",
@@ -1616,7 +1616,7 @@
       "title": "مسؤول موارد بشرية",
       "slug": "human-resources-officer-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/human-resources-officer-en/"
+      "url": "/jobs/remote/human-resources-officer-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/administrator_en",
@@ -1637,7 +1637,7 @@
       "title": "إداري في فريق الصحة والسلامة المهنية",
       "slug": "administrator-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/administrator-en/"
+      "url": "/jobs/remote/administrator-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/data-protection-assistant_en",
@@ -1658,7 +1658,7 @@
       "title": "مساعد حماية بيانات",
       "slug": "data-protection-assistant-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/data-protection-assistant-en/"
+      "url": "/jobs/remote/data-protection-assistant-en/"
     },
     {
       "apply_url": "https://www.cepol.europa.eu/work/trainee-2026-int-01",
@@ -1679,7 +1679,7 @@
       "title": "متدرب في التخطيط أو مكتب الاتصال والعلاقات الخارجية",
       "slug": "trainee-2026-int-01",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/trainee-2026-int-01/"
+      "url": "/jobs/remote/trainee-2026-int-01/"
     },
     {
       "apply_url": "https://agencies-network.europa.eu/policy-officer-energy-infrastructure_en",
@@ -1700,7 +1700,7 @@
       "title": "مسؤول سياسات البنية التحتية للطاقة",
       "slug": "policy-officer-energy-infrastructure-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/policy-officer-energy-infrastructure-en/"
+      "url": "/jobs/remote/policy-officer-energy-infrastructure-en/"
     },
     {
       "apply_url": "https://www.eeas.europa.eu/eeas/policy-officer-contract-agent-fgiv-eeas-headquaters-giiglobalstrat4-job-no-465651_en",
@@ -1721,7 +1721,7 @@
       "title": "مسؤول سياسات الاتصال الاستراتيجي",
       "slug": "policy-officer-contract-agent-fgiv-eeas-headquaters-giiglobalstrat4-job-no-46565",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/policy-officer-contract-agent-fgiv-eeas-headquaters-giiglobalstrat4-job-no-46565/"
+      "url": "/jobs/remote/policy-officer-contract-agent-fgiv-eeas-headquaters-giiglobalstrat4-job-no-46565/"
     },
     {
       "apply_url": "https://europeanjobdays.eu/en/job/electricianelettricista-latisana-ud",
@@ -1743,7 +1743,7 @@
       "title": "كهربائي تركيب وصيانة أنظمة تقنية",
       "slug": "electricianelettricista-latisana-ud",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/electricianelettricista-latisana-ud/"
+      "url": "/jobs/it/electricianelettricista-latisana-ud/"
     },
     {
       "apply_url": "https://europeanjobdays.eu/en/job/electrical-maintenance-technician-manutentore-elettrico-pozzuolo-del-friuli-ud",
@@ -1765,7 +1765,7 @@
       "title": "فني صيانة كهربائية في مصنع صلب (4 وظائف)",
       "slug": "electrical-maintenance-technician-manutentore-elettrico-pozzuolo-del-friuli-ud",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/electrical-maintenance-technician-manutentore-elettrico-pozzuolo-del-friuli-ud/"
+      "url": "/jobs/it/electrical-maintenance-technician-manutentore-elettrico-pozzuolo-del-friuli-ud/"
     },
     {
       "apply_url": "https://europeanjobdays.eu/en/job/industrial-electrician-udine-it-andor-other-eu-countries",
@@ -1787,7 +1787,7 @@
       "title": "كهربائي صناعي",
       "slug": "industrial-electrician-udine-it-andor-other-eu-countries",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/industrial-electrician-udine-it-andor-other-eu-countries/"
+      "url": "/jobs/it/industrial-electrician-udine-it-andor-other-eu-countries/"
     },
     {
       "apply_url": "https://europeanjobdays.eu/en/job/cook-chef-1",
@@ -1809,7 +1809,7 @@
       "title": "طاهٍ في فندق (موسمي)",
       "slug": "cook-chef-1",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/cook-chef-1/"
+      "url": "/jobs/it/cook-chef-1/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/538520?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -1830,7 +1830,7 @@
       "title": "عامل تعبئة منتجات غذائية",
       "slug": "538520-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/538520-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/538520-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/539136?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -1852,7 +1852,7 @@
       "title": "موظف استقبال فندقي (3 وظائف)",
       "slug": "539136-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/539136-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/539136-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/539198?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D",
@@ -1873,7 +1873,7 @@
       "title": "عامل نظافة في منشأة اجتماعية صحية",
       "slug": "539198-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/539198-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d/"
+      "url": "/jobs/it/539198-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/538555?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -1894,7 +1894,7 @@
       "title": "كهربائي مبتدئ بدون خبرة",
       "slug": "538555-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/538555-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/538555-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/538671?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -1914,7 +1914,7 @@
       "title": "عامل مخزن وتجهيز طلبات مجمدة",
       "slug": "538671-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/538671-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/538671-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/536455?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -1936,7 +1936,7 @@
       "title": "مشغل اجتماعي صحي OSS في دار مسنين",
       "slug": "536455-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/536455-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/536455-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/538726?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -1958,7 +1958,7 @@
       "title": "موظف شؤون عامة وإدارة مكتب",
       "slug": "538726-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/538726-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/538726-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/539052?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -1980,7 +1980,7 @@
       "title": "حلواني في محل حلويات راقية",
       "slug": "539052-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/539052-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/539052-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/538714?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -2001,7 +2001,7 @@
       "title": "نادل صالة في مطعم بيتزا",
       "slug": "538714-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/538714-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/538714-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://regione.lazio.it/cittadini/lavoro/offerte-lavoro/16495",
@@ -2023,7 +2023,7 @@
       "title": "سائق شاحنة لنقل مخلفات حفر الطرق (7 وظائف)",
       "slug": "16495",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/16495/"
+      "url": "/jobs/it/16495/"
     },
     {
       "apply_url": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16897",
@@ -2045,7 +2045,7 @@
       "title": "سكرتير إدارة بدوام جزئي",
       "slug": "16897",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/16897/"
+      "url": "/jobs/it/16897/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1860058980",
@@ -2067,7 +2067,7 @@
       "title": "عامل لوجستيات مخزن أغذية",
       "slug": "1860058980",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1860058980/"
+      "url": "/jobs/es/1860058980/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1860058591",
@@ -2089,7 +2089,7 @@
       "title": "موظف إداري ومحاسبة",
       "slug": "1860058591",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1860058591/"
+      "url": "/jobs/es/1860058591/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1860034350",
@@ -2111,7 +2111,7 @@
       "title": "مساعد تمريض في مركز رعاية (3 وظائف)",
       "slug": "1860034350",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1860034350/"
+      "url": "/jobs/es/1860034350/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1860034345",
@@ -2133,7 +2133,7 @@
       "title": "سائق حافلة نقل عام (25 وظيفة)",
       "slug": "1860034345",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1860034345/"
+      "url": "/jobs/es/1860034345/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1860034346",
@@ -2154,7 +2154,7 @@
       "title": "بائع وكاشير في سوبر ماركت BM",
       "slug": "1860034346",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1860034346/"
+      "url": "/jobs/es/1860034346/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1860034725",
@@ -2174,7 +2174,7 @@
       "title": "عامل نجارة معدنية (وظيفتان)",
       "slug": "1860034725",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1860034725/"
+      "url": "/jobs/es/1860034725/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1860034335",
@@ -2196,7 +2196,7 @@
       "title": "عامل تركيب بلاط وأرصفة كبيرة الحجم",
       "slug": "1860034335",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1860034335/"
+      "url": "/jobs/es/1860034335/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1860037588",
@@ -2218,7 +2218,10 @@
       "title": "عامل مساعدة منزلية أسرية",
       "slug": "1860037588",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1860037588/"
+      "url": "/jobs/es/1860037588/",
+      "archived": true,
+      "archived_reason": "انتهت مدة التقديم (2026-12-21)",
+      "archived_date": "2026-12-22"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1860059008",
@@ -2238,7 +2241,7 @@
       "title": "بائع في محل جزارة",
       "slug": "1860059008",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1860059008/"
+      "url": "/jobs/es/1860059008/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1860037521",
@@ -2259,7 +2262,7 @@
       "title": "مساعد نادل في مطعم",
       "slug": "1860037521",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1860037521/"
+      "url": "/jobs/es/1860037521/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1860037242",
@@ -2281,7 +2284,7 @@
       "title": "مساعد مطبخ",
       "slug": "1860037242",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1860037242/"
+      "url": "/jobs/es/1860037242/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1859988633",
@@ -2302,7 +2305,7 @@
       "title": "طاهٍ في بار-مطعم",
       "slug": "1859988633",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1859988633/"
+      "url": "/jobs/es/1859988633/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1860037316",
@@ -2323,7 +2326,7 @@
       "title": "نجار أثاث حرفي أول",
       "slug": "1860037316",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1860037316/"
+      "url": "/jobs/es/1860037316/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1860007042",
@@ -2344,7 +2347,7 @@
       "title": "عامل تجميع معدات إلكترونية (وظيفتان)",
       "slug": "1860007042",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1860007042/"
+      "url": "/jobs/es/1860007042/"
     },
     {
       "apply_url": "https://www.empleate.gob.es/empleo/#/oferta/1859950178",
@@ -2364,7 +2367,7 @@
       "title": "مصمم باترون وخياط فساتين زفاف",
       "slug": "1859950178",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/1859950178/"
+      "url": "/jobs/es/1859950178/"
     },
     {
       "apply_url": "https://regione.lazio.it/cittadini/lavoro/offerte-lavoro/16902",
@@ -2385,7 +2388,7 @@
       "title": "مشغّل إدخال بيانات بعقد تدرّب مهني في مونتيروتوندو",
       "slug": "lazio-16902",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/lazio-16902/"
+      "url": "/jobs/it/lazio-16902/"
     },
     {
       "apply_url": "https://regione.lazio.it/cittadini/lavoro/offerte-lavoro/16901",
@@ -2406,7 +2409,7 @@
       "title": "سائقا خلاطة/مضخة خرسانة (مركبات ثقيلة) في غويدونيا مونتيتشيليو",
       "slug": "lazio-16901",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/lazio-16901/"
+      "url": "/jobs/it/lazio-16901/"
     },
     {
       "apply_url": "https://regione.lazio.it/cittadini/lavoro/offerte-lavoro/16900",
@@ -2426,7 +2429,7 @@
       "title": "عامل نظافة مبانٍ بدوام جزئي في روما",
       "slug": "lazio-16900",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/lazio-16900/"
+      "url": "/jobs/it/lazio-16900/"
     },
     {
       "apply_url": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16887",
@@ -2448,7 +2451,7 @@
       "title": "فني إنشاءات مدنية / مشرف موقع بناء في أرتينا",
       "slug": "lazio-16887",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/lazio-16887/"
+      "url": "/jobs/it/lazio-16887/"
     },
     {
       "apply_url": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16820",
@@ -2469,7 +2472,7 @@
       "title": "مقدّم/ة رعاية منزلية (Badante) بعقد دائم في نيتونو",
       "slug": "lazio-16820",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/lazio-16820/"
+      "url": "/jobs/it/lazio-16820/"
     },
     {
       "apply_url": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16852",
@@ -2490,7 +2493,7 @@
       "title": "موظف/ة سكرتارية لعيادة أسنان في روما",
       "slug": "lazio-16852",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/lazio-16852/"
+      "url": "/jobs/it/lazio-16852/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=092026035061&ret=A&origen=ultimasOfertas&CA=09&idFlujo=gnZJSlenI3ON0K3QIoNncd28781",
@@ -2511,7 +2514,7 @@
       "title": "أخصائي/ة تربية اجتماعية لخدمة SIS في فيلافرانكا ديل بينيديس",
       "slug": "092026035061",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/092026035061/"
+      "url": "/jobs/es/092026035061/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&CA=10&id=102026578643",
@@ -2532,7 +2535,7 @@
       "title": "مساعد/ة رعاية منزلية لكبار السن في تيولادا-مورايرا",
       "slug": "102026578643",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/102026578643/"
+      "url": "/jobs/es/102026578643/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&CA=10&id=102026578445",
@@ -2552,7 +2555,7 @@
       "title": "مقدّم/ة رعاية في دار إقامة بدوام جزئي في فالنسيا",
       "slug": "102026578445",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/102026578445/"
+      "url": "/jobs/es/102026578445/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&CA=10&id=102026578707",
@@ -2573,7 +2576,7 @@
       "title": "أخصائي/ة علاج طبيعي بدوام جزئي في كوسنتاينا",
       "slug": "102026578707",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/102026578707/"
+      "url": "/jobs/es/102026578707/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&CA=09&id=092026033817",
@@ -2594,7 +2597,7 @@
       "title": "مقدّم/ة رعاية مسنين في دار سانت أغوستي في أوليسا دي مونتسيرات",
       "slug": "092026033817",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/092026033817/"
+      "url": "/jobs/es/092026033817/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&CA=10&id=102026578270",
@@ -2615,7 +2618,7 @@
       "title": "مساعد/ة تمريض مسنين في لا بوبلا دي فالبونا",
       "slug": "102026578270",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/102026578270/"
+      "url": "/jobs/es/102026578270/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=092026035073&ret=A&origen=ultimasOfertas&CA=09&idFlujo=gnZJSlenI3ON0K3QIoNncd28781",
@@ -2636,7 +2639,7 @@
       "title": "فني/ة صيانة في تورتوسا وجنوب كتالونيا",
       "slug": "092026035073",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/092026035073/"
+      "url": "/jobs/es/092026035073/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20522-r8h54u0sw9-S",
@@ -2657,7 +2660,7 @@
       "title": "أخصائي تمريض للخدمة الليلية في مركز لكبار السن",
       "slug": "20522-r8h54u0sw9-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/20522-r8h54u0sw9-s/"
+      "url": "/jobs/de/20522-r8h54u0sw9-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004148609-S",
@@ -2678,7 +2681,7 @@
       "title": "أخصائي تمريض في رعاية المسنين المقيمين",
       "slug": "10001-1004148609-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/10001-1004148609-s/"
+      "url": "/jobs/de/10001-1004148609-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19147-1796781648_8467c7cc-S",
@@ -2699,7 +2702,7 @@
       "title": "أخصائي تمريض لحراسة ليلية دائمة في دار مسنين",
       "slug": "19147-1796781648-8467c7cc-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/19147-1796781648-8467c7cc-s/"
+      "url": "/jobs/de/19147-1796781648-8467c7cc-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209024706-S",
@@ -2721,7 +2724,7 @@
       "title": "كهربائي صيانة في محطة طاقة",
       "slug": "10000-1209024706-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/10000-1209024706-s/"
+      "url": "/jobs/de/10000-1209024706-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004156447-S",
@@ -2742,7 +2745,7 @@
       "title": "كهربائي تركيبات وصيانة",
       "slug": "10001-1004156447-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/10001-1004156447-s/"
+      "url": "/jobs/de/10001-1004156447-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004097126-S",
@@ -2764,7 +2767,7 @@
       "title": "عامل مستودع مع قيادة رافعة شوكية",
       "slug": "10001-1004097126-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/10001-1004097126-s/"
+      "url": "/jobs/de/10001-1004097126-s/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9949908",
@@ -2785,7 +2788,7 @@
       "title": "مساعد تمريض في دار رعاية مسنين",
       "slug": "9949908",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9949908/"
+      "url": "/jobs/fr/9949908/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9946292",
@@ -2805,7 +2808,7 @@
       "title": "مساعد تمريض في دار رعاية مسنين",
       "slug": "9946292",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9946292/"
+      "url": "/jobs/fr/9946292/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9947161",
@@ -2825,7 +2828,7 @@
       "title": "مساعد تمريض في دار رعاية مسنين",
       "slug": "9947161",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9947161/"
+      "url": "/jobs/fr/9947161/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9941825",
@@ -2846,7 +2849,7 @@
       "title": "مساعد تمريض منزلي",
       "slug": "9941825",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9941825/"
+      "url": "/jobs/fr/9941825/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9928194",
@@ -2867,7 +2870,7 @@
       "title": "طبّاخ في مطعم جماعي للشركات",
       "slug": "9928194",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9928194/"
+      "url": "/jobs/fr/9928194/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9941704",
@@ -2888,7 +2891,10 @@
       "title": "كهربائي متعدد المهام متنقل في إيل دو فرانس",
       "slug": "9941704",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9941704/"
+      "url": "/jobs/fr/9941704/",
+      "archived": true,
+      "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
+      "archived_date": "2026-12-22"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9876864",
@@ -2908,7 +2914,7 @@
       "title": "كهربائي صناعي في مواقع صناعية",
       "slug": "9876864",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9876864/"
+      "url": "/jobs/fr/9876864/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/RO2669-2040-1172",
@@ -2930,7 +2936,7 @@
       "title": "موظف استقبال وخدمة جلسات محكمة (Bode) في روتردام ودوردريخت",
       "slug": "ro2669-2040-1172",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/ro2669-2040-1172/"
+      "url": "/jobs/nl/ro2669-2040-1172/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/plaatsvervangend-vestigingsdirecteur-DJI-2026-6729",
@@ -2952,7 +2958,10 @@
       "title": "نائب مدير مؤسسة احتجاز في ليواردن",
       "slug": "plaatsvervangend-vestigingsdirecteur-dji-2026-6729",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/plaatsvervangend-vestigingsdirecteur-dji-2026-6729/"
+      "url": "/jobs/nl/plaatsvervangend-vestigingsdirecteur-dji-2026-6729/",
+      "archived": true,
+      "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
+      "archived_date": "2026-12-22"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/senior-gerechtsjurist-bestuursrecht-vreemdelingenkamer-RO-2026-6581",
@@ -2974,7 +2983,7 @@
       "title": "قانوني محكمة أول في القانون الإداري وقضايا الأجانب بخرونينغن",
       "slug": "senior-gerechtsjurist-bestuursrecht-vreemdelingenkamer-ro-2026-6581",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/senior-gerechtsjurist-bestuursrecht-vreemdelingenkamer-ro-2026-6581/"
+      "url": "/jobs/nl/senior-gerechtsjurist-bestuursrecht-vreemdelingenkamer-ro-2026-6581/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/RIVM-2026-9454",
@@ -2996,7 +3005,7 @@
       "title": "موظف لوجستيات لبرامج الوقاية الصحية في بيلتهوفن",
       "slug": "rivm-2026-9454",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/rivm-2026-9454/"
+      "url": "/jobs/nl/rivm-2026-9454/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/RIVM-2026-3196",
@@ -3018,7 +3027,7 @@
       "title": "مدير أول لبيئة Microsoft 365 وExchange في بيلتهوفن",
       "slug": "rivm-2026-3196",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/rivm-2026-3196/"
+      "url": "/jobs/nl/rivm-2026-3196/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/information-and-communication-assistant-2_en",
@@ -3040,7 +3049,7 @@
       "title": "مساعد معلومات واتصال بالمفوضية الأوروبية في بون",
       "slug": "information-and-communication-assistant-2-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/information-and-communication-assistant-2-en/"
+      "url": "/jobs/remote/information-and-communication-assistant-2-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/social-worker_en",
@@ -3060,7 +3069,7 @@
       "title": "أخصائي اجتماعي بالمفوضية الأوروبية في بروكسل",
       "slug": "social-worker-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/social-worker-en/"
+      "url": "/jobs/remote/social-worker-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/administrative-agent-36_en",
@@ -3080,7 +3089,7 @@
       "title": "موظف إداري بالمفوضية الأوروبية في بروكسل",
       "slug": "administrative-agent-36-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/administrative-agent-36-en/"
+      "url": "/jobs/remote/administrative-agent-36-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/communication-officer_en",
@@ -3100,7 +3109,7 @@
       "title": "مسؤول اتصال في Fusion for Energy ببرشلونة",
       "slug": "communication-officer-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/communication-officer-en/"
+      "url": "/jobs/remote/communication-officer-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/financial-assistant-0_en",
@@ -3120,7 +3129,7 @@
       "title": "مساعد مالي في Fusion for Energy ببرشلونة",
       "slug": "financial-assistant-0-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/financial-assistant-0-en/"
+      "url": "/jobs/remote/financial-assistant-0-en/"
     },
     {
       "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQzOTgxMiAxMjE?jvDisplayLanguage=en&lang=en",
@@ -3141,7 +3150,7 @@
       "title": "مدير دولي قانوني وتطوير أعمال عن بُعد بالكامل في أوروبا",
       "slug": "njqzotgxmiaxmje-jvdisplaylanguage-en-lang-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/njqzotgxmiaxmje-jvdisplaylanguage-en-lang-en/"
+      "url": "/jobs/remote/njqzotgxmiaxmje-jvdisplaylanguage-en-lang-en/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/535625?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -3164,7 +3173,7 @@
       "title": "سائق شاحنات ومقطورات لشركة هدم ونقل في سوماكامبانيا",
       "slug": "535625-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/535625-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/535625-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/532269?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -3186,7 +3195,7 @@
       "title": "سائق جمع نفايات برخصة C في سانتا جوستينا",
       "slug": "532269-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/532269-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/532269-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/538541?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -3209,7 +3218,7 @@
       "title": "عامل مساعد مبتدئ في مواقع السكك الحديدية في ميستري",
       "slug": "538541-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/538541-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/538541-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/538839?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -3232,7 +3241,7 @@
       "title": "عامل تعبئة منتجات غذائية على خط إنتاج في كوستابيسارا",
       "slug": "538839-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/538839-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/538839-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/538885?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -3254,7 +3263,7 @@
       "title": "مساعد/ة رعاية منزلية لكبار السن في نيغرار دي فالبوليتشيلا",
       "slug": "538885-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/538885-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/538885-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/539132?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D",
@@ -3277,7 +3286,7 @@
       "title": "طباخان موسميان في فندق في باردولينو مع إمكانية سكن",
       "slug": "539132-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/539132-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d/"
+      "url": "/jobs/it/539132-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d/"
     },
     {
       "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/537823?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
@@ -3299,7 +3308,7 @@
       "title": "نادل/ة صالة موسمي مع طعام وسكن في أورونزو دي كادوري",
       "slug": "537823-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
       "cc": "it",
-      "url": "/dalilarab-preview/jobs/it/537823-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+      "url": "/jobs/it/537823-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=082026025084&ret=A&origen=ultimasOfertas&CA=08&idFlujo=hrH5IGwAzSwH-JljGymGQwR8791",
@@ -3322,7 +3331,7 @@
       "title": "مقدّم/ة رعاية ليلية لأشخاص ذوي إعاقة في كارباخاليس دي ألبا",
       "slug": "detalleoferta-do-modo-inicio-id-082026025084-ret-a-origen-ultimasofertas-ca-08-i",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/detalleoferta-do-modo-inicio-id-082026025084-ret-a-origen-ultimasofertas-ca-08-i/"
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-id-082026025084-ret-a-origen-ultimasofertas-ca-08-i/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=122026011927&ret=B&idFlujo=qCluNVvajJLS39XD4jGcA5G2551",
@@ -3345,7 +3354,7 @@
       "title": "مقدّم/ة رعاية لأشخاص ذوي إعاقة في مؤسسة في سيديرا",
       "slug": "detalleoferta-do-modo-inicio-id-122026011927-ret-b-idflujo-qclunvvajjls39xd4jgca",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/detalleoferta-do-modo-inicio-id-122026011927-ret-b-idflujo-qclunvvajjls39xd4jgca/"
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-id-122026011927-ret-b-idflujo-qclunvvajjls39xd4jgca/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=062026003934&ret=A&origen=ultimasOfertas&CA=06&idFlujo=uKsZf0KkYHS1K8AIu9QcTqk5653",
@@ -3367,7 +3376,7 @@
       "title": "مقدّم/ة رعاية وردية ليلية في لوس كوراليس دي بويلنا",
       "slug": "detalleoferta-do-modo-inicio-id-062026003934-ret-a-origen-ultimasofertas-ca-06-i",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/detalleoferta-do-modo-inicio-id-062026003934-ret-a-origen-ultimasofertas-ca-06-i/"
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-id-062026003934-ret-a-origen-ultimasofertas-ca-06-i/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=022026009168&ret=A&origen=ultimasOfertas&CA=02&idFlujo=kaU9rdNVKvYYeJo2aNAj3289546",
@@ -3390,7 +3399,7 @@
       "title": "سائق شاحنة وعامل بناء برخصة C في ألكانييث",
       "slug": "detalleoferta-do-modo-inicio-id-022026009168-ret-a-origen-ultimasofertas-ca-02-i",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/detalleoferta-do-modo-inicio-id-022026009168-ret-a-origen-ultimasofertas-ca-02-i/"
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-id-022026009168-ret-a-origen-ultimasofertas-ca-02-i/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=012026056094&ret=A&origen=ultimasOfertas&idFlujo=WELGO4r6YfU3LtIoFgGYlhu3240",
@@ -3413,7 +3422,7 @@
       "title": "سائق شاحنة بمقطورة بعقد دائم في ألخيثيراس",
       "slug": "detalleoferta-do-modo-inicio-id-012026056094-ret-a-origen-ultimasofertas-idflujo",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/detalleoferta-do-modo-inicio-id-012026056094-ret-a-origen-ultimasofertas-idflujo/"
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-id-012026056094-ret-a-origen-ultimasofertas-idflujo/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=132026010052&ret=A&origen=ultimasOfertas&CA=13&idFlujo=0aonjQXjlzE6yipXQ__g8OS1726",
@@ -3435,7 +3444,7 @@
       "title": "طباخ/ة بعقد دائم في ألكالا دي إيناريس",
       "slug": "detalleoferta-do-modo-inicio-id-132026010052-ret-a-origen-ultimasofertas-ca-13-i",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/detalleoferta-do-modo-inicio-id-132026010052-ret-a-origen-ultimasofertas-ca-13-i/"
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-id-132026010052-ret-a-origen-ultimasofertas-ca-13-i/"
     },
     {
       "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=102026578831&ret=A&origen=ultimasOfertas&CA=10&idFlujo=0j8wvDNZc9jX7pFOQdz3LR25538",
@@ -3457,7 +3466,7 @@
       "title": "مساعد/ة مطبخ بدوام كامل في سان إيسيدرو",
       "slug": "detalleoferta-do-modo-inicio-id-102026578831-ret-a-origen-ultimasofertas-ca-10-i",
       "cc": "es",
-      "url": "/dalilarab-preview/jobs/es/detalleoferta-do-modo-inicio-id-102026578831-ret-a-origen-ultimasofertas-ca-10-i/"
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-id-102026578831-ret-a-origen-ultimasofertas-ca-10-i/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20847-0068884411-S",
@@ -3480,7 +3489,7 @@
       "title": "أخصائي/ة تمريض رعاية مسنين في برلين-فروناو",
       "slug": "20847-0068884411-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/20847-0068884411-s/"
+      "url": "/jobs/de/20847-0068884411-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20632-6BE9B55EA7305E70058-S",
@@ -3503,7 +3512,7 @@
       "title": "أخصائي/ة أو مساعد/ة تمريض منزلي في شفاباخ",
       "slug": "20632-6be9b55ea7305e70058-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/20632-6be9b55ea7305e70058-s/"
+      "url": "/jobs/de/20632-6be9b55ea7305e70058-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004152610-S",
@@ -3525,7 +3534,7 @@
       "title": "أخصائي/ة تمريض في دار مسنين بهاله",
       "slug": "10001-1004152610-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/10001-1004152610-s/"
+      "url": "/jobs/de/10001-1004152610-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004137073-S",
@@ -3548,7 +3557,7 @@
       "title": "سائق/ة شاحنة CE للنقل المحلي في نويس",
       "slug": "10001-1004137073-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/10001-1004137073-s/"
+      "url": "/jobs/de/10001-1004137073-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18384-LHFHQFSMQSW9YBAL-S",
@@ -3571,7 +3580,7 @@
       "title": "أخصائي/ة لوجستيات مستودع برافعة شوكية في غروس-أومشتات",
       "slug": "18384-lhfhqfsmqsw9ybal-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/18384-lhfhqfsmqsw9ybal-s/"
+      "url": "/jobs/de/18384-lhfhqfsmqsw9ybal-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004133838-S",
@@ -3594,7 +3603,7 @@
       "title": "كهربائي/ة طاقة ومبانٍ في برلين",
       "slug": "10001-1004133838-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/10001-1004133838-s/"
+      "url": "/jobs/de/10001-1004133838-s/"
     },
     {
       "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20446-m4somi5omz-S",
@@ -3617,7 +3626,7 @@
       "title": "فني/ة إلكترونيات طاقة ومبانٍ بجامعة كيل",
       "slug": "20446-m4somi5omz-s",
       "cc": "de",
-      "url": "/dalilarab-preview/jobs/de/20446-m4somi5omz-s/"
+      "url": "/jobs/de/20446-m4somi5omz-s/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/DJI2631-2048-5024",
@@ -3640,7 +3649,7 @@
       "title": "ممرض/ة نفسي اجتماعي في ألفن آن دن راين",
       "slug": "dji2631-2048-5024",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/dji2631-2048-5024/"
+      "url": "/jobs/nl/dji2631-2048-5024/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/DJI-2026-1302",
@@ -3663,7 +3672,7 @@
       "title": "ممرض/ة قضائي في زوتفن",
       "slug": "dji-2026-1302",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/dji-2026-1302/"
+      "url": "/jobs/nl/dji-2026-1302/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/justitieel-verpleegkundige-DJI-2026-7866",
@@ -3686,7 +3695,10 @@
       "title": "ممرض/ة قضائي بمركز احتجاز روتردام",
       "slug": "justitieel-verpleegkundige-dji-2026-7866",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/justitieel-verpleegkundige-dji-2026-7866/"
+      "url": "/jobs/nl/justitieel-verpleegkundige-dji-2026-7866/",
+      "archived": true,
+      "archived_reason": "حُذفت من موقعها الأصلي (404/410)",
+      "archived_date": "2026-12-22"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/dossierhouder-verpleegkundige-forfact-DJI-2026-1881",
@@ -3709,7 +3721,7 @@
       "title": "ممرض/ة مسؤول ملفات ForFACT في ألميره",
       "slug": "dossierhouder-verpleegkundige-forfact-dji-2026-1881",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/dossierhouder-verpleegkundige-forfact-dji-2026-1881/"
+      "url": "/jobs/nl/dossierhouder-verpleegkundige-forfact-dji-2026-1881/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/junior-facilitair-medewerker-s-unit-logistieke-dienstverlening-RO-2026-1684",
@@ -3732,7 +3744,7 @@
       "title": "موظف/ة مرافق ولوجستيات مبتدئ بمحكمة روتردام ودوردريخت",
       "slug": "junior-facilitair-medewerker-s-unit-logistieke-dienstverlening-ro-2026-1684",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/junior-facilitair-medewerker-s-unit-logistieke-dienstverlening-ro-2026-1684/"
+      "url": "/jobs/nl/junior-facilitair-medewerker-s-unit-logistieke-dienstverlening-ro-2026-1684/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/RVB-2026-7315",
@@ -3755,7 +3767,7 @@
       "title": "مسؤول/ة سلامة تركيبات كهربائية في آيندهوفن",
       "slug": "rvb-2026-7315",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/rvb-2026-7315/"
+      "url": "/jobs/nl/rvb-2026-7315/"
     },
     {
       "apply_url": "https://www.werkenvoornederland.nl/vacatures/KM-2026-9280",
@@ -3778,7 +3790,7 @@
       "title": "فني/ة هندسة كهربائية بحرية في دن هيلدر",
       "slug": "km-2026-9280",
       "cc": "nl",
-      "url": "/dalilarab-preview/jobs/nl/km-2026-9280/"
+      "url": "/jobs/nl/km-2026-9280/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9955459",
@@ -3800,7 +3812,7 @@
       "title": "ممرض/ة دولة في دار مسنين (EHPAD) في Neuville-de-Poitou",
       "slug": "9955459",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9955459/"
+      "url": "/jobs/fr/9955459/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9953282",
@@ -3822,7 +3834,7 @@
       "title": "مساعد/ة رعاية (Aide-soignant) في دار مسنين في La Ville-du-Bois",
       "slug": "9953282",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9953282/"
+      "url": "/jobs/fr/9953282/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9929269",
@@ -3844,7 +3856,7 @@
       "title": "مساعد/ة رعاية نهاري في Souppes-sur-Loing",
       "slug": "9929269",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9929269/"
+      "url": "/jobs/fr/9929269/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9788859",
@@ -3866,7 +3878,7 @@
       "title": "سائق شاحنة ثقيلة (Messagerie) في Argonay قرب Annecy",
       "slug": "9788859",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9788859/"
+      "url": "/jobs/fr/9788859/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/217TVYX",
@@ -3888,7 +3900,7 @@
       "title": "سائق-موزّع شاحنة ثقيلة في Alençon",
       "slug": "217tvyx",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/217tvyx/"
+      "url": "/jobs/fr/217tvyx/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/217VFGV",
@@ -3910,7 +3922,7 @@
       "title": "طبّاخ/ة في فندق La Souveraine في Contrexéville",
       "slug": "217vfgv",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/217vfgv/"
+      "url": "/jobs/fr/217vfgv/"
     },
     {
       "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9851084",
@@ -3932,7 +3944,7 @@
       "title": "عامل/ة صناعات غذائية (دواجن) قرب Lencouacq",
       "slug": "9851084",
       "cc": "fr",
-      "url": "/dalilarab-preview/jobs/fr/9851084/"
+      "url": "/jobs/fr/9851084/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/policy-officer-30_en",
@@ -3954,7 +3966,7 @@
       "title": "موظف/ة سياسات لملف الشرق الأوسط وشمال أفريقيا (DG MENA) في بروكسل — أوروبا",
       "slug": "policy-officer-30-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/policy-officer-30-en/"
+      "url": "/jobs/remote/policy-officer-30-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/linguist-assistant-0_en",
@@ -3976,7 +3988,7 @@
       "title": "مساعد/ة لغوي في مديرية الترجمة (DGT) في بروكسل — أوروبا",
       "slug": "linguist-assistant-0-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/linguist-assistant-0-en/"
+      "url": "/jobs/remote/linguist-assistant-0-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/legal-and-policy-assistant-1_en",
@@ -3998,7 +4010,7 @@
       "title": "مساعد/ة قانوني وسياسات (الهجرة والشؤون الداخلية) في بروكسل — أوروبا",
       "slug": "legal-and-policy-assistant-1-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/legal-and-policy-assistant-1-en/"
+      "url": "/jobs/remote/legal-and-policy-assistant-1-en/"
     },
     {
       "apply_url": "https://eu-careers.europa.eu/jobs/administrative-officer_en",
@@ -4020,7 +4032,7 @@
       "title": "موظف/ة إداري في وكالة اللجوء الأوروبية (EUAA) في فاليتا — أوروبا",
       "slug": "administrative-officer-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/administrative-officer-en/"
+      "url": "/jobs/remote/administrative-officer-en/"
     },
     {
       "apply_url": "https://www.euda.europa.eu/calls/2027/ad202603_en",
@@ -4042,7 +4054,1006 @@
       "title": "محلّل/ة تنسيق علمي في وكالة المخدرات الأوروبية (EUDA) — أوروبا",
       "slug": "ad202603-en",
       "cc": "remote",
-      "url": "/dalilarab-preview/jobs/remote/ad202603-en/"
+      "url": "/jobs/remote/ad202603-en/"
+    },
+    {
+      "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/536919?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
+      "city": "Saonara (PD)",
+      "company": "شركة نظافة (الاسم غير مذكور في الإعلان) عبر Centro per l'Impiego di Padova",
+      "contract": "عقد دائم، دوام جزئي نحو 21 ساعة أسبوعيًا",
+      "country": "Italy",
+      "country_ar": "إيطاليا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا يذكر الإعلان كفالة أو تصريح عمل",
+        "اللغة: الإيطالية مطلوبة (المستوى غير مذكور)",
+        "الشهادة/الترخيص: غير مذكور اعتراف خاص في الإعلان",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان",
+        "رخصة قيادة B للتنقل بين مواقع العملاء",
+        "خبرة سابقة في النظافة المدنية أو الصناعية مرغوبة ولو بسيطة، وليست شرطًا قاطعًا",
+        "معرفة أساسية بتقنيات ومنتجات النظافة المهنية والعمل باستقلالية",
+        "شهادة الإعدادية (licenza media) مذكورة في الإعلان"
+      ],
+      "salary": "23,400 يورو إجمالي سنويًا (RAL) يُخفَّض تناسبيًا حسب ساعات الدوام الجزئي الفعلية",
+      "source": "ClicLavoro Veneto — Regione del Veneto",
+      "title": "عامل/ة نظافة مهنية للمباني والمكاتب بدوام جزئي في ساونارا",
+      "slug": "536919-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
+      "cc": "it",
+      "url": "/jobs/it/536919-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+    },
+    {
+      "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/538982?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
+      "city": "Mogliano Veneto (TV)",
+      "company": "شركة توزيع كبير (الاسم غير مذكور في الإعلان) عبر Centro per l'Impiego di Treviso",
+      "contract": "عقد دائم، دوام كامل أو جزئي 20 ساعة أسبوعيًا بنظام الورديات",
+      "country": "Italy",
+      "country_ar": "إيطاليا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا يذكر الإعلان كفالة أو تصريح عمل",
+        "اللغة: غير مذكور مستوى محدد في الإعلان",
+        "الشهادة/الترخيص: غير مذكور اعتراف خاص في الإعلان",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان",
+        "خبرة مطلوبة في العمل",
+        "دبلوم أو مؤهل مهني مرغوب فيه",
+        "رخصة قيادة B مذكورة في الإعلان",
+        "العمل في قسم الصالة والخضار والفواكه: ترتيب الأرفف وتدوير البضاعة ومساعدة العملاء"
+      ],
+      "salary": "23,785 يورو إجمالي سنويًا (RAL)",
+      "source": "ClicLavoro Veneto — Regione del Veneto",
+      "title": "موظف/ة مبيعات وترتيب أرفف في متجر كبير في موليانيو فينيتو",
+      "slug": "538982-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
+      "cc": "it",
+      "url": "/jobs/it/538982-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+    },
+    {
+      "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/537123?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
+      "city": "Sappada (BL)",
+      "company": "منشأة إقامة سياحية في Sappada (الاسم غير مذكور في الإعلان) عبر Centro per l'Impiego di Pieve di Cadore",
+      "contract": "عقد مؤقت موسمي من ديسمبر إلى مارس، دوام جزئي",
+      "country": "Italy",
+      "country_ar": "إيطاليا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا يذكر الإعلان كفالة أو تصريح عمل",
+        "اللغة: غير مذكور مستوى محدد في الإعلان",
+        "الشهادة/الترخيص: غير مذكور اعتراف خاص في الإعلان",
+        "السكن: الإعلان يصرّح أن الشركة لا توفّر سكنًا",
+        "آخر موعد للتقديم: غير مذكور في الإعلان",
+        "دقة وموثوقية وانتباه للتفاصيل في تنظيف وترتيب الغرف والأماكن المشتركة",
+        "خبرة سابقة في نفس الوظيفة مرغوبة وليست شرطًا أساسيًا"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "ClicLavoro Veneto — Regione del Veneto",
+      "title": "عاملة غرف فندقية موسمية شتوية في سابادا",
+      "slug": "537123-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
+      "cc": "it",
+      "url": "/jobs/it/537123-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+    },
+    {
+      "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/534179?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
+      "city": "Sommacampagna (VR)",
+      "company": "شركة تقنية واتصالات (الاسم غير مذكور في الإعلان) عبر Centro per l'Impiego di Villafranca di Verona",
+      "contract": "عقد مؤقت أولي 6 أشهر بهدف التثبيت، دوام كامل الاثنين–الجمعة",
+      "country": "Italy",
+      "country_ar": "إيطاليا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا يذكر الإعلان كفالة أو تصريح عمل",
+        "اللغة: غير مذكور مستوى محدد في الإعلان",
+        "الشهادة/الترخيص: غير مذكور اعتراف خاص في الإعلان",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان",
+        "رخصة قيادة B وسيارة خاصة شرط أساسي للتنقل في منطقة فيرونا",
+        "لا تُطلب خبرة سابقة محددة؛ تُقدَّر الدراسة أو الخبرة القصيرة في الكهرباء أو الإلكترونيات أو المعلوماتية",
+        "مهارة يدوية واستعداد للتعلم والعمل في مواقع صغيرة مع فني متخصص"
+      ],
+      "salary": "نحو 1,660 يورو إجمالي شهريًا كحد مرجعي أدنى (المستوى الخامس CCNL Commercio)",
+      "source": "ClicLavoro Veneto — Regione del Veneto",
+      "title": "فني مبتدئ لتركيب الشبكات وأنظمة المراقبة في سوماكامبانيا",
+      "slug": "534179-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
+      "cc": "it",
+      "url": "/jobs/it/534179-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+    },
+    {
+      "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/539085?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
+      "city": "Bovolone (VR)",
+      "company": "شركة قطاع الحجر (الاسم غير مذكور في الإعلان) عبر Centro per l'Impiego di Bovolone",
+      "contract": "عقد دائم، دوام كامل 8:00–12:00 و14:00–18:00",
+      "country": "Italy",
+      "country_ar": "إيطاليا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا يذكر الإعلان كفالة أو تصريح عمل",
+        "اللغة: معرفة جيدة بالإيطالية والإنجليزية (المستوى غير مذكور برقم)",
+        "الشهادة/الترخيص: تكوين تقني ميكانيكي أو تصميم صناعي أو خبرة مهنية معادلة؛ الاعتراف بالشهادات الأجنبية غير مذكور",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان",
+        "خبرة سنة على الأقل في نفس الدور وبرمجة CAD/CAM لماكينات CNC متعددة المحاور",
+        "معرفة جيدة ببرنامج Rhinoceros للنمذجة ثلاثية الأبعاد وقراءة الرسم التقني",
+        "رخصة قيادة B"
+      ],
+      "salary": "30,000 يورو إجمالي سنويًا (RAL)، قابل لإعادة التقدير حسب الخبرة والاستقلالية",
+      "source": "ClicLavoro Veneto — Regione del Veneto",
+      "title": "مصمم تقني ومبرمج CNC في شركة حجر ورخام في بوفولوني",
+      "slug": "539085-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
+      "cc": "it",
+      "url": "/jobs/it/539085-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+    },
+    {
+      "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/536191?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
+      "city": "Vicenza",
+      "company": "شركة قطاع كيميائي (الاسم غير مذكور في الإعلان) عبر Centro per l'Impiego di Vicenza",
+      "contract": "عقد مؤقت، مستوى E3 في CCNL Industria Chimica",
+      "country": "Italy",
+      "country_ar": "إيطاليا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا يذكر الإعلان كفالة أو تصريح عمل",
+        "اللغة: غير مذكور مستوى محدد في الإعلان",
+        "الشهادة/الترخيص: دبلوم كيميائي أو تقني أو صناعي مرغوب؛ رخصة قيادة الرافعة الشوكية ميزة إن وُجدت؛ الاعتراف بالشهادات الأجنبية غير مذكور",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان",
+        "معرفة أساسية بالعمليات الكيميائية أو الصناعية والأنظمة المعلوماتية للإنتاج",
+        "تشغيل ومراقبة المفاعلات وخطوط الإنتاج والالتزام الصارم بإجراءات السلامة والبيئة",
+        "استعداد للتدريب المستمر وربما الانضمام لفرق الطوارئ والإسعافات الأولية"
+      ],
+      "salary": "25,500 يورو إجمالي سنويًا (RAL)",
+      "source": "ClicLavoro Veneto — Regione del Veneto",
+      "title": "مشغّل إنتاج في قسم كيميائي بمصنع في فيتشنزا",
+      "slug": "536191-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
+      "cc": "it",
+      "url": "/jobs/it/536191-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+    },
+    {
+      "apply_url": "https://cpi-lavoratore.cliclavoroveneto.it/cpi/ricercaOfferte/show/538837?ret=%2Fcpi%2FricercaOfferte%2Findex%3Fformat%3D%26max%3D12",
+      "city": "Venezia (Mestre / Marghera ومقرات أخرى بالمقاطعة)",
+      "company": "CAAF CGIL — مقاطعة Venezia",
+      "contract": "عقد موسمي مؤقت من أبريل إلى يوليو 2027، دوام جزئي صباحي/مسائي أو كامل؛ التعيين مشروط بدورة تدريبية مجانية واجتياز الاختبار النهائي",
+      "country": "Italy",
+      "country_ar": "إيطاليا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا يذكر الإعلان كفالة أو تصريح عمل",
+        "اللغة: غير مذكور مستوى محدد في الإعلان",
+        "الشهادة/الترخيص: غير مذكور اعتراف خاص في الإعلان",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان",
+        "استعداد قوي للتعامل مع الجمهور والعمل الجماعي ومرونة في المواعيد",
+        "إلمام جيد بأدوات الحاسوب؛ خبرة إدارية أو ضريبية سابقة مرغوبة وليست شرطًا",
+        "حضور دورة تدريبية مجانية من يناير 2027 (جزء عن بُعد ثم حضوري في Mestre/Marghera) واجتياز اختبارها",
+        "تقديم طلب واحد فقط حسب التفضيل الجغرافي"
+      ],
+      "salary": "1,694.79 يورو (الفترة غير مذكورة في الإعلان)، مستوى خامس CCNL Terziario Confcommercio",
+      "source": "ClicLavoro Veneto — Regione del Veneto",
+      "title": "موظف/ة موسمي لخدمات الضرائب CAF CGIL في مقاطعة البندقية",
+      "slug": "538837-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12",
+      "cc": "it",
+      "url": "/jobs/it/538837-ret-2fcpi-2fricercaofferte-2findex-3fformat-3d-26max-3d12/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008930&ret=A&origen=ultimasOfertas&CA=03&idFlujo=g9FvDK9hXj08592tWlA94rE7329",
+      "city": "Taramundi (Asturias)",
+      "company": "Ayuntamiento de Taramundi (بلدية تاراموندي)",
+      "contract": "عقد مؤقت: وظيفة 12 شهرًا وأخرى 8 أشهر، دوام كامل 8:00–15:00",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ الوظيفة ضمن خطة توظيف محلية بشروط اجتماعية محددة أدناه",
+        "اللغة: غير مذكور مستوى محدد في الإعلان",
+        "الشهادة/الترخيص: غير مذكور اعتراف خاص في الإعلان",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: 5 يناير 2027 الساعة 14:30",
+        "أن يكون المتقدم من العاطلين طويلي الأمد أو في وضع إقصاء اجتماعي، ومسجلًا باحثًا عن عمل غير مشتغل لدى SEPEPA عند التعاقد",
+        "ألا يكون مستفيدًا من إعانة بطالة تأمينية بتاريخ 18 يونيو 2026",
+        "رخصة قيادة B",
+        "إصلاح الطرق وصيانة المباني العامة والبنية التحتية البلدية"
+      ],
+      "salary": "غير مذكور في الإعلان (حسب الاتفاق الجماعي لخطط التوظيف البلدية في أستورياس)",
+      "source": "Sistema Nacional de Empleo (SEPE)",
+      "title": "عاملان لخدمات بلدية متعددة ضمن خطة توظيف محلية في تاراموندي",
+      "slug": "detalleoferta-do-modo-inicio-id-032026008930-ret-a-origen-ultimasofertas-ca-03-i",
+      "cc": "es",
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-id-032026008930-ret-a-origen-ultimasofertas-ca-03-i/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=142026007062&ret=A&origen=ultimasOfertas&CA=14&idFlujo=kMuWoF5No6QRzwb7G0iTCGW7808",
+      "city": "Región de Murcia (المدينة غير مذكورة في نص الإعلان المستخرج)",
+      "company": "شركة تصنيع وإصلاح وتجميع مركبات صناعية (الاسم غير مذكور في الإعلان)",
+      "contract": "عقد دائم، دوام كامل 7:30–15:00",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا يذكر الإعلان كفالة أو تصريح عمل",
+        "اللغة: غير مذكور مستوى محدد في الإعلان",
+        "الشهادة/الترخيص: شهادة مهنية متوسطة في اللحام أو شهادات مهنية بالقطاع مرغوبة؛ الاعتراف بالشهادات الأجنبية غير مذكور",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: 23 ديسمبر 2026 الساعة 23:59",
+        "خبرة في اللحام وإتقان عمليات MIG/MAG واللحام TIG",
+        "استخدام الجلاخة الزاوية وأدوات القياس الأساسية بدقة",
+        "التسجيل في مكتب توظيف"
+      ],
+      "salary": "1,400 يورو (الفترة غير مذكورة في الإعلان)",
+      "source": "Sistema Nacional de Empleo (SEPE)",
+      "title": "لحّامان TIG/MIG في شركة مركبات صناعية بمنطقة مورسيا",
+      "slug": "detalleoferta-do-modo-inicio-id-142026007062-ret-a-origen-ultimasofertas-ca-14-i",
+      "cc": "es",
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-id-142026007062-ret-a-origen-ultimasofertas-ca-14-i/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&CA=10&id=102026578889",
+      "city": "Villar del Arzobispo (Valencia)",
+      "company": "مركز رعاية أشخاص ذوي إعاقة (الاسم غير مذكور في الإعلان)",
+      "contract": "عقد مؤقت لتغطية إجازات عيد الميلاد من 23 ديسمبر 2026 إلى 6 يناير 2027",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا يذكر الإعلان كفالة أو تصريح عمل",
+        "اللغة: غير مذكور مستوى محدد في الإعلان",
+        "الشهادة/الترخيص: لا تُقبل إلا مؤهلات TCAE أو فني الرعاية الاجتماعية الصحية أو TAPSD الإسبانية؛ معادلة الشهادات الأجنبية غير مذكورة",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور صراحة؛ فترة العمل تبدأ 23 ديسمبر 2026 فالتقديم عاجل",
+        "مؤهل إسباني معتمد في التمريض المساعد أو الرعاية الاجتماعية الصحية كما هو مفصّل في الإعلان"
+      ],
+      "salary": "1,425.87 يورو إجمالي + بدلات ليلية وعطلات حسب المناوبات (الفترة غير مذكورة في الإعلان)",
+      "source": "Sistema Nacional de Empleo (SEPE)",
+      "title": "مساعد/ة تمريض مؤقت لتغطية عطلات عيد الميلاد في فيار ديل أرثوبيسبو",
+      "slug": "detalleoferta-do-modo-inicio-ca-10-id-102026578889",
+      "cc": "es",
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-ca-10-id-102026578889/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=162026013980&ret=A&origen=ultimasOfertas&CA=16&idFlujo=2Sy6v0_BMTDo1lF-KMKjOW61844",
+      "city": "Ribera Baja / Erribera Beitia (Álava)",
+      "company": "جهة بلدية ضمن Cuadrilla de Añana (الاسم غير مذكور في الإعلان)",
+      "contract": "عقد مؤقت 4 أشهر بنسبة 85%، دوام صباحي، بدء متوقع 30 ديسمبر 2026",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ يشترط أن يكون المتقدم عاطلًا ومسجلًا لدى Lanbide ومقيمًا في المنطقة",
+        "اللغة: الباسكية B1 مذكورة ضمن الشروط المرغوبة؛ مستوى الإسبانية غير مذكور",
+        "الشهادة/الترخيص: غير مذكور اعتراف خاص في الإعلان",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: نهاية الإعلان 26 ديسمبر 2026",
+        "الإقامة في المنطقة الجغرافية المشمولة بالمنحة شرط",
+        "رخصة قيادة وسيارة خاصة مرغوبتان"
+      ],
+      "salary": "نحو 1,486 يورو إجمالي شهريًا",
+      "source": "Sistema Nacional de Empleo (SEPE) / Lanbide",
+      "title": "8 عمال بلديين لتأهيل مساحات عامة في ريبيرا باخا",
+      "slug": "detalleoferta-do-modo-inicio-id-162026013980-ret-a-origen-ultimasofertas-ca-16-i",
+      "cc": "es",
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-id-162026013980-ret-a-origen-ultimasofertas-ca-16-i/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=082026025141&ret=A&origen=ultimasOfertas&CA=08&idFlujo=S2HwMaDJf_nu6XuXXFBmcw72928",
+      "city": "Benavente (Zamora)",
+      "company": "جهة توظيف عبر ECYL Benavente (اسم صاحب العمل غير مذكور في الإعلان)",
+      "contract": "عقد مؤقت قابل للتحويل إلى دائم",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا يذكر الإعلان كفالة أو تصريح عمل",
+        "اللغة: غير مذكور مستوى محدد في الإعلان",
+        "الشهادة/الترخيص: غير مذكور اعتراف خاص في الإعلان",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: نهاية الإعلان 13 يناير 2027",
+        "مستوى مهني مطلوب: Oficial de Primera (عامل ماهر درجة أولى)",
+        "مهام الطهي الاعتيادية للوظيفة"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "Sistema Nacional de Empleo (SEPE) / ECYL",
+      "title": "طاهٍ/طاهية بعقد مؤقت قابل للتحويل لدائم في بينافينتي",
+      "slug": "detalleoferta-do-modo-inicio-id-082026025141-ret-a-origen-ultimasofertas-ca-08-i",
+      "cc": "es",
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-id-082026025141-ret-a-origen-ultimasofertas-ca-08-i/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=082026025211&ret=A&origen=ultimasOfertas&CA=08&idFlujo=klcboacLtXGN6LO-KaoRsli5648",
+      "city": "Carbajales de Alba (Zamora)",
+      "company": "جهة توظيف عبر ECYL (اسم صاحب العمل غير مذكور في الإعلان)",
+      "contract": "عقد مؤقت، دوام كامل بورديات متناوبة كل أسبوعين",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا يذكر الإعلان كفالة أو تصريح عمل",
+        "اللغة: غير مذكور مستوى محدد في الإعلان",
+        "الشهادة/الترخيص: بطاقة مناولة أغذية سارية + تكوين مهني في الطهي أو شهادة مهنية أو خبرة معادلة؛ معادلة الشهادات الأجنبية غير مذكورة",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: نهاية الإعلان 27 يناير 2027",
+        "خبرة 12 شهرًا في الطهي الجماعي",
+        "رخصة قيادة B وسيارة خاصة"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "Sistema Nacional de Empleo (SEPE) / ECYL",
+      "title": "طاهٍ/طاهية مطبخ جماعي في كارباخاليس دي ألبا",
+      "slug": "detalleoferta-do-modo-inicio-id-082026025211-ret-a-origen-ultimasofertas-ca-08-i",
+      "cc": "es",
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-id-082026025211-ret-a-origen-ultimasofertas-ca-08-i/"
+    },
+    {
+      "apply_url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008887&ret=A&origen=ultimasOfertas&idFlujo=fJ4zg8qB643QSeUukmNjdQN7957",
+      "city": "Oviedo (Asturias)",
+      "company": "منشأة فندقية عبر OTEA (الاسم غير مذكور في الإعلان)",
+      "contract": "عقد دائم، دوام جزئي 10 ساعات أسبوعيًا 18:00–20:00 بورديات متناوبة الاثنين–الأحد مع الراحات",
+      "country": "Spain",
+      "country_ar": "إسبانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا يذكر الإعلان كفالة أو تصريح عمل",
+        "اللغة: غير مذكور مستوى محدد في الإعلان",
+        "الشهادة/الترخيص: غير مذكور اعتراف خاص في الإعلان",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: نهاية الإعلان 1 يناير 2027",
+        "خبرة سابقة في منشآت فندقية مرغوبة",
+        "الاستعداد للعمل في عطلات نهاية الأسبوع والأعياد",
+        "تنظيف وتجهيز الغرف والأماكن المشتركة وتجديد المستلزمات"
+      ],
+      "salary": "غير مذكور في الإعلان (حسب اتفاق القطاع)",
+      "source": "Sistema Nacional de Empleo (SEPE)",
+      "title": "عامل/ة غرف فندقية بدوام جزئي مسائي في أوفييدو",
+      "slug": "detalleoferta-do-modo-inicio-id-032026008887-ret-a-origen-ultimasofertas-idflujo",
+      "cc": "es",
+      "url": "/jobs/es/detalleoferta-do-modo-inicio-id-032026008887-ret-a-origen-ultimasofertas-idflujo/"
+    },
+    {
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004186005-S",
+      "city": "ريغنسبورغ / شرق بافاريا (Regensburg / Ostbayern) – أماكن عمل مختلفة",
+      "company": "Creativity Service GmbH",
+      "contract": "دوام كامل، عقد غير محدد المدة، عبر شركة خدمات توظيف (Arbeitnehmerüberlassung)، بدء فوري",
+      "country": "Germany",
+      "country_ar": "ألمانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: مستوى الألمانية غير مذكور في الإعلان",
+        "الشهادة/الاعتراف: تدريب مكتمل كممرض/ة متخصص/ة أو ممرض/ة صحة ومرضى أو رعاية مسنين أو مؤهل مماثل؛ مساعدة الاعتراف بالشهادة الأجنبية غير مذكورة",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان (نُشر 2026-12-21 وتم التحقق 2026-12-22)",
+        "موثوقية وروح فريق وحسن التعامل مع المرضى والمقيمين",
+        "رخصة قيادة ميزة وليست شرطًا مذكورًا كإلزامي",
+        "تناسبك إذا كنت ممرضًا مؤهلًا وتقبل العمل عبر شركة توظيف في مواقع متغيرة؛ لا تقدّم إذا كنت تحتاج كفالة أو سكنًا مؤكدًا لأن الإعلان لا يذكرهما"
+      ],
+      "salary": "20.00–25.00 يورو إجمالي للساعة، إضافة إلى بدلات مذكورة في الإعلان",
+      "source": "Bundesagentur für Arbeit (arbeitsagentur.de Jobsuche)",
+      "title": "ممرض/ة متخصص/ة لمهام قريبة من السكن في ريغنسبورغ وشرق بافاريا",
+      "slug": "10001-1004186005-s",
+      "cc": "de",
+      "url": "/jobs/de/10001-1004186005-s/"
+    },
+    {
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004191221-S",
+      "city": "شتندال (Stendal)",
+      "company": "AZV-Altmark Zeitarbeit Vogel GmbH & Co. KG",
+      "contract": "دوام كامل 8 ساعات يوميًا بدءًا من 05:45، عقد غير محدد المدة عبر وكالة توظيف مؤقت، جولات نهارية والعودة يوميًا",
+      "country": "Germany",
+      "country_ar": "ألمانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: مستوى الألمانية غير مذكور في الإعلان",
+        "الترخيص/الاعتراف: رخصة C سارية على الأقل ويفضل CE، مع بطاقة سائق سارية والقيد 95 (BKrFQG)؛ الاعتراف برخصة أجنبية غير مذكور",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان (نُشر 2026-12-21 وتم التحقق 2026-12-22)",
+        "خبرة قيادة شاحنات، وخبرة مركبات جمع النفايات ومعرفة منطقة شتندال ميزة",
+        "قيادة حذرة وموثوقية والتزام بالمواعيد وعمل ضمن فريق مع مساعد سائق",
+        "تناسبك إذا كانت رخصتك وبطاقتك والقيد 95 سارية في ألمانيا؛ لا تقدّم إذا لم تكن مؤهلات القيادة المهنية معترفًا بها وسارية"
+      ],
+      "salary": "16.08 يورو إجمالي للساعة وفق الدرجة EG 2b",
+      "source": "Bundesagentur für Arbeit (arbeitsagentur.de Jobsuche)",
+      "title": "سائق شاحنة C/CE لجولات نهارية إقليمية في شتندال",
+      "slug": "10001-1004191221-s",
+      "cc": "de",
+      "url": "/jobs/de/10001-1004191221-s/"
+    },
+    {
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004189512-S",
+      "city": "بوتسدام (Potsdam)",
+      "company": "Kommunaler Immobilien Service Eigenbetrieb der Landeshauptstadt Potsdam",
+      "contract": "دوام كامل، تعيين غير محدد المدة لدى جهة بلدية",
+      "country": "Germany",
+      "country_ar": "ألمانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: مستوى الألمانية غير مذكور في الإعلان",
+        "الشهادة/الاعتراف: تدريب مكتمل كفني كهرباء طاقة وتقنية مبانٍ أو كهربائي تركيبات؛ الاعتراف بالشهادة الأجنبية غير مذكور",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: 20 يناير 2027، والتقديم إلكترونيًا فقط عبر بوابة التوظيف المذكورة في الإعلان",
+        "خبرة عملية لعدة سنوات في المجال وتصريح تشغيل/فصل حتى 10 كيلوفولت على الأقل",
+        "رخصة قيادة فئة B وإجادة تطبيقات MS Office الشائعة",
+        "تناسبك إذا كنت كهربائي مبانٍ خبيرًا بتصريح 10 كيلوفولت؛ لا تقدّم إذا لم تملك هذا التصريح أو الخبرة المطلوبة"
+      ],
+      "salary": "3,240.30–3,926.20 يورو إجمالي شهريًا وفق الدرجة E 6 في تعريفة TVöD-VKA حسب الخبرة",
+      "source": "Bundesagentur für Arbeit (arbeitsagentur.de Jobsuche)",
+      "title": "فني كهرباء طاقة وتقنية مبانٍ لدى خدمة عقارات بلدية بوتسدام",
+      "slug": "10001-1004189512-s",
+      "cc": "de",
+      "url": "/jobs/de/10001-1004189512-s/"
+    },
+    {
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209062383-S",
+      "city": "جزيرة روغن (Rügen) – البلدة الدقيقة غير مذكورة في الإعلان",
+      "company": "Waldhotel Spa Rügen GmbH",
+      "contract": "دوام كامل، عقد غير محدد المدة، بدء في أقرب وقت ممكن",
+      "country": "Germany",
+      "country_ar": "ألمانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: مستوى الألمانية غير مذكور في الإعلان",
+        "الشهادة/الاعتراف: تدريب مكتمل كطباخ/ة أو مؤهل مماثل مرغوب؛ الاعتراف بالشهادة الأجنبية غير مذكور",
+        "السكن: يمكن توفير سكن على شكل شقة إيجار في البلدة، دون ذكر السعر في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان (نُشر 2026-12-17 وتم التحقق 2026-12-22)",
+        "القدرة على العمل مستقلًا في جميع أقسام المطبخ",
+        "تحضير أطباق القائمة ونصف الإقامة وتنظيف أدوات ومعدات العمل",
+        "تناسبك إذا كنت طباخًا قادرًا على إدارة قسمك منفردًا وتبحث عن سكن محتمل؛ لا تقدّم إذا كنت تحتاج مبلغ راتب مؤكدًا قبل التقديم لأنه غير مذكور"
+      ],
+      "salary": "غير مذكور في الإعلان (ذُكر أجر جيد جدًا حسب المؤهل دون مبلغ أو فترة)",
+      "source": "Bundesagentur für Arbeit (arbeitsagentur.de Jobsuche)",
+      "title": "طباخ/ة في فندق سبا بجزيرة روغن مع إمكانية سكن",
+      "slug": "10000-1209062383-s",
+      "cc": "de",
+      "url": "/jobs/de/10000-1209062383-s/"
+    },
+    {
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209102808-S",
+      "city": "أويسكيرشن (Euskirchen)",
+      "company": "Raiffeisen Rhein-Ahr-Eifel Handelsgesellschaft mbH",
+      "contract": "دوام كامل؛ مدة العقد غير مذكورة في الإعلان",
+      "country": "Germany",
+      "country_ar": "ألمانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: مستوى الألمانية غير مذكور في الإعلان",
+        "الشهادة/الاعتراف: تدريب مهني مكتمل كمتخصص لوجستيات مخازن أو ما يماثله؛ الاعتراف بالشهادة الأجنبية غير مذكور",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان (نُشر 2026-12-21 وتم التحقق 2026-12-22)",
+        "خبرة عملية في تشغيل المخازن وإدارتها، ويفضل في تجارة الحدائق أو التجارة الزراعية",
+        "رخصتا قيادة B وBE",
+        "دقة وموثوقية ومرونة وحسن تعامل مع العملاء",
+        "تناسبك إذا كنت أمين مخزن مؤهلًا برخصتي B/BE؛ لا تقدّم إذا لم تملك الرخصتين أو التدريب المطلوب"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "Bundesagentur für Arbeit (arbeitsagentur.de Jobsuche)",
+      "title": "أمين مخزن بدوام كامل في أويسكيرشن",
+      "slug": "10000-1209102808-s",
+      "cc": "de",
+      "url": "/jobs/de/10000-1209102808-s/"
+    },
+    {
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004191942-S",
+      "city": "بورغكونشتات (Burgkunstadt)",
+      "company": "Objekt-m DMD GmbH",
+      "contract": "دوام كامل، تعيين ثابت غير محدد المدة، من الاثنين إلى الجمعة",
+      "country": "Germany",
+      "country_ar": "ألمانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: مستوى الألمانية غير مذكور في الإعلان",
+        "الشهادة/الاعتراف: شهادة محددة غير مذكورة؛ الخبرة في المخازن أو اللوجستيات مثالية والمتحولون مهنيًا المتحمسون مرحب بهم",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان (نُشر 2026-12-21 وتم التحقق 2026-12-22)",
+        "قدرة بدنية على التحميل والتفريغ وتجهيز طلبات أثاث المطاعم والفنادق وتغليفها",
+        "عمل دقيق ومنظم ومستقل وروح فريق ومرونة",
+        "تناسبك إذا كنت تبحث عن عمل مخزن ثابت وتتحمل الجهد البدني؛ لا تقدّم إذا كنت تحتاج راتبًا أو سكنًا مؤكدًا لأن الإعلان لا يذكرهما"
+      ],
+      "salary": "غير مذكور في الإعلان (ذُكر راتب ثابت وإمكانيات أجر إضافية دون مبلغ)",
+      "source": "Bundesagentur für Arbeit (arbeitsagentur.de Jobsuche)",
+      "title": "عامل/مساعد مخزن في موقع لوجستي جديد ببورغكونشتات",
+      "slug": "10001-1004191942-s",
+      "cc": "de",
+      "url": "/jobs/de/10001-1004191942-s/"
+    },
+    {
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004189791-S",
+      "city": "غوبن (Guben)",
+      "company": "Smukalski GmbH",
+      "contract": "دوام كامل غير محدد المدة (38 ساعة عمل تُدفع 40 ساعة)، بدء فوري، والدوام الجزئي قابل للتفاوض",
+      "country": "Germany",
+      "country_ar": "ألمانيا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: ألمانية آمنة كلامًا وكتابة دون تحديد مستوى رسمي؛ البولندية ميزة وليست شرط توظيف",
+        "الشهادة/الاعتراف: تدريب مكتمل كفني SHK أو مماثل مثل مركب تدفئة/سباك؛ ذُكر الترحيب بأصحاب تدريب مكتمل من بولندا أو التشيك والمساعدة في الاعتراف والوصول، دون وعد مماثل صريح لبلدان أخرى",
+        "السكن: دعم في الانتقال أو البحث عن سكن في غوبن ومحيطها، وليس سكنًا مقدمًا مضمونًا",
+        "آخر موعد للتقديم: غير مذكور في الإعلان (نُشر 2026-12-21 وتم التحقق 2026-12-22)",
+        "رخصة قيادة فئة B ومهارة حرفية مثبتة",
+        "موثوقية والتزام بالمواعيد وحسن تعامل مع العملاء وتوثيق الأعمال",
+        "تناسبك إذا كنت فني SHK مؤهلًا بألمانية جيدة وتريد منطقة حدودية أرخص سكنًا؛ لا تقدّم إذا كانت ألمانيتك ضعيفة أو لا تملك تدريبًا مهنيًا مكتملًا"
+      ],
+      "salary": "غير مذكور في الإعلان (ذُكر أجر حسب الأداء وبدلات/مكافآت دون مبلغ)",
+      "source": "Bundesagentur für Arbeit (arbeitsagentur.de Jobsuche)",
+      "title": "فني تركيب صحي وتدفئة وتكييف (SHK) في غوبن مع دعم انتقال واعتراف",
+      "slug": "10001-1004189791-s",
+      "cc": "de",
+      "url": "/jobs/de/10001-1004189791-s/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/217WRTP",
+      "city": "مونبلييه (Montpellier)",
+      "company": "CENTRE DU MELEZET",
+      "contract": "عقد CDI، 35 ساعة أسبوعيًا، عمل نهاري، ساعات مذكورة 7:15–18:45",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: مستوى الفرنسية غير مذكور في الإعلان",
+        "الشهادة/الاعتراف: شهادة الدولة لمساعد/ة تمريض (DEAS) مطلوبة كحد أدنى؛ الاعتراف بشهادة أجنبية غير مذكور",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان (نُشر 2026-12-21 وتم التحقق 2026-12-22)",
+        "مرافقة المرضى نحو الاستقلالية ودعمهم في الرعاية اليومية",
+        "العمل ضمن مؤسسة رعاية مع احتساب الأقدمية السابقة حسب الملف",
+        "تناسبك إذا كانت معك DEAS أو معادلة معترف بها في فرنسا؛ لا تقدّم إذا لم تكن شهادتك معترفًا بها لممارسة المهنة في فرنسا"
+      ],
+      "salary": "2,000 يورو شهريًا كما في بيانات الإعلان، مع ذكر بدلات سيغور والأحد والعطلات دون تفصيل مبلغها",
+      "source": "France Travail",
+      "title": "مساعد/ة تمريض حاصل/ة على شهادة الدولة في مونبلييه",
+      "slug": "217wrtp",
+      "cc": "fr",
+      "url": "/jobs/fr/217wrtp/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9640466",
+      "city": "ميتراي (Mettray)",
+      "company": "AEB",
+      "contract": "عقد CDI بدوام كامل، 40 ساعة أسبوعيًا من الاثنين إلى الجمعة، ساعات متغيرة حول 7:30–12:30 و13:30–18:00",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: مستوى الفرنسية غير مذكور في الإعلان",
+        "الترخيص/الاعتراف: رخصة CE إلزامية وFIMO/FCO سارية إلزامية؛ الاعتراف برخصة أو تأهيل أجنبي غير مذكور",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان (نُشر 2026-12-09 وتم التحقق من فتح الصفحة 2026-12-22)",
+        "خبرة سائق شاحنة ثقيلة/فائقة الثقل وخبرة أو معرفة جيدة بذراع الرافعة",
+        "إتقان التحميل والتفريغ والتثبيت وحسن التعامل مع العملاء",
+        "تناسبك إذا كانت CE وFIMO/FCO ساريتين ولديك خبرة رافعة؛ لا تقدّم إذا نقصك أي منهما"
+      ],
+      "salary": "13 يورو إجمالي للساعة، ابتداءً من 2,253 يورو شهريًا",
+      "source": "France Travail",
+      "title": "سائق شاحنة ثقيلة CE مع ذراع رافعة في ميتراي",
+      "slug": "9640466",
+      "cc": "fr",
+      "url": "/jobs/fr/9640466/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/217WBPQ",
+      "city": "فيزول (Vesoul)",
+      "company": "BELLA VITA RISTO",
+      "contract": "عقد CDI، 39 ساعة أسبوعيًا من الثلاثاء إلى السبت شاملة خدمتي الغداء والعشاء، عمل في عطلات نهاية الأسبوع والعطلات",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: مستوى الفرنسية غير مذكور في الإعلان",
+        "الشهادة/الاعتراف: شهادة CAP Cuisine وتدريب HACCP سارٍ شرطان لا غنى عنهما؛ الاعتراف بشهادة أجنبية غير مذكور",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان (نُشر 2026-12-21 وتم التحقق 2026-12-22)",
+        "خبرة سنة واحدة مذكورة في بيانات الإعلان",
+        "العمل في مطعم جديد ضمن فريق وبساعات مقسمة بين الغداء والعشاء",
+        "تناسبك إذا كانت معك CAP Cuisine وHACCP سارٍ؛ لا تقدّم إذا لم تملكهما أو لا تقبل عمل السبت والعطلات"
+      ],
+      "salary": "2,560 يورو شهريًا كما في بيانات الإعلان",
+      "source": "France Travail",
+      "title": "طباخ/ة مطعم جديد في فيزول",
+      "slug": "217wbpq",
+      "cc": "fr",
+      "url": "/jobs/fr/217wbpq/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/217VXDK",
+      "city": "لافور (Lavaur)",
+      "company": "ITEP LE NARIDEL",
+      "contract": "عقد CDI بدوام كامل 35 ساعة أسبوعيًا نهارًا، دون عمل في نهاية الأسبوع",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: مستوى الفرنسية غير مذكور في الإعلان",
+        "الشهادة/الاعتراف: شهادة CAP أو BEP في الطبخ؛ الاعتراف بشهادة أجنبية غير مذكور",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان (نُشر 2026-12-21 وتم التحقق 2026-12-22)",
+        "خبرة سنة واحدة، وخبرة المطاعم الجماعية مقدرة ويفضل في القطاع الطبي الاجتماعي",
+        "تحضير وجبات في بيئة آمنة ومطمئنة لأطفال وشباب ذوي صعوبات نفسية",
+        "تناسبك إذا كنت طباخًا مؤهلًا يفضل دوامًا نهاريًا ثابتًا؛ لا تقدّم إذا لم تملك CAP/BEP أو ما يعادلها معترفًا به"
+      ],
+      "salary": "2,038–2,451 يورو شهريًا وفق شبكة الاتفاقية الجماعية CN66",
+      "source": "France Travail",
+      "title": "طباخ/ة مؤسسة رعاية أطفال وشباب في لافور دون عمل نهاية الأسبوع",
+      "slug": "217vxdk",
+      "cc": "fr",
+      "url": "/jobs/fr/217vxdk/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9914630",
+      "city": "بازييج (Baziège)",
+      "company": "LIDL",
+      "contract": "عقد CDI بصفة عامل، 36.75 ساعة أسبوعيًا، ورديات متغيرة حسب القطاع",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: مستوى الفرنسية غير مذكور في الإعلان",
+        "الشهادة/الاعتراف: شهادة محددة غير مذكورة والمبتدئون مقبولون؛ ذُكر تحمل الشركة تدريب CACES، دون اشتراطه قبل التعيين في نص الإعلان",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان (نُشر 2026-12-19 وتم التحقق من فتح الصفحة 2026-12-22)",
+        "تنظيم ودقة واحترام مواعيد التسليم والعمل ضمن فريق",
+        "تجميع الطرود وبناء المنصات في مناطق حرارة مختلفة تشمل الطازج والمجمد",
+        "تناسبك إذا كنت مبتدئًا منظمًا وتتحمل الورديات والبرودة؛ لا تقدّم إذا كنت تحتاج سكنًا أو كفالة مؤكدة لأن الإعلان لا يذكرهما"
+      ],
+      "salary": "2,033 يورو إجمالي شهريًا عند التعيين، ثم 2,113 يورو بعد 6 أشهر و2,261 يورو بعد 18 شهرًا، ويُدفع الراتب على 13 شهرًا",
+      "source": "France Travail",
+      "title": "محضّر/ة طلبات في منصة ليدل اللوجستية ببازييج – مبتدئون مقبولون",
+      "slug": "9914630",
+      "cc": "fr",
+      "url": "/jobs/fr/9914630/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9946940",
+      "city": "ليس (Lisses)",
+      "company": "Amplitude",
+      "contract": "عقد CDI، 35 ساعة أسبوعيًا",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: مستوى الفرنسية غير مذكور في الإعلان",
+        "الشهادة/الاعتراف: شهادة محددة غير مذكورة في بيانات الإعلان المتاحة؛ الاعتراف بشهادة أجنبية غير مذكور",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان (نُشر 2026-12-20 وتم التحقق 2026-12-22)",
+        "خبرة سنة واحدة مذكورة في بيانات الإعلان",
+        "تركيب وتثبيت وتوصيل مكونات إلكترونية وكهربائية يدويًا على بطاقات وهياكل وصناديق أجهزة ليزر ضمن فريق صغير",
+        "تناسبك إذا كانت لديك خبرة توصيل كابلات إلكترونية دقيقة؛ لا تقدّم إذا لم تملك خبرة عملية في هذا العمل اليدوي الدقيق"
+      ],
+      "salary": "30,000–35,000 يورو إجمالي سنويًا",
+      "source": "France Travail",
+      "title": "فني تركيب وتوصيل كابلات إلكترونية في ليس",
+      "slug": "9946940",
+      "cc": "fr",
+      "url": "/jobs/fr/9946940/"
+    },
+    {
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/9942133",
+      "city": "سان سير أو مون دور (Saint-Cyr-au-Mont-d'Or)",
+      "company": "CHEFS D'OR",
+      "contract": "عقد CDI؛ ساعات العمل غير مذكورة في بيانات الإعلان المتاحة",
+      "country": "France",
+      "country_ar": "فرنسا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان، ولا يذكر كفالة تأشيرة",
+        "اللغة: مستوى الفرنسية غير مذكور في الإعلان",
+        "الشهادة/الاعتراف: شهادة محددة غير مذكورة في بيانات الإعلان المتاحة؛ الاعتراف بشهادة أجنبية غير مذكور",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد للتقديم: غير مذكور في الإعلان (نُشر 2026-12-20 وتم التحقق 2026-12-22)",
+        "خبرة مطلوبة في الحلويات كما في بيانات الإعلان",
+        "العمل في مخبز وحلويات حرفي يصنع منتجاته محليًا ضمن مختبر صغير وفريق متماسك",
+        "تناسبك إذا كنت حلوانيًا خبيرًا يفضل العمل الحرفي؛ لا تقدّم إذا كنت بلا خبرة أو تحتاج ساعات وسكنًا مؤكدين قبل التقديم"
+      ],
+      "salary": "1,650–1,900 يورو إجمالي شهريًا حسب الخبرة",
+      "source": "France Travail",
+      "title": "حلواني/ة في مخبز حرفي بسان سير أو مون دور",
+      "slug": "9942133",
+      "cc": "fr",
+      "url": "/jobs/fr/9942133/"
+    },
+    {
+      "apply_url": "https://www.werkenvoornederland.nl/vacatures/medewerker-kcc-DJI-2026-2159",
+      "city": "Assen",
+      "company": "Ministerie van Justitie en Veiligheid – Dienst Justitiële Inrichtingen (DV&O)",
+      "contract": "عقد مؤقت سنة واحدة مع أفق لعقد دائم، 27–36 ساعة أسبوعيًا، ورديات غير منتظمة قد تشمل السبت",
+      "country": "Netherlands",
+      "country_ar": "هولندا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا تقدّم إذا لم يكن لديك حق عمل قائم في هولندا",
+        "اللغة: إتقان جيد للهولندية تحدثًا وكتابة",
+        "اعتراف الشهادة/الترخيص: مستوى عمل وتفكير MBO 4 مثبت؛ إن لم يثبت بشهادة يُختبر باختبار قدرات، وشهادة حسن سلوك VOG عند القبول",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد: غير مذكور في نص الإعلان، والمقابلات 29 ديسمبر 2026 في Assen وقد تُغلق مبكرًا عند اكتمال العدد — قدّم فورًا",
+        "خبرة مثبتة في معالجة البيانات والعمليات والأنظمة الإدارية",
+        "خبرة في مركز اتصال عملاء أو وظيفة خدمة عملاء مشابهة في بيئة لوجستية",
+        "تناسبك إذا كنت مرنًا للورديات المبكرة والمتأخرة والعمل على محطات مختلفة داخل المركز"
+      ],
+      "salary": "€3,097–€3,984 إجمالي شهريًا على أساس 36 ساعة أسبوعيًا",
+      "source": "Werken voor Nederland",
+      "title": "موظف مركز اتصال العملاء لخدمة النقل والدعم",
+      "slug": "medewerker-kcc-dji-2026-2159",
+      "cc": "nl",
+      "url": "/jobs/nl/medewerker-kcc-dji-2026-2159/"
+    },
+    {
+      "apply_url": "https://www.werkenvoornederland.nl/vacatures/RIVM-2026-5617",
+      "city": "Bilthoven",
+      "company": "RIVM",
+      "contract": "عقد مؤقت سنة واحدة، 32–36 ساعة أسبوعيًا، عمل هجين بحد أدنى يومين أسبوعيًا في المكتب",
+      "country": "Netherlands",
+      "country_ar": "هولندا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا تقدّم إذا لم يكن لديك حق عمل قائم في هولندا",
+        "اللغة: تعبير ممتاز تحدثًا وكتابة بالهولندية والإنجليزية",
+        "اعتراف الشهادة/الترخيص: ماجستير جامعي مكتمل في علم الأوبئة أو صحة العمل أو علم السموم، والدكتوراه ميزة؛ وشهادة VOG عند التعيين",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد: غير مذكور في نص الإعلان — تحقق من الصفحة الرسمية قبل التقديم",
+        "سنوات خبرة بحثية في الآثار الصحية للتعرض للمواد الكيميائية",
+        "قدرة على تقييم التعرض والمخاطر وتحويل البيانات العلمية إلى مشورة واضحة",
+        "تناسبك إذا كنت تعمل جيدًا في فريق متعدد التخصصات وتخطط لمشاريع متزامنة"
+      ],
+      "salary": "€3,496–€5,535 إجمالي شهريًا على أساس 36 ساعة أسبوعيًا",
+      "source": "Werken voor Nederland",
+      "title": "باحث في مخاطر المواد الخطرة",
+      "slug": "rivm-2026-5617",
+      "cc": "nl",
+      "url": "/jobs/nl/rivm-2026-5617/"
+    },
+    {
+      "apply_url": "https://www.werkenvoornederland.nl/vacatures/JTIS-2026-8099",
+      "city": "Den Haag",
+      "company": "Justis",
+      "contract": "عقد مؤقت 12 شهرًا مع أفق لعقد دائم، 36 ساعة أسبوعيًا",
+      "country": "Netherlands",
+      "country_ar": "هولندا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ وقد تصبح الوظيفة مستقبلًا وظيفة ثقة تتطلب تصريح عدم ممانعة VGB",
+        "اللغة: مستوى اللغة غير مذكور صراحة في الإعلان",
+        "اعتراف الشهادة/الترخيص: مستوى عمل وتفكير HBO",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد: 3 يناير 2027 الساعة 23:59، وقد تُغلق مبكرًا عند كفاية الردود الجيدة",
+        "خبرة 3 سنوات على الأقل في توفير المعلومات، منها سنة على الأقل كمسؤول إدارة وظيفية",
+        "معرفة وخبرة مثبتة بإدارة السلاسل وAgile وإدارة دورة الحياة وBISL وITIL",
+        "تناسبك إذا كنت تجمع احتياجات المستخدمين وتحولها إلى متطلبات واضحة وتدير الموردين"
+      ],
+      "salary": "€3,496–€5,535 إجمالي شهريًا على أساس 36 ساعة أسبوعيًا",
+      "source": "Werken voor Nederland",
+      "title": "مسؤول إدارة وظيفية مبتدئ لأنظمة المعلومات",
+      "slug": "jtis-2026-8099",
+      "cc": "nl",
+      "url": "/jobs/nl/jtis-2026-8099/"
+    },
+    {
+      "apply_url": "https://www.werkenvoornederland.nl/vacatures/RIVM-2026-3687",
+      "city": "Bilthoven",
+      "company": "RIVM",
+      "contract": "عقد مؤقت سنة واحدة مع أفق لعقد دائم، 32–36 ساعة أسبوعيًا، عمل هجين يومان في المكتب ويومان من المنزل عادة",
+      "country": "Netherlands",
+      "country_ar": "هولندا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا تقدّم إذا لم يكن لديك حق عمل قائم في هولندا",
+        "اللغة: مستوى اللغة غير مذكور صراحة في الإعلان",
+        "اعتراف الشهادة/الترخيص: مستوى عمل وتفكير MBO أو HBO، وشهادة VOG عند التعيين",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد: 10 يناير 2027 الساعة 23:59",
+        "خلفية قوية في المشتريات والإدارة المالية وفهم سلسلة Procure-to-Pay",
+        "خبرة في SAP S/4HANA أو نظام ERP مشابه",
+        "تناسبك إذا كنت منظمًا وتحلل الحوادث وتدعم المستخدمين وتوثق التغييرات بوضوح"
+      ],
+      "salary": "€3,579–€4,999 إجمالي شهريًا على أساس 36 ساعة أسبوعيًا",
+      "source": "Werken voor Nederland",
+      "title": "مسؤول إدارة المشتريات على نظام SAP S/4HANA",
+      "slug": "rivm-2026-3687",
+      "cc": "nl",
+      "url": "/jobs/nl/rivm-2026-3687/"
+    },
+    {
+      "apply_url": "https://www.werkenvoornederland.nl/vacatures/RIVM-2026-4597",
+      "city": "Bilthoven",
+      "company": "RIVM",
+      "contract": "عقد مؤقت سنة واحدة مع أفق لعقد دائم، 32–36 ساعة أسبوعيًا",
+      "country": "Netherlands",
+      "country_ar": "هولندا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا تقدّم إذا لم يكن لديك حق عمل قائم في هولندا",
+        "اللغة: مستوى اللغة غير مذكور صراحة في الإعلان",
+        "اعتراف الشهادة/الترخيص: شهادة جامعية مكتملة، وشهادة VOG عند التعيين",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد: 6 يناير 2027 الساعة 23:59",
+        "خبرة ذات صلة 4 سنوات على الأقل، مثل الصحة العامة أو تبادل البيانات",
+        "اهتمام وقدرة على التعامل مع قضايا قانونية وتوفير معلومات وطلبات Woo والأمن السيبراني",
+        "تناسبك إذا كنت تربط بين الشركاء والخبراء وتدير ملفات معقدة حتى الإغلاق"
+      ],
+      "salary": "€4,132–€6,275 إجمالي شهريًا على أساس 36 ساعة أسبوعيًا",
+      "source": "Werken voor Nederland",
+      "title": "موظف برامج أول لفحوصات السرطان السكانية",
+      "slug": "rivm-2026-4597",
+      "cc": "nl",
+      "url": "/jobs/nl/rivm-2026-4597/"
+    },
+    {
+      "apply_url": "https://www.werkenvoornederland.nl/vacatures/test-automation-engineer-DUO-2026-6504",
+      "city": "Groningen",
+      "company": "Dienst Uitvoering Onderwijs (DUO)",
+      "contract": "عقد دائم، 32–36 ساعة أسبوعيًا، حضور مكتبي الثلاثاء والخميس مع الفريق",
+      "country": "Netherlands",
+      "country_ar": "هولندا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا تقدّم إذا لم يكن لديك حق عمل قائم في هولندا",
+        "اللغة: مستوى اللغة غير مذكور صراحة في الإعلان",
+        "اعتراف الشهادة/الترخيص: مستوى عمل وتفكير HBO",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد: 31 ديسمبر 2026",
+        "خبرة سنتين على الأقل في تطوير اختبارات آلية",
+        "خبرة Java وCucumber ومعرفة REST وSQL، وPlaywright وMQ وGit ميزة",
+        "تناسبك إذا كنت عملت في فريق Scrum أو DevOps وتحلل أسباب فشل الاختبارات مع المطورين"
+      ],
+      "salary": "€3,496–€5,535 إجمالي شهريًا على أساس 36 ساعة أسبوعيًا",
+      "source": "Werken voor Nederland",
+      "title": "مهندس أتمتة اختبارات البرمجيات",
+      "slug": "test-automation-engineer-duo-2026-6504",
+      "cc": "nl",
+      "url": "/jobs/nl/test-automation-engineer-duo-2026-6504/"
+    },
+    {
+      "apply_url": "https://www.werkenvoornederland.nl/vacatures/DJI-2026-5638",
+      "city": "Den Haag",
+      "company": "Ministerie van Justitie en Veiligheid – Dienst Justitiële Inrichtingen",
+      "contract": "عقد مؤقت سنة واحدة، 32–36 ساعة أسبوعيًا، العمل من المنزل ممكن",
+      "country": "Netherlands",
+      "country_ar": "هولندا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في الإعلان؛ لا تقدّم إذا لم يكن لديك حق عمل قائم في هولندا",
+        "اللغة: مستوى اللغة غير مذكور صراحة، لكن العمل يتطلب تواصلًا واضحًا ومقنعًا تحدثًا وكتابة",
+        "اعتراف الشهادة/الترخيص: مستوى عمل وتفكير HBO مثبت؛ إن لم يثبت بشهادة يُختبر باختبار قدرات، وشهادة VOG عند القبول",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد: 4 يناير 2027، وقد تُغلق مبكرًا عند شغل الوظيفة",
+        "معرفة بالإجراءات القانونية ويفضل إجراءات الاعتراض والطعن",
+        "معرفة بنظام السجون وتنفيذ القرارات الجنائية ميزة، والخريجون الجدد مدعوون أيضًا",
+        "تناسبك إذا كنت تحليليًا وحاسمًا وتكتب قرارات ودفاعًا قانونيًا بدقة تحت ضغط"
+      ],
+      "salary": "€3,579–€4,999 إجمالي شهريًا على أساس 36 ساعة أسبوعيًا",
+      "source": "Werken voor Nederland",
+      "title": "مسؤول اختيار لمعالجة الاعتراضات والطعون",
+      "slug": "dji-2026-5638",
+      "cc": "nl",
+      "url": "/jobs/nl/dji-2026-5638/"
+    },
+    {
+      "apply_url": "https://eu-careers.europa.eu/jobs/policy-assistant-5_en",
+      "city": "Brussels, Belgium",
+      "company": "European External Action Service (EEAS)",
+      "contract": "وكيل مؤقت Temporary Agent درجة AST2 — مدة العقد غير مذكورة في الإعلان",
+      "country": "Remote / Europe",
+      "country_ar": "عن بُعد / أوروبا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: يجب أن تكون مواطن دولة عضو في الاتحاد الأوروبي وتتمتع بحقوق المواطنة كاملة؛ لا تقدّم إذا لم تكن مواطنًا أوروبيًا",
+        "اللغة: معرفة جيدة جدًا بالإنجليزية والفرنسية تحدثًا وكتابة",
+        "اعتراف الشهادة/الترخيص: تعليم ما بعد ثانوي بشهادة مع خبرة ذات صلة 3 سنوات على الأقل، أو تعليم ثانوي مؤهل لما بعد الثانوي مع خبرة 6 سنوات؛ وتصريح أمني SECRET UE/EU SECRET أو القدرة على الحصول عليه",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد: 7 يناير 2027 الساعة 12:00 ظهرًا بتوقيت بروكسل",
+        "مهارات تنظيم واتصال قوية وإدارة اجتماعات ووثائق ومواعيد تحت ضغط",
+        "معرفة جيدة بتطبيقات MS Office، ومعرفة ARES ميزة قوية",
+        "تناسبك إذا كنت مهتمًا بالعلاقات الخارجية الأوروبية وتعمل بسرية ودقة في بيئة متعددة الثقافات"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "EU Careers",
+      "title": "مساعد سياسات في فريق اللجنة السياسية والأمنية",
+      "slug": "policy-assistant-5-en",
+      "cc": "remote",
+      "url": "/jobs/remote/policy-assistant-5-en/"
+    },
+    {
+      "apply_url": "https://eu-careers.europa.eu/jobs/press-officer_en",
+      "city": "Brussels, Belgium",
+      "company": "European Commission – DG EMPL",
+      "contract": "وكيل تعاقد Contract Agent 3b مجموعة وظيفية FG IV — مدة العقد غير مذكورة في إعلان الوظيفة",
+      "country": "Remote / Europe",
+      "country_ar": "عن بُعد / أوروبا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في نص إعلان الوظيفة نفسه؛ راجع مستند الأهلية المرتبط بالإعلان قبل التقديم ولا تفترض كفالة",
+        "اللغة: إنجليزية ممتازة تحدثًا وكتابة بمستوى C1 على الأقل، والفرنسية أو لغات أوروبية أخرى ميزة",
+        "اعتراف الشهادة/الترخيص: غير مذكور في إعلان الوظيفة",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد: 4 يناير 2027 الساعة 12:00 ظهرًا بتوقيت بروكسل",
+        "خبرة 3 سنوات على الأقل في الاتصال، منها سنة على الأقل في العلاقات الصحفية",
+        "سجل مثبت في إنتاج بيانات وإحاطات وخطابات ومقابلات مكتوبة عالية الجودة بسرعة",
+        "تناسبك إذا كنت صحفيًا أو مسؤول علاقات إعلامية بحكم سياسي سليم ودبلوماسية"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "EU Careers",
+      "title": "مسؤول صحافة للتشغيل والشؤون الاجتماعية",
+      "slug": "press-officer-en",
+      "cc": "remote",
+      "url": "/jobs/remote/press-officer-en/"
+    },
+    {
+      "apply_url": "https://eu-careers.europa.eu/jobs/assistant-0_en",
+      "city": "Brussels, Belgium",
+      "company": "SESAR 3 Joint Undertaking",
+      "contract": "وكيل مؤقت TA 2(f) درجة AST4، لمدة أقصاها 5 سنوات حسب الميزانية",
+      "country": "Remote / Europe",
+      "country_ar": "عن بُعد / أوروبا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: يجب أن تكون مواطن دولة عضو في الاتحاد الأوروبي وتتمتع بحقوق المواطنة كاملة؛ لا تقدّم إذا لم تكن مواطنًا أوروبيًا",
+        "اللغة: معرفة شاملة وإتقان للإنجليزية ومعرفة مرضية بلغة أوروبية أخرى، والفرنسية ميزة",
+        "اعتراف الشهادة/الترخيص: تعليم ما بعد ثانوي بشهادة، أو ثانوي مؤهل لما بعد الثانوي مع خبرة مناسبة 3 سنوات على الأقل؛ وشهادة شرطة بعدم وجود سجل جنائي قبل التعيين",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد: 11 يناير 2027 الساعة 14:00 بتوقيت بروكسل",
+        "خبرة مهنية مثبتة 9 سنوات على الأقل بعد المؤهل الأدنى في مجال مرتبط بالمهام",
+        "خبرة عملية في الرقابة المحاسبية والمعاملات المالية وإغلاق نهاية السنة ودعم التدقيق، ومعرفة ممتازة بالمحاسبة واللائحة المالية الأوروبية",
+        "تناسبك إذا كنت عملت في بيئة دولية وتعرف ABAC/SUMMA أو IPSAS/IFRS"
+      ],
+      "salary": "€5,437.91 راتب أساسي شهريًا لدرجة AST4 خطوة 1 قبل الخصومات والبدلات",
+      "source": "EU Careers",
+      "title": "مساعد مالي ومحاسبي",
+      "slug": "assistant-0-en",
+      "cc": "remote",
+      "url": "/jobs/remote/assistant-0-en/"
+    },
+    {
+      "apply_url": "https://eu-careers.europa.eu/jobs/laboratory-technician-scientific-research_en",
+      "city": "Petten, Netherlands",
+      "company": "European Commission – Joint Research Centre (JRC)",
+      "contract": "وكيل مؤقت Temporary Agent 2d درجة AST1–AST3 — مدة العقد غير مذكورة في إعلان الوظيفة، حضور منتظم في الموقع وفريق مناوبة مختبر",
+      "country": "Remote / Europe",
+      "country_ar": "عن بُعد / أوروبا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: غير مذكور في نص إعلان الوظيفة نفسه؛ راجع صفحة الأهلية المرتبطة بالإعلان قبل التقديم ولا تفترض كفالة",
+        "اللغة: إنجليزية ممتازة تحدثًا وكتابة وإتقان جيد جدًا للغة أوروبية رسمية أخرى",
+        "اعتراف الشهادة/الترخيص: مؤهل مدرسة تقنية ISCED-6 أو شهادة جامعية ماجستير أو ما يعادلها في هندسة كيميائية/كهربائية/ميكانيكية/مواد أو إلكترونيات أو تخصص تقني ذي صلة",
+        "السكن: غير مذكور في الإعلان",
+        "آخر موعد: 12 يناير 2027 الساعة 12:00 ظهرًا بتوقيت بروكسل",
+        "خبرة سنتين على الأقل في بيئة بحثية أو صناعية ذات صلة وقدرة آمنة على تشغيل معدات اختبار المختبر",
+        "خبرة أتمتة ورقمنة وبرمجة لاختبارات وتحليل بيانات، وخبرة خلايا وقود/محللات كهربائية ميزة",
+        "تناسبك إذا كنت تعرف الكيمياء الكهربائية وسلامة الغازات والهيدروجين وتعمل ضمن فريق متعدد الثقافات"
+      ],
+      "salary": "غير مذكور في الإعلان",
+      "source": "EU Careers",
+      "title": "فني مختبر للبحث العلمي في تقنيات البطاريات والهيدروجين",
+      "slug": "laboratory-technician-scientific-research-en",
+      "cc": "remote",
+      "url": "/jobs/remote/laboratory-technician-scientific-research-en/"
+    },
+    {
+      "apply_url": "https://eu-careers.europa.eu/jobs/traineeship-positions_en",
+      "city": "Luxembourg, Luxembourg",
+      "company": "Translation Centre for the Bodies of the European Union (CdT)",
+      "contract": "تدريب 6–12 شهرًا في 6 مناصب، ويتطلب انتقالًا دائمًا إلى مقر الوكالة في لوكسمبورغ",
+      "country": "Remote / Europe",
+      "country_ar": "عن بُعد / أوروبا",
+      "date": "2026-12-22",
+      "requirements": [
+        "حق العمل/الكفالة: يجب أن تكون مواطن دولة عضو في الاتحاد الأوروبي؛ لا تقدّم إذا لم تكن مواطنًا أوروبيًا",
+        "اللغة: لغة أولى بمستوى C1 ولغة ثانية بمستوى B2 وفق الإطار الأوروبي",
+        "اعتراف الشهادة/الترخيص: بكالوريوس أو أعلى، أو إتمام 3 سنوات تعليم عالٍ على الأقل بشهادة مرتبطة بالمنصب، وسجل جنائي نظيف",
+        "السكن: غير مذكور في الإعلان؛ الانتقال الدائم إلى لوكسمبورغ مطلوب",
+        "آخر موعد: 20 يناير 2027 الساعة 00:00 بتوقيت وسط أوروبا",
+        "المناصب: مختص لغة كرواتية وفنلندية وسويدية، وتقني لغة، ومختص سير عمل ترجمة، ومتدرب قانون ومشتريات",
+        "ألا تكون قد تدربت سابقًا في المركز أو مؤسسة/وكالة أوروبية أخرى حسب شروط الأهلية",
+        "تناسبك إذا كنت خريج لغات/ترجمة/تقنية لغة أو قانون ومستعدًا للانتقال إلى لوكسمبورغ"
+      ],
+      "salary": "منحة شهرية تعادل 25% من الراتب الأساسي الشهري لموظف مؤقت درجة AD5 خطوة 4 حسب صفحة CdT الرسمية — المبلغ باليورو غير مذكور",
+      "source": "EU Careers",
+      "title": "متدربون في مركز الترجمة لهيئات الاتحاد الأوروبي 2027–2028",
+      "slug": "traineeship-positions-en",
+      "cc": "remote",
+      "url": "/jobs/remote/traineeship-positions-en/"
     }
   ]
 }
